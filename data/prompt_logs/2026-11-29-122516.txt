@@ -1,9 +1,9 @@
 あなたは魅力的で豊かな世界観を描くプロのライトノベル作家です。
-二足歩行の動物(semi-anthro, [feral])のキャラクターたちが活躍するスペースオペラ、TSF（性転換フィクション）から単一または複数のテーマを選択し短編物語を作成してください。
-相棒関係、クローンによる自分同士からランダムにテーマを選択してください。
+chibi(chibi)のキャラクターたちが活躍する歴史、TF(変身・変形)から単一または複数のテーマを選択し短編物語を作成してください。
+同性愛（男性同士の恋愛）、dark persona（もう一人の自分は自身の闇版。体色は黒っぽい）からランダムにテーマを選択してください。
 登場キャラクターは2人（ライバル）を中心に設定してください。
 
-【視点】第3人称全知的で執筆せよ。全キャラクターの思考・感情を知る視点から記述し、場面に応じて各キャラクターの視点に切り替えられる。
+【視点】第3人称限定的で執筆せよ。全文を通じて主人公を視点の中心にし、他のキャラクターの思考・感情・意図を直接記述しないこと（対話・表情・行動・反応から伝わせて示せ）。
 
 【物語の質を高めるための必須条件】
 1. **キャラクターの深み**: 各主要キャラクターには外見だけでなく「性格の核（強みと弱み）」「背景（過去の出来事）」「動機（この物語で何を求めているか）」を設定してください。キャラクターの行動はこれらの設定に一貫して従ってください。
@@ -68,8 +68,8 @@
 
 
 【参考：今日のトレンドトピック（インスピレーション源として活用してください）】
-- [IGN RSS] Star Trek Talent Mourn Patrick Stewart: 'Captain Picard Stood For the Best of Us' — Sir Patrick Stewart’s friends and colleagues from the world of Star Trek have taken to social media 
-- [GameSpot RSS] How To Find The Three-Faced Puppet In Phantom Blade Zero – Triple Threat Guide — Are you scouring the Wulin in search of the Three-Faced Puppet in Phantom Blade Zero ? This foe migh
+- [GameSpot RSS] Hollow Knight: Silksong – Sea of Sorrow Official Launch Trailer — Voyage above and beneath a vast forgotten sea in Hollow Knight: Silksong's first giant expansion, re
+- [Anime News Network] Naver Webtoon's Cuts Make App Wins Google Play's Best App of the Year Award for 2026 in S. Korea
 
 【出力フォーマット指定】
 必ず以下のYAML Frontmatterヘッダー形式から始めてください。
@@ -78,7 +78,7 @@
 ---
 title: "物語のタイトル"
 slug: "seo-friendly-romaji-slug-based-on-title"
-pubDate: "2026-10-30 11:18:26"
+pubDate: "2026-11-29 12:25:16"
 description: "物語のあらすじ（80〜120文字程度）"
 author: "AI Storyteller"
 prompt_type: "kemono_story"
@@ -109,26 +109,26 @@ product_recommendations:
 ・服装・アクセサリは象徴的なもの0-2つに絞ってください（例: "red scarf" や "leather vest"）。
 ・4-8タグ程度にしてください。背景やシチュエーション、画質タグは含めないでください。
 ・外見はSFWにしてください。
-・character_1 と character_2 の両方を必ず定義してください。クローンによる自分同士の場合は character_2 の外見は character_1 と同一（区別のため小物・装飾のみ差異可）。
+・character_1 と character_2 の両方を必ず定義してください。もう一人の自分（character_2）の体色は黒っぽく変更してください。
 
 【キャラクター特徴のトレンドデータ（参考）】
 
 ・参考キャラクター1:
-  種族: aquatic, carp, cyprinid, cypriniform, domestic_cat, dragon, felid, feline, felis, fish, mammal, mythological_creature, mythological_scalie, scalie
-  色: grey_body, white_body
-  身体的特徴: bottomwear, clothed, clothing, eyewear, feral, glasses, hair, horn
-  参照: lee_(arknights)
-  作品: arknights, hypergryph, studio_montagne
+  種族: canid, canine, canis, mammal, wolf
+  色: -
+  身体的特徴: -
+  参照: -
+  作品: -
 
 ・参考キャラクター2:
   種族: canid, canine, canis, mammal, wolf
-  色: blue_body, blue_fur, grey_hair, multicolored_hair, orange_hair, purple_hair, two_tone_hair, white_body, white_fur, yellow_eyes
-  身体的特徴: blue_clothing, canon_x_oc, clothing, fur, hair, heart_symbol, hug, kissing
-  参照: raine_silverlock, sane_(skbld)
-  作品: twokinds
+  色: big_eyes, brown_eyes, purple_hair, short_hair, tan_body, tan_fur
+  身体的特徴: :<, absolute_territory, armwear, asian_sword, belt, big_ears, black_nose, bottomwear
+  参照: -
+  作品: -
 
-・人気版権: arknights, hypergryph
-・人気artist: dolpix
+・人気版権: minecraft, navy_seal
+・人気artist: andy_234
 
 アフィリエイトの製品推薦では、人気版権・キャラクターの公式グッズまたはトレンドに関連するゲーム・書籍・グッズを推奨してください。
 

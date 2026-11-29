@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-11-29T12:25:16.522347+09:00",
+  "prompt_type": "kemono_story",
+  "data_file": "/home/runner/work/my-auto-blog/my-auto-blog/data/topics/latest.json",
+  "data_fetched_at": "2026-11-29T12:24:59.373729+09:00",
+  "global_ttl": {
+    "ttl_hours": 24,
+    "elapsed_hours": 0.0,
+    "expired": false
+  },
+  "per_source_ttl": {},
+  "auto_fetch": {
+    "triggered": false,
+    "success": true
+  },
+  "candidate_pool": {
+    "categories": [
+      "kemono"
+    ],
+    "total_raw": 34,
+    "after_score_filter": 34,
+    "after_rating_filter": 34,
+    "final_candidates": 2
+  },
+  "selected": [
+    {
+      "title": "Hollow Knight: Silksong – Sea of Sorrow Official Launch Trailer",
+      "source": "GameSpot RSS",
+      "url": "https://www.gamespot.com/videos/hollow-knight-silksong-sea-of-sorrow-official-launch-trailer/",
+      "score": 0,
+      "category": "kemono",
+      "rating": "",
+      "description": "Voyage above and beneath a vast forgotten sea in Hollow Knight: Silksong's first giant expansion, releasing free for all players on December 11, 2026!"
+    },
+    {
+      "title": "Naver Webtoon's Cuts Make App Wins Google Play's Best App of the Year Award for 2026 in S. Korea",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-11-28/naver-webtoon-cuts-make-app-wins-google-play-best-app-of-the-year-award-for-2026-in-s-korea/.244076",
+      "score": 0,
+      "category": "kemono",
+      "rating": "",
+      "description": ""
+    }
+  ],
+  "affiliate_keywords": [
+    "Silksong   Sea of Sorrow Offic",
+    "Naver Webtoon s Cuts"
+  ],
+  "trend_source_urls": [
+    "https://www.gamespot.com/videos/hollow-knight-silksong-sea-of-sorrow-official-launch-trailer/",
+    "https://www.animenewsnetwork.com/news/2026-11-28/naver-webtoon-cuts-make-app-wins-google-play-best-app-of-the-year-award-for-2026-in-s-korea/.244076"
+  ]
+}
