@@ -1,5 +1,5 @@
 {
-  "scored_at": "2026-11-29T03:25:15.887207+00:00",
+  "scored_at": "2026-11-30T03:53:01.897070+00:00",
   "topics": [
     {
       "key": "https://github.com/LinKennt/LoFS-VN",
@@ -14,6 +14,21 @@
         "slice_of_life": 50,
         "mystery": 24,
         "historical": 12
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/zelda-ocarina-of-time-vets-love-the-remake-but-what-about-a-first-timer/",
+      "title": "Zelda: Ocarina Of Time Vets Love The Remake, But What About A First Timer?",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 24,
+        "fantasy": 44,
+        "cyberpunk": 14,
+        "action": 55,
+        "slice_of_life": 14,
+        "mystery": 27,
+        "historical": 27
       }
     },
     {
@@ -152,92 +167,137 @@
       }
     },
     {
-      "key": "https://www.gamespot.com/articles/all-gta-6-cheats-and-how-to-unlock-them/",
-      "title": "All GTA 6 Cheats And How To Unlock Them",
-      "source": "GameSpot RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 14,
-        "fantasy": 7,
-        "cyberpunk": 33,
-        "action": 69,
-        "slice_of_life": 15,
-        "mystery": 15,
-        "historical": 11
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/sail-the-seas-of-savings-with-these-lego-one-piece-deals",
-      "title": "Sail the Seas of Savings With These 6 Top LEGO One Piece Deals at Amazon Today",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 12,
-        "fantasy": 48,
-        "cyberpunk": 5,
-        "action": 48,
-        "slice_of_life": 20,
-        "mystery": 22,
-        "historical": 15
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/asus-rog-flow-z13-ultra-portable-gaming-laptop-deal-black-friday-sale-2026",
-      "title": "Amazon Has an Asus ROG Flow Z13 Ultra-Portable Gaming Laptop for (Way) Below $2,000 for Black Friday",
+      "key": "https://www.ign.com/articles/apple-macbook-neo-laptop-deal-black-friday-2026",
+      "title": "Save $100 Off the Apple MacBook Neo Laptop for Black Friday, Drops Back Down to Pre-Price Hike MSRP",
       "source": "IGN RSS",
       "category": "kemono",
       "scores": {
         "sf": 8,
         "fantasy": 3,
-        "cyberpunk": 17,
-        "action": 7,
-        "slice_of_life": 11,
+        "cyberpunk": 16,
+        "action": 3,
+        "slice_of_life": 19,
+        "mystery": 4,
+        "historical": 4
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/best-apple-watch-deals-black-friday-sale-2026",
+      "title": "Every Current Model Apple Watch Has Dropped to New Price Lows for Black Friday",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 5,
+        "fantasy": 2,
+        "cyberpunk": 13,
+        "action": 3,
+        "slice_of_life": 20,
         "mystery": 4,
         "historical": 3
       }
     },
     {
-      "key": "https://www.ign.com/articles/shokz-openrun-pro-2-sport-headphone-deal-black-friday-sale-2026",
-      "title": "Save 40% Off the Shokz OpenRun Pro 2 Sport Headphones Gift Edition in Amazon Exclusive Rose Gold",
+      "key": "https://www.ign.com/articles/lg-evo-c5-4k-oled-tv-deal-black-friday-sale-2026",
+      "title": "The 2025 65\" LG Evo C5 4K OLED TV Gets Slashed to its Lowest Price Ever for Black Friday",
       "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 3,
-        "fantasy": 3,
-        "cyberpunk": 8,
+        "sf": 8,
+        "fantasy": 2,
+        "cyberpunk": 14,
         "action": 5,
-        "slice_of_life": 24,
-        "mystery": 3,
-        "historical": 2
+        "slice_of_life": 18,
+        "mystery": 4,
+        "historical": 3
       }
     },
     {
-      "key": "https://www.ign.com/articles/steelseries-arctis-nova-pro-gaming-headset-deal-black-friday-sale-2026",
-      "title": "Save Over 50% Off the SteelSeries Arctis Nova Pro PS5 Wireless Gaming Headset for Black Friday",
+      "key": "https://www.ign.com/articles/save-on-drones-cameras-and-more-during-djis-cyber-monday-sale",
+      "title": "Save on Some of the Best Drones and Action Cameras During DJI's 2026 Cyber Monday Sale",
       "source": "IGN RSS",
       "category": "kemono",
       "scores": {
         "sf": 7,
         "fantasy": 3,
-        "cyberpunk": 14,
-        "action": 8,
-        "slice_of_life": 15,
-        "mystery": 4,
+        "cyberpunk": 12,
+        "action": 16,
+        "slice_of_life": 17,
+        "mystery": 6,
+        "historical": 4
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/im-gonna-become-a-late-in-life-gamer-carly-rae-jepsen-reacts-after-gta-6-ignites-run-away-with-me-revival",
+      "title": "'I'm Gonna Become a Late-in-Life Gamer!' — Carly Rae Jepsen Reacts After GTA 6 Ignites 'Run Away With Me' Revival",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 8,
+        "fantasy": 5,
+        "cyberpunk": 26,
+        "action": 38,
+        "slice_of_life": 27,
+        "mystery": 10,
+        "historical": 8
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/hyperx-cloud-iii-wireless-gaming-headset-black-friday-deal",
+      "title": "Wireless gaming fans can grab the HyperX - Cloud III at its lowest Best Buy price ever — $85 off for Black Friday",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 7,
+        "fantasy": 3,
+        "cyberpunk": 16,
+        "action": 10,
+        "slice_of_life": 19,
+        "mystery": 5,
         "historical": 3
       }
     },
     {
-      "key": "https://www.ign.com/articles/hisense-ur8-rgb-mini-led-tv-deal-black-friday-sale-2026",
-      "title": "Save Up to $1,100 Off the 2026 65\" Hisense UR8 RGB Mini-LED Ultimate Gaming TVs for Black Friday",
+      "key": "https://www.ign.com/articles/sony-playstation-dualsense-edge-controller-deal-black-friday-sale-2026",
+      "title": "The Sony PlayStation DualSense Edge Controller Drops to $152 Exclusively at Lenovo for Black Friday",
       "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 12,
+        "sf": 22,
+        "fantasy": 5,
+        "cyberpunk": 21,
+        "action": 23,
+        "slice_of_life": 19,
+        "mystery": 8,
+        "historical": 4
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/nintendo-switch-2-gaming-pillow-deal-cyber-monday-2026",
+      "title": "This Nintendo Switch 2 Gaming Pillow Is Designed to Help With \"Arm Tingles\" From Prolonged Handheld Gaming",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 13,
+        "fantasy": 5,
+        "cyberpunk": 11,
+        "action": 11,
+        "slice_of_life": 26,
+        "mystery": 5,
+        "historical": 3
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/best-cyber-monday-tv-deals-2026",
+      "title": "The Best Cyber Monday TV Deals Include Several That We Never Saw During Black Friday",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 7,
         "fantasy": 3,
-        "cyberpunk": 18,
-        "action": 6,
-        "slice_of_life": 13,
-        "mystery": 4,
+        "cyberpunk": 17,
+        "action": 5,
+        "slice_of_life": 18,
+        "mystery": 6,
         "historical": 5
       }
     },
@@ -257,63 +317,108 @@
       }
     },
     {
-      "key": "https://www.ign.com/articles/whats-new-on-disney-plus-hulu-december-2026",
-      "title": "Everything Coming to Disney+ and Hulu for the Holiday Season",
-      "source": "IGN RSS",
+      "key": "https://www.animenewsnetwork.com/news/2026-11-29/the-world-strongest-witch-anime-casts-minami-takahashi/.244311",
+      "title": "The World's Strongest Witch Anime Casts Minami Takahashi",
+      "source": "Anime News Network",
       "category": "kemono",
       "scores": {
-        "sf": 16,
-        "fantasy": 12,
-        "cyberpunk": 5,
-        "action": 10,
-        "slice_of_life": 25,
-        "mystery": 7,
-        "historical": 9
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/channing-tatum-thinks-hes-too-old-to-play-gambit-in-the-mcus-new-x-men-movie",
-      "title": "Channing Tatum Thinks He's 'Too Old' to Play Gambit in the MCU's New X-Men Movie",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 52,
-        "fantasy": 23,
-        "cyberpunk": 7,
-        "action": 43,
-        "slice_of_life": 10,
-        "mystery": 12,
-        "historical": 9
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/xgimi-horizon-pro-30-4k-laser-projector-deal-black-friday-sale-2026",
-      "title": "The XGIMI Horizon Pro 30 4K Laser Projector Is $600 Off During Black Friday",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 17,
-        "fantasy": 3,
-        "cyberpunk": 9,
-        "action": 6,
+        "sf": 18,
+        "fantasy": 70,
+        "cyberpunk": 6,
+        "action": 46,
         "slice_of_life": 24,
-        "mystery": 7,
-        "historical": 5
+        "mystery": 19,
+        "historical": 10
       }
     },
     {
-      "key": "https://www.ign.com/articles/sony-playstation-dualsense-edge-controller-deal-black-friday-sale-2026",
-      "title": "The Sony PlayStation DualSense Edge Controller Drops to $152 Exclusively at Lenovo for Black Friday",
-      "source": "IGN RSS",
+      "key": "https://www.animenewsnetwork.com/news/2026-11-29/live-action-watashitachi-wa-mutsu-renai-ga-shitai-series-unveils-cast-staff-january-31-global-/.244307",
+      "title": "Live-Action Watashitachi wa Mutsū Renai ga Shitai Series Unveils Cast, Staff, January 31 Global Amazon Prime Debut",
+      "source": "Anime News Network",
       "category": "kemono",
       "scores": {
-        "sf": 22,
-        "fantasy": 5,
-        "cyberpunk": 21,
-        "action": 23,
-        "slice_of_life": 19,
-        "mystery": 8,
-        "historical": 4
+        "sf": 9,
+        "fantasy": 14,
+        "cyberpunk": 8,
+        "action": 32,
+        "slice_of_life": 67,
+        "mystery": 15,
+        "historical": 10
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-11-29/japan-video-game-rankings-november-16-22/.244293",
+      "title": "Japan's Video Game Rankings, November 16-22",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 34,
+        "fantasy": 50,
+        "cyberpunk": 44,
+        "action": 65,
+        "slice_of_life": 32,
+        "mystery": 32,
+        "historical": 16
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-11-29/umineko-when-they-cry-visual-novel-gets-new-anime/.244297",
+      "title": "Umineko - When They Cry Visual Novel Gets New Anime",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 18,
+        "fantasy": 34,
+        "cyberpunk": 8,
+        "action": 12,
+        "slice_of_life": 24,
+        "mystery": 81,
+        "historical": 16
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-11-29/oblivion-battery-2nd-season-anime-debuts-in-april-2027-more-cast-teaser-video-revealed/.244289",
+      "title": "Oblivion Battery 2nd Season Anime Debuts in April 2027; More Cast, Teaser Video Revealed",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 64,
+        "fantasy": 33,
+        "cyberpunk": 50,
+        "action": 52,
+        "slice_of_life": 16,
+        "mystery": 31,
+        "historical": 19
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-11-29/dengeki-daisy-anime-2nd-trailer-unveils-4-new-cast-theme-songs-january-9-debut/.244290",
+      "title": "Dengeki Daisy Anime's 2nd Trailer Unveils 4 New Cast, Theme Songs, January 9 Debut",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 18,
+        "fantasy": 30,
+        "cyberpunk": 23,
+        "action": 32,
+        "slice_of_life": 42,
+        "mystery": 21,
+        "historical": 9
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-11-28/shirokuro-mobgao-reijo-manga-gets-tv-light-anime-starting-on-january-7/.244281",
+      "title": "Shirokuro's Mobgao Reijō Manga Gets TV 'Light Anime' Starting on January 7",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 28,
+        "fantasy": 52,
+        "cyberpunk": 14,
+        "action": 44,
+        "slice_of_life": 35,
+        "mystery": 18,
+        "historical": 15
       }
     },
     {
@@ -362,111 +467,6 @@
       }
     },
     {
-      "key": "https://www.animenewsnetwork.com/news/2026-11-28/sty-the-sorcery-emperor-aide-breaks-the-second-catastrophe-novels-get-manga-adaptation/.244083",
-      "title": "Sty's The Sorcery Emperor's Aide Breaks the Second Catastrophe Novels Get Manga Adaptation",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 29,
-        "fantasy": 72,
-        "cyberpunk": 10,
-        "action": 38,
-        "slice_of_life": 13,
-        "mystery": 18,
-        "historical": 29
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-11-28/natsune-inui-joins-cast-of-im-looking-for-a-zombie-anime/.244269",
-      "title": "Natsune Inui Joins Cast of #I'm Looking For a Zombie Anime",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 34,
-        "fantasy": 35,
-        "cyberpunk": 9,
-        "action": 32,
-        "slice_of_life": 33,
-        "mystery": 20,
-        "historical": 7
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-11-28/texas-anime-frontier-to-screen-world-premiere-of-maiden-blood-anime/.244258",
-      "title": "Texas' Anime Frontier to Screen World Premiere of Maiden Blood Anime",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 26,
-        "fantasy": 35,
-        "cyberpunk": 30,
-        "action": 52,
-        "slice_of_life": 24,
-        "mystery": 34,
-        "historical": 11
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-11-28/naver-webtoon-cuts-make-app-wins-google-play-best-app-of-the-year-award-for-2026-in-s-korea/.244076",
-      "title": "Naver Webtoon's Cuts Make App Wins Google Play's Best App of the Year Award for 2026 in S. Korea",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 22,
-        "fantasy": 35,
-        "cyberpunk": 17,
-        "action": 34,
-        "slice_of_life": 43,
-        "mystery": 23,
-        "historical": 16
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-11-28/temppal-overgeared-pc-mobile-game-debuts-in-korea-taiwan-hong-kong-macau/.244240",
-      "title": "Temppal: Overgeared PC, Mobile Game Debuts in Korea, Taiwan, Hong Kong, Macau",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 28,
-        "fantasy": 60,
-        "cyberpunk": 35,
-        "action": 54,
-        "slice_of_life": 16,
-        "mystery": 14,
-        "historical": 11
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-11-28/korea-ebs-tv-network-to-premiere-5-generative-ai-assisted-animated-series-in-december/.244244",
-      "title": "Korea's EBS TV Network to Premiere 5 Generative AI-Assisted Animated Series in December",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 28,
-        "fantasy": 26,
-        "cyberpunk": 20,
-        "action": 25,
-        "slice_of_life": 26,
-        "mystery": 15,
-        "historical": 11
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-11-28/wit-studio-original-tv-anime-lona-reveals-7-more-cast-members-confirms-april-2027-debut/.244266",
-      "title": "Wit Studio's Original TV Anime LONA Reveals 7 More Cast Members, Confirms April 2027 Debut",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 27,
-        "fantasy": 38,
-        "cyberpunk": 11,
-        "action": 24,
-        "slice_of_life": 50,
-        "mystery": 15,
-        "historical": 8
-      }
-    },
-    {
       "key": "https://www.animenewsnetwork.com/interview/2026-11-27/pellek-from-posting-anime-covers-on-youtube-to-singing-skeleton-knight-openings/.244085",
       "title": "PelleK: From Posting Anime Covers on YouTube, to Singing Skeleton Knight's Openings",
       "source": "Anime News Network",
@@ -497,31 +497,16 @@
       }
     },
     {
-      "key": "https://www.animenewsnetwork.com/news/2026-11-27/pokemon-anime-gets-new-season-featuring-liko-roy-in-october-2027/.244257",
-      "title": "Pokémon Anime Gets New Season Featuring Liko, Roy in October 2027\n      Separate new Pokémon program to air starting on January 8",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 14,
-        "fantasy": 56,
-        "cyberpunk": 4,
-        "action": 33,
-        "slice_of_life": 38,
-        "mystery": 14,
-        "historical": 6
-      }
-    },
-    {
       "key": "https://www.pokecommunity.com/threads/lets-yap-%F0%9F%8E%A8.543804/",
       "title": "Let's Yap 🎨",
       "source": "PokéCommunity Art Studio",
       "category": "pokemon",
       "scores": {
-        "sf": 29,
+        "sf": 27,
         "fantasy": 25,
-        "cyberpunk": 28,
-        "action": 22,
-        "slice_of_life": 31,
+        "cyberpunk": 27,
+        "action": 20,
+        "slice_of_life": 30,
         "mystery": 16,
         "historical": 9
       }
@@ -577,12 +562,12 @@
       "source": "PokéCommunity Art Studio",
       "category": "pokemon",
       "scores": {
-        "sf": 15,
+        "sf": 17,
         "fantasy": 44,
         "cyberpunk": 8,
-        "action": 30,
+        "action": 28,
         "slice_of_life": 30,
-        "mystery": 15,
+        "mystery": 13,
         "historical": 7
       }
     },
@@ -608,12 +593,12 @@
       "category": "pokemon",
       "scores": {
         "sf": 15,
-        "fantasy": 27,
-        "cyberpunk": 20,
+        "fantasy": 29,
+        "cyberpunk": 18,
         "action": 11,
-        "slice_of_life": 30,
+        "slice_of_life": 32,
         "mystery": 10,
-        "historical": 8
+        "historical": 7
       }
     },
     {
@@ -652,13 +637,13 @@
       "source": "PokéCommunity Art Studio",
       "category": "pokemon",
       "scores": {
-        "sf": 16,
-        "fantasy": 15,
+        "sf": 15,
+        "fantasy": 17,
         "cyberpunk": 14,
-        "action": 13,
+        "action": 12,
         "slice_of_life": 38,
-        "mystery": 13,
-        "historical": 9
+        "mystery": 14,
+        "historical": 8
       }
     },
     {
@@ -697,13 +682,13 @@
       "source": "PokeBeach News",
       "category": "pokemon",
       "scores": {
-        "sf": 12,
-        "fantasy": 33,
-        "cyberpunk": 7,
-        "action": 23,
-        "slice_of_life": 24,
+        "sf": 15,
+        "fantasy": 35,
+        "cyberpunk": 5,
+        "action": 25,
+        "slice_of_life": 21,
         "mystery": 14,
-        "historical": 7
+        "historical": 8
       }
     },
     {
@@ -712,11 +697,11 @@
       "source": "PokeBeach News",
       "category": "pokemon",
       "scores": {
-        "sf": 17,
-        "fantasy": 34,
-        "cyberpunk": 8,
-        "action": 27,
-        "slice_of_life": 14,
+        "sf": 16,
+        "fantasy": 35,
+        "cyberpunk": 9,
+        "action": 30,
+        "slice_of_life": 17,
         "mystery": 14,
         "historical": 7
       }
@@ -743,12 +728,12 @@
       "category": "pokemon",
       "scores": {
         "sf": 12,
-        "fantasy": 18,
-        "cyberpunk": 11,
-        "action": 13,
+        "fantasy": 21,
+        "cyberpunk": 9,
+        "action": 14,
         "slice_of_life": 12,
-        "mystery": 10,
-        "historical": 9
+        "mystery": 9,
+        "historical": 8
       }
     },
     {
@@ -772,13 +757,13 @@
       "source": "PokeBeach News",
       "category": "pokemon",
       "scores": {
-        "sf": 15,
-        "fantasy": 12,
-        "cyberpunk": 12,
-        "action": 27,
+        "sf": 16,
+        "fantasy": 9,
+        "cyberpunk": 9,
+        "action": 29,
         "slice_of_life": 15,
-        "mystery": 9,
-        "historical": 7
+        "mystery": 8,
+        "historical": 6
       }
     },
     {
@@ -787,13 +772,13 @@
       "source": "PokeBeach News",
       "category": "pokemon",
       "scores": {
-        "sf": 8,
-        "fantasy": 17,
+        "sf": 10,
+        "fantasy": 23,
         "cyberpunk": 4,
-        "action": 10,
-        "slice_of_life": 14,
+        "action": 8,
+        "slice_of_life": 13,
         "mystery": 5,
-        "historical": 6
+        "historical": 5
       }
     },
     {
@@ -803,12 +788,12 @@
       "category": "pokemon",
       "scores": {
         "sf": 13,
-        "fantasy": 19,
+        "fantasy": 20,
         "cyberpunk": 5,
-        "action": 32,
-        "slice_of_life": 13,
+        "action": 33,
+        "slice_of_life": 15,
         "mystery": 11,
-        "historical": 6
+        "historical": 7
       }
     },
     {
@@ -817,12 +802,12 @@
       "source": "PokemonBlog",
       "category": "pokemon",
       "scores": {
-        "sf": 14,
+        "sf": 11,
         "fantasy": 4,
-        "cyberpunk": 12,
-        "action": 11,
-        "slice_of_life": 11,
-        "mystery": 6,
+        "cyberpunk": 13,
+        "action": 10,
+        "slice_of_life": 14,
+        "mystery": 5,
         "historical": 4
       }
     },
@@ -832,12 +817,12 @@
       "source": "PokemonBlog",
       "category": "pokemon",
       "scores": {
-        "sf": 13,
-        "fantasy": 4,
-        "cyberpunk": 6,
-        "action": 10,
-        "slice_of_life": 10,
-        "mystery": 4,
+        "sf": 10,
+        "fantasy": 6,
+        "cyberpunk": 8,
+        "action": 12,
+        "slice_of_life": 11,
+        "mystery": 5,
         "historical": 4
       }
     },
@@ -847,13 +832,13 @@
       "source": "PokemonBlog",
       "category": "pokemon",
       "scores": {
-        "sf": 11,
-        "fantasy": 43,
-        "cyberpunk": 4,
-        "action": 34,
-        "slice_of_life": 32,
+        "sf": 10,
+        "fantasy": 39,
+        "cyberpunk": 5,
+        "action": 31,
+        "slice_of_life": 26,
         "mystery": 13,
-        "historical": 7
+        "historical": 6
       }
     },
     {
@@ -862,11 +847,11 @@
       "source": "PokemonBlog",
       "category": "pokemon",
       "scores": {
-        "sf": 9,
-        "fantasy": 35,
-        "cyberpunk": 5,
+        "sf": 11,
+        "fantasy": 31,
+        "cyberpunk": 4,
         "action": 20,
-        "slice_of_life": 24,
+        "slice_of_life": 22,
         "mystery": 10,
         "historical": 7
       }
@@ -877,13 +862,13 @@
       "source": "PokemonBlog",
       "category": "pokemon",
       "scores": {
-        "sf": 9,
-        "fantasy": 31,
-        "cyberpunk": 5,
-        "action": 19,
-        "slice_of_life": 15,
+        "sf": 10,
+        "fantasy": 30,
+        "cyberpunk": 4,
+        "action": 14,
+        "slice_of_life": 14,
         "mystery": 10,
-        "historical": 6
+        "historical": 7
       }
     },
     {
@@ -937,12 +922,12 @@
       "source": "PocketMonsters",
       "category": "pokemon",
       "scores": {
-        "sf": 12,
+        "sf": 19,
         "fantasy": 36,
         "cyberpunk": 6,
-        "action": 33,
-        "slice_of_life": 12,
-        "mystery": 11,
+        "action": 31,
+        "slice_of_life": 13,
+        "mystery": 10,
         "historical": 5
       }
     },
@@ -952,13 +937,13 @@
       "source": "PocketMonsters",
       "category": "pokemon",
       "scores": {
-        "sf": 12,
-        "fantasy": 56,
+        "sf": 15,
+        "fantasy": 57,
         "cyberpunk": 5,
-        "action": 26,
-        "slice_of_life": 40,
-        "mystery": 15,
-        "historical": 8
+        "action": 24,
+        "slice_of_life": 41,
+        "mystery": 14,
+        "historical": 7
       }
     },
     {
@@ -982,10 +967,10 @@
       "source": "PocketMonsters",
       "category": "pokemon",
       "scores": {
-        "sf": 15,
-        "fantasy": 45,
-        "cyberpunk": 5,
-        "action": 26,
+        "sf": 13,
+        "fantasy": 40,
+        "cyberpunk": 4,
+        "action": 24,
         "slice_of_life": 23,
         "mystery": 11,
         "historical": 9
@@ -997,13 +982,13 @@
       "source": "PocketMonsters",
       "category": "pokemon",
       "scores": {
-        "sf": 10,
-        "fantasy": 40,
-        "cyberpunk": 6,
-        "action": 21,
-        "slice_of_life": 22,
-        "mystery": 12,
-        "historical": 8
+        "sf": 9,
+        "fantasy": 36,
+        "cyberpunk": 5,
+        "action": 17,
+        "slice_of_life": 23,
+        "mystery": 11,
+        "historical": 7
       }
     },
     {
@@ -1012,13 +997,13 @@
       "source": "PocketMonsters",
       "category": "pokemon",
       "scores": {
-        "sf": 10,
-        "fantasy": 49,
+        "sf": 12,
+        "fantasy": 48,
         "cyberpunk": 3,
-        "action": 19,
-        "slice_of_life": 37,
-        "mystery": 16,
-        "historical": 6
+        "action": 21,
+        "slice_of_life": 33,
+        "mystery": 15,
+        "historical": 5
       }
     },
     {
@@ -1042,13 +1027,13 @@
       "source": "PocketMonsters",
       "category": "pokemon",
       "scores": {
-        "sf": 8,
-        "fantasy": 36,
-        "cyberpunk": 4,
+        "sf": 9,
+        "fantasy": 35,
+        "cyberpunk": 5,
         "action": 10,
         "slice_of_life": 22,
         "mystery": 5,
-        "historical": 5
+        "historical": 4
       }
     },
     {
@@ -1073,12 +1058,12 @@
       "category": "pokemon",
       "scores": {
         "sf": 11,
-        "fantasy": 43,
+        "fantasy": 41,
         "cyberpunk": 6,
-        "action": 35,
-        "slice_of_life": 19,
-        "mystery": 14,
-        "historical": 8
+        "action": 33,
+        "slice_of_life": 14,
+        "mystery": 15,
+        "historical": 9
       }
     }
   ],
@@ -1336,6 +1321,6 @@
       }
     }
   ],
-  "api_calls": 24,
-  "cache_hits": 69
+  "api_calls": 55,
+  "cache_hits": 37
 }
