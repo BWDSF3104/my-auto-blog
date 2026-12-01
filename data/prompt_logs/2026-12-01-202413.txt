@@ -1,6 +1,6 @@
 あなたは魅力的で豊かな世界観を描くプロのライトノベル作家です。
-二足歩行の動物(semi-anthro, [feral])のキャラクターたちが活躍するファンタジーから単一または複数のテーマを選択し短編物語を作成してください。
-相棒関係、クローンによる自分同士からランダムにテーマを選択してください。
+chibi(chibi)のキャラクターたちが活躍するファンタジー、TF・TSFから単一または複数のテーマを選択し短編物語を作成してください。
+同性愛（男性同士の恋愛）、ライバル関係からランダムにテーマを選択してください。
 登場キャラクターは2人（バディ）を中心に設定してください。
 
 【視点】第3人称全知的で執筆せよ。全キャラクターの思考・感情を知る視点から記述し、場面に応じて各キャラクターの視点に切り替えられる。
@@ -68,8 +68,8 @@
 
 
 【参考：今日のトレンドトピック（インスピレーション源として活用してください）】
-- [Anime News Network] Hiragi-san's House of Vampires Manga Gets TV Anime
-- [IGN RSS] Joe Manganiello Says He 'Will Never Give Up Hope' on His D&D Dragonlance TV Series — Joe Manganiello, one of the most famous Dungeons & Dragons players in Hollywood, said he still wants
+- [Anime News Network] MangaPlaza Releases Even Though I'm a Super Timid Noble Girl Manga in English Digitally
+- [IGN RSS] One of the Best MTG Cyber Monday Deals Is Still Available: The Hobbit Play Booster Box Is at an All-Time Low Price at Walmart — Getting to pay under $4.20 per pack for any Magic: The Gathering expansion is an incredible bargain,
 
 【出力フォーマット指定】
 必ず以下のYAML Frontmatterヘッダー形式から始めてください。
@@ -78,7 +78,7 @@
 ---
 title: "物語のタイトル"
 slug: "seo-friendly-romaji-slug-based-on-title"
-pubDate: "2026-11-01 10:44:47"
+pubDate: "2026-12-01 20:24:13"
 description: "物語のあらすじ（80〜120文字程度）"
 author: "AI Storyteller"
 prompt_type: "kemono_story"
@@ -109,26 +109,26 @@ product_recommendations:
 ・服装・アクセサリは象徴的なもの0-2つに絞ってください（例: "red scarf" や "leather vest"）。
 ・4-8タグ程度にしてください。背景やシチュエーション、画質タグは含めないでください。
 ・外見はSFWにしてください。
-・character_1 と character_2 の両方を必ず定義してください。クローンによる自分同士の場合は character_2 の外見は character_1 と同一（区別のため小物・装飾のみ差異可）。
+・character_1 と character_2 の両方を必ず定義してください。character_2 は character_1 のライバルであり、外見は character_1 と明確に区別できるものにしてください。
 
 【キャラクター特徴のトレンドデータ（参考）】
 
 ・参考キャラクター1:
-  種族: deer, mammal, unknown_species
-  色: blonde_hair, brown_eyes, long_hair, pink_eyes, red_eyes
-  身体的特徴: alternative_fashion, classic_lolita, clothing, country_lolita, dress, flower, hair, j-fashion
-  参照: kiirei_(character)
-  作品: -
-
-・参考キャラクター2:
-  種族: canid, canine, carnivoran, fox, human, mammal, mustelid, otter
+  種族: hyena, mammal, spotted_hyena
   色: -
-  身体的特徴: clothing, convention, costume, eyewear, fur, fur_growth, fursuit, glasses
+  身体的特徴: armor, asian_sword, japanese_sword, katana, kemono, melee_weapon, sword
   参照: -
   作品: -
 
-・人気版権: how_to_train_your_dragon, okami_(capcom)
-・人気artist: anthony_sarkasuo
+・参考キャラクター2:
+  種族: canid, canine, dragon, mammal, mythological_creature, mythological_scalie, scalie
+  色: black_hair, blue_eyes, dark_body, dark_skin, fluffy_tail, pale_skin, short_hair, white_body, white_fur, white_hair, white_tail
+  身体的特徴: 2_horns, accessory, angry_mob, armwear, asking_to_guess, barefoot, black_clothing, black_panties
+  参照: anon, kyu_(crunnchy), yuki_(crunnchy)
+  作品: cia, navy_seal, nsa, twitter, your_mother
+
+・人気版権: cia, navy_seal
+・人気artist: andy_234
 
 アフィリエイトの製品推薦では、人気版権・キャラクターの公式グッズまたはトレンドに関連するゲーム・書籍・グッズを推奨してください。
 
