@@ -1,9 +1,9 @@
 あなたは魅力的で豊かな世界観を描くプロのライトノベル作家です。
-動物(feral)のキャラクターたちが活躍する異世界から単一または複数のテーマを選択し短編物語を作成してください。
-相棒関係、dark persona（もう一人の自分は自身の闇版。体色は黒っぽい）からランダムにテーマを選択してください。
+動物(feral)のキャラクターたちが活躍するファンタジーから単一または複数のテーマを選択し短編物語を作成してください。
+百合（女性同士の恋愛）からランダムにテーマを選択してください。
 登場キャラクターは2人（ライバル）を中心に設定してください。
 
-【視点】第3人称全知的で執筆せよ。全キャラクターの思考・感情を知る視点から記述し、場面に応じて各キャラクターの視点に切り替えられる。
+【視点】第3人称限定的で執筆せよ。全文を通じて主人公を視点の中心にし、他のキャラクターの思考・感情・意図を直接記述しないこと（対話・表情・行動・反応から伝わせて示せ）。
 
 【物語の質を高めるための必須条件】
 1. **キャラクターの深み**: 各主要キャラクターには外見だけでなく「性格の核（強みと弱み）」「背景（過去の出来事）」「動機（この物語で何を求めているか）」を設定してください。キャラクターの行動はこれらの設定に一貫して従ってください。
@@ -68,8 +68,8 @@
 
 
 【参考：今日のトレンドトピック（インスピレーション源として活用してください）】
-- [GameSpot RSS] Gears Of War Should Have Killed Off Marcus Fenix Years Ago — Gears of War is arguably the most masculine property in video games. A franchise founded on the idea
-- [Anime News Network] Japan's Video Game Rankings, October 19-25
+- [Anime News Network] Reincarnation in the Game World Dan-Katsu Anime's New Video Unveils More Cast & Staff, January 9 Debut
+- [Anime News Network] New Spice & Wolf Season 2's Latest Video Reveals More Cast, Theme Song Artists, January 13 Debut
 
 【出力フォーマット指定】
 必ず以下のYAML Frontmatterヘッダー形式から始めてください。
@@ -78,7 +78,7 @@
 ---
 title: "物語のタイトル"
 slug: "seo-friendly-romaji-slug-based-on-title"
-pubDate: "2026-11-02 11:00:20"
+pubDate: "2026-12-03 02:58:01"
 description: "物語のあらすじ（80〜120文字程度）"
 author: "AI Storyteller"
 prompt_type: "kemono_story"
@@ -109,26 +109,26 @@ product_recommendations:
 ・服装・アクセサリは象徴的なもの0-2つに絞ってください（例: "red scarf" や "leather vest"）。
 ・4-8タグ程度にしてください。背景やシチュエーション、画質タグは含めないでください。
 ・外見はSFWにしてください。
-・character_1 と character_2 の両方を必ず定義してください。もう一人の自分（character_2）の体色は黒っぽく変更してください。
+・character_1 と character_2 の両方を必ず定義してください。character_2 の外見は character_1 と明確に区別できるものにしてください。
 
 【キャラクター特徴のトレンドデータ（参考）】
 
 ・参考キャラクター1:
-  種族: canid, canine, canis, dragon, furred_dragon, furred_scalie, hybrid, mammal, mythological_creature, mythological_scalie, scalie, wolf
-  色: -
-  身体的特徴: clothed, clothing, fur, membrane_(anatomy), membranous_wings, muscular, muscular_male, tail
+  種族: generation_2_pokemon, mammal, mustelid, pokemon_(species), typhlosion
+  色: red_eyes
+  身体的特徴: asian_sword, clothed, clothing, gloves, handwear, holding_melee_weapon, holding_sword, holding_weapon
+  参照: -
+  作品: nintendo, pokemon
+
+・参考キャラクター2:
+  種族: felid, lagomorph, leporid, mammal, pantherine, rabbit, tiger
+  色: brown_body
+  身体的特徴: clothing, kemono, musclegut, muscular, shirt, topwear
   参照: -
   作品: -
 
-・参考キャラクター2:
-  種族: lagomorph, leporid, mammal, rabbit
-  色: green_eyes
-  身体的特徴: alcohol, breasts, building, cleavage, clothed, clothing, glass, gun
-  参照: skyrilla
-  作品: -
-
-・人気版権: legend_of_ahya, pokemon
-・人気artist: aj00
+・人気版権: nintendo, pokemon
+・人気artist: andy_234
 
 アフィリエイトの製品推薦では、人気版権・キャラクターの公式グッズまたはトレンドに関連するゲーム・書籍・グッズを推奨してください。
 
