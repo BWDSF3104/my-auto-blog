@@ -1,7 +1,7 @@
 あなたは魅力的で豊かな世界観を描くプロのライトノベル作家です。
-動物(feral)のキャラクターたちが活躍する異世界から単一または複数のテーマを選択し短編物語を作成してください。
-同性愛（男性同士の恋愛）、クローンによる自分同士からランダムにテーマを選択してください。
-登場キャラクターは2人（バディ）を中心に設定してください。
+chibi(chibi)のキャラクターたちが活躍する異世界から単一または複数のテーマを選択し短編物語を作成してください。
+百合（女性同士の恋愛）、dark persona（もう一人の自分は自身の闇版。体色は黒っぽい）からランダムにテーマを選択してください。
+登場キャラクターは2人（カップル）を中心に設定してください。
 
 【視点】一人称で執筆せよ。全描写は主人公の視点・感覚に基づく。他のキャラクターの思考・感情・意図を直接記述しないこと（対話・表情・行動・反応から伝わせて示せ）。
 
@@ -68,8 +68,8 @@
 
 
 【参考：今日のトレンドトピック（インスピレーション源として活用してください）】
-- [GameSpot RSS] All Call of Duty Games In Order — Call of Duty is a household name for first-person shooters, and Activision has released yearly title
-- [IGN RSS] The Rings of Power Season 3 Co-Showrunner Confirms Harfoots Will Return — Contrary to earlier reports , the Harfoots are still a part of The Lord of the Rings: The Rings of P
+- [GameSpot RSS] Marvel’s Iron Man Trailer Breakdown: Every Suit, Villain, And Gameplay Detail — EA Motive has finally revealed a first look at Marvel's Iron Man , its adaptation of the fan-favorit
+- [IGN RSS] Hulk War: Infernal Rage Is the Ultimate Bruce Banner vs. Hulk Story — Marvel Comics is kicking off 2027 with one of the biggest Hulk storylines in years. Hulk War: Infern
 
 【出力フォーマット指定】
 必ず以下のYAML Frontmatterヘッダー形式から始めてください。
@@ -78,7 +78,7 @@
 ---
 title: "物語のタイトル"
 slug: "seo-friendly-romaji-slug-based-on-title"
-pubDate: "2026-11-03 12:48:45"
+pubDate: "2026-12-04 06:56:03"
 description: "物語のあらすじ（80〜120文字程度）"
 author: "AI Storyteller"
 prompt_type: "kemono_story"
@@ -109,26 +109,26 @@ product_recommendations:
 ・服装・アクセサリは象徴的なもの0-2つに絞ってください（例: "red scarf" や "leather vest"）。
 ・4-8タグ程度にしてください。背景やシチュエーション、画質タグは含めないでください。
 ・外見はSFWにしてください。
-・character_1 と character_2 の両方を必ず定義してください。クローンによる自分同士の場合は character_2 の外見は character_1 と同一（区別のため小物・装飾のみ差異可）。
+・character_1 と character_2 の両方を必ず定義してください。もう一人の自分（character_2）の体色は黒っぽく変更してください。
 
 【キャラクター特徴のトレンドデータ（参考）】
 
 ・参考キャラクター1:
-  種族: bovid, caprine, dragon, mammal, mythological_creature, mythological_scalie, scalie, sheep
-  色: -
-  身体的特徴: 2_heads, building, cave, claws, feral, house, hydra_problems, multi_head
+  種族: canid, canine, canis, mammal, wolf
+  色: big_eyes, brown_eyes, purple_hair, short_hair, tan_body, tan_fur
+  身体的特徴: :<, absolute_territory, armwear, asian_sword, belt, big_ears, black_nose, bottomwear
   参照: -
   作品: -
 
 ・参考キャラクター2:
-  種族: badger, canid, canine, carnivoran, fennec_fox, fox, honey_badger, mammal, mustelid, true_fox
-  色: -
-  身体的特徴: bowl, chopsticks, clothed, clothing, licking, licking_lips, open_smile, self_lick
-  参照: finnick_(zootopia), honey_badger_(zootopia)
-  作品: disney, zootopia
+  種族: canid, canine, fox, lagomorph, leporid, mammal, rabbit
+  色: orange_body, orange_fur, scut_tail, short_tail, tan_body, tan_fur
+  身体的特徴: action_pose, bikini, bikini_top, black_nose, bottomwear, breasts, building, clothed
+  参照: -
+  作品: -
 
-・人気版権: disney, zootopia
-・人気artist: yakantuzura
+・人気版権: navy_seal, disney
+・人気artist: andy_234
 
 アフィリエイトの製品推薦では、人気版権・キャラクターの公式グッズまたはトレンドに関連するゲーム・書籍・グッズを推奨してください。
 

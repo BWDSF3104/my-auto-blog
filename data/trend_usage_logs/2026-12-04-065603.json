@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-12-04T06:56:03.356442+09:00",
+  "prompt_type": "kemono_story",
+  "data_file": "/home/runner/work/my-auto-blog/my-auto-blog/data/topics/latest.json",
+  "data_fetched_at": "2026-12-04T06:55:42.487145+09:00",
+  "global_ttl": {
+    "ttl_hours": 24,
+    "elapsed_hours": 0.01,
+    "expired": false
+  },
+  "per_source_ttl": {},
+  "auto_fetch": {
+    "triggered": false,
+    "success": true
+  },
+  "candidate_pool": {
+    "categories": [
+      "kemono"
+    ],
+    "total_raw": 34,
+    "after_score_filter": 34,
+    "after_rating_filter": 34,
+    "final_candidates": 2
+  },
+  "selected": [
+    {
+      "title": "Marvel’s Iron Man Trailer Breakdown: Every Suit, Villain, And Gameplay Detail",
+      "source": "GameSpot RSS",
+      "url": "https://www.gamespot.com/articles/marvels-iron-man-trailer-breakdown-every-suit-villain-and-gameplay-detail/",
+      "score": 0,
+      "category": "kemono",
+      "rating": "",
+      "description": "EA Motive has finally revealed a first look at Marvel's Iron Man , its adaptation of the fan-favorite superhero. While this is an original take on the armored hero, set during the early days of his su"
+    },
+    {
+      "title": "Hulk War: Infernal Rage Is the Ultimate Bruce Banner vs. Hulk Story",
+      "source": "IGN RSS",
+      "url": "https://www.ign.com/articles/hulk-war-infernal-rage-is-the-ultimate-bruce-banner-vs-hulk-story",
+      "score": 0,
+      "category": "kemono",
+      "rating": "",
+      "description": "Marvel Comics is kicking off 2027 with one of the biggest Hulk storylines in years. Hulk War: Infernal Rage is a crossover event that serves as the culmination of writer Phillip Kennedy Johnson and ar"
+    }
+  ],
+  "affiliate_keywords": [
+    "Every Suit  Villain  And Gamep",
+    "Infernal Rage Is"
+  ],
+  "trend_source_urls": [
+    "https://www.gamespot.com/articles/marvels-iron-man-trailer-breakdown-every-suit-villain-and-gameplay-detail/",
+    "https://www.ign.com/articles/hulk-war-infernal-rage-is-the-ultimate-bruce-banner-vs-hulk-story"
+  ]
+}

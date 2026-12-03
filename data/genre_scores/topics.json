@@ -1,5 +1,5 @@
 {
-  "scored_at": "2026-12-02T17:58:00.867235+00:00",
+  "scored_at": "2026-12-03T21:56:02.931102+00:00",
   "topics": [
     {
       "key": "https://github.com/LinKennt/LoFS-VN",
@@ -17,288 +17,213 @@
       }
     },
     {
-      "key": "https://www.gamespot.com/articles/state-of-decay-3-launches-in-early-access-this-march-but-ps5-players-will-have-to-wait/",
-      "title": "State Of Decay 3 Launches In Early Access This March, But PS5 Players Will Have To Wait",
+      "key": "https://www.gamespot.com/articles/super-smash-bros-melee-is-still-the-perfect-sequel/",
+      "title": "25 Years Later, Super Smash Bros. Melee Is Still The Perfect Sequel",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 9,
+        "fantasy": 10,
+        "cyberpunk": 19,
+        "action": 56,
+        "slice_of_life": 9,
+        "mystery": 7,
+        "historical": 8
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/how-to-recover-jasons-chapter-1-car-later-in-gta-6/",
+      "title": "How To Recover Jason’s Chapter 1 Car Later In GTA 6",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 23,
+        "fantasy": 6,
+        "cyberpunk": 39,
+        "action": 38,
+        "slice_of_life": 25,
+        "mystery": 8,
+        "historical": 8
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/this-soccer-game-captures-the-joy-of-the-sport-from-a-whole-new-perspective/",
+      "title": "This Soccer Game Captures The Joy Of The Sport From A Whole New Perspective",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 5,
+        "fantasy": 9,
+        "cyberpunk": 3,
+        "action": 23,
+        "slice_of_life": 57,
+        "mystery": 6,
+        "historical": 4
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/gta-6-legendary-sniper-rifle-alien-abduction/",
+      "title": "You Can Get Three Of The Best GTA 6 Guns At Once From This Alien Encounter",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 42,
+        "fantasy": 9,
+        "cyberpunk": 32,
+        "action": 45,
+        "slice_of_life": 8,
+        "mystery": 17,
+        "historical": 6
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/free-games-epic-games-store-mobile/1100-6530257/",
+      "title": "Here’s This Week’s Free Game From The Epic Games Store On Mobile",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 30,
+        "fantasy": 23,
+        "cyberpunk": 27,
+        "action": 42,
+        "slice_of_life": 26,
+        "mystery": 20,
+        "historical": 14
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/marvels-iron-man-trailer-breakdown-every-suit-villain-and-gameplay-detail/",
+      "title": "Marvel’s Iron Man Trailer Breakdown: Every Suit, Villain, And Gameplay Detail",
       "source": "GameSpot RSS",
       "category": "kemono",
       "scores": {
         "sf": 26,
-        "fantasy": 6,
-        "cyberpunk": 12,
-        "action": 56,
-        "slice_of_life": 12,
-        "mystery": 20,
-        "historical": 7
-      }
-    },
-    {
-      "key": "https://www.gamespot.com/articles/twitch-ceo-dan-clancy-announces-shock-departure/",
-      "title": "Twitch CEO Dan Clancy Announces Shock Departure",
-      "source": "GameSpot RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 9,
-        "fantasy": 3,
-        "cyberpunk": 14,
-        "action": 6,
-        "slice_of_life": 20,
-        "mystery": 7,
-        "historical": 5
-      }
-    },
-    {
-      "key": "https://www.gamespot.com/videos/state-of-decay-3-early-access-release-date-reveal-trailer/",
-      "title": "State of Decay 3 – Early Access Release Date Reveal Trailer",
-      "source": "GameSpot RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 21,
-        "fantasy": 6,
-        "cyberpunk": 12,
-        "action": 46,
-        "slice_of_life": 15,
-        "mystery": 18,
-        "historical": 11
-      }
-    },
-    {
-      "key": "https://www.gamespot.com/gallery/best-ps5-games/2900-3832/",
-      "title": "The Best PS5 Games In 2026",
-      "source": "GameSpot RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 25,
-        "fantasy": 29,
-        "cyberpunk": 30,
-        "action": 61,
-        "slice_of_life": 21,
-        "mystery": 26,
-        "historical": 20
-      }
-    },
-    {
-      "key": "https://www.gamespot.com/articles/marvel-iron-man-trailer/",
-      "title": "Marvel’s Iron Man Is Suiting Up For Its First Trailer This Week",
-      "source": "GameSpot RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 36,
-        "fantasy": 9,
-        "cyberpunk": 29,
-        "action": 66,
-        "slice_of_life": 9,
-        "mystery": 12,
-        "historical": 6
-      }
-    },
-    {
-      "key": "https://www.gamespot.com/articles/despite-being-a-code-in-a-box-gta-6-just-outsold-years-of-physical-games/",
-      "title": "Despite Being A Code In A Box, GTA 6 Just Outsold Years Of Physical Games",
-      "source": "GameSpot RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 12,
-        "fantasy": 7,
-        "cyberpunk": 37,
+        "fantasy": 16,
+        "cyberpunk": 18,
         "action": 69,
-        "slice_of_life": 12,
-        "mystery": 13,
-        "historical": 7
+        "slice_of_life": 10,
+        "mystery": 12,
+        "historical": 9
       }
     },
     {
-      "key": "https://www.gamespot.com/articles/pokemon-pokopia-is-getting-a-fashion-makeover-with-its-next-dlc/",
-      "title": "Pokemon Pokopia Is Getting A Fashion Makeover With Its Next DLC",
+      "key": "https://www.gamespot.com/articles/super-smash-bros-melee-was-the-reason-to-have-a-gamecube/",
+      "title": "Super Smash Bros. Melee Was The Reason To Have A GameCube",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 8,
+        "fantasy": 12,
+        "cyberpunk": 9,
+        "action": 53,
+        "slice_of_life": 11,
+        "mystery": 7,
+        "historical": 9
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/gta-6-motorcycles-have-one-terrifyingly-realistic-feature-that-riders-will-recognize/",
+      "title": "GTA 6’s Motorcycles Have One Terrifyingly Realistic Feature That Riders Will Recognize",
       "source": "GameSpot RSS",
       "category": "kemono",
       "scores": {
         "sf": 11,
-        "fantasy": 40,
-        "cyberpunk": 5,
-        "action": 22,
-        "slice_of_life": 29,
+        "fantasy": 6,
+        "cyberpunk": 33,
+        "action": 59,
+        "slice_of_life": 18,
         "mystery": 12,
         "historical": 9
       }
     },
     {
-      "key": "https://www.gamespot.com/articles/after-a-stressful-year-hela-of-mice-and-magic-is-the-heartwarming-puzzle-game-i-needed-and-its-already-discounted/",
-      "title": "After A Stressful Year, Hela: Of Mice And Magic Is The Heartwarming Puzzle Game I Needed, And It’s Already Discounted",
+      "key": "https://www.gamespot.com/articles/activision-reveals-whos-making-the-next-halo-game/",
+      "title": "Activision Reveals Who’s Making The Next Halo Game",
       "source": "GameSpot RSS",
       "category": "kemono",
       "scores": {
         "sf": 18,
-        "fantasy": 53,
-        "cyberpunk": 7,
-        "action": 12,
-        "slice_of_life": 34,
-        "mystery": 33,
-        "historical": 12
-      }
-    },
-    {
-      "key": "https://www.gamespot.com/articles/food-devil-dev-breaks-down-how-steam-screwed-the-sexy-tactics-games-launch-up/",
-      "title": "Food Devils Dev Breaks Down How Steam Screwed The Sexy Tactics Game’s Launch Up",
-      "source": "GameSpot RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 9,
-        "fantasy": 32,
-        "cyberpunk": 4,
-        "action": 16,
-        "slice_of_life": 38,
-        "mystery": 12,
-        "historical": 8
-      }
-    },
-    {
-      "key": "https://www.gamespot.com/articles/14-things-we-want-to-see-added-to-gta-6/",
-      "title": "14 Things We Want To See Added To GTA 6",
-      "source": "GameSpot RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 12,
         "fantasy": 6,
-        "cyberpunk": 21,
-        "action": 59,
-        "slice_of_life": 20,
-        "mystery": 30,
-        "historical": 8
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/rayman-legends-retold-review",
-      "title": "Rayman Legends Retold Review",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 7,
-        "fantasy": 42,
-        "cyberpunk": 5,
-        "action": 48,
-        "slice_of_life": 13,
-        "mystery": 11,
-        "historical": 9
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/the-man-with-the-bag-review-arnold-schwarzenegger",
-      "title": "The Man With the Bag Review",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 9,
-        "fantasy": 43,
-        "cyberpunk": 8,
-        "action": 34,
-        "slice_of_life": 27,
-        "mystery": 31,
-        "historical": 12
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/gta-6-players-attack-npcs-for-clear-glasses",
-      "title": "GTA 6 Has Gorgeous Glasses You Can't Buy, So Everyone Is Robbing Innocent NPCs To Get Them",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 12,
-        "fantasy": 7,
-        "cyberpunk": 42,
-        "action": 65,
-        "slice_of_life": 23,
-        "mystery": 13,
-        "historical": 7
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/invincible-vs-has-a-hilariously-messed-up-parody-of-gwen-stacys-spider-man-death-scene",
-      "title": "Invincible VS Has a Hilariously Messed Up Parody of Gwen Stacy's Spider-Man Death Scene",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 31,
-        "fantasy": 9,
-        "cyberpunk": 10,
-        "action": 40,
-        "slice_of_life": 8,
-        "mystery": 12,
-        "historical": 5
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/slopaganda-is-oxfords-word-of-the-year",
-      "title": "'Slopaganda' Is Oxford's Word of the Year",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 12,
-        "fantasy": 4,
-        "cyberpunk": 12,
-        "action": 6,
-        "slice_of_life": 25,
-        "mystery": 8,
+        "cyberpunk": 22,
+        "action": 41,
+        "slice_of_life": 6,
+        "mystery": 9,
         "historical": 6
       }
     },
     {
-      "key": "https://www.ign.com/articles/every-bioshock-game-is-coming-to-xbox-game-pass-this-month",
-      "title": "Every BioShock Game Is Coming to Xbox Game Pass This Month",
-      "source": "IGN RSS",
+      "key": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
+      "title": "Get This Week’s Epic Games Store Freebie Right Meow For Some Bookshop Fun",
+      "source": "GameSpot RSS",
       "category": "kemono",
       "scores": {
-        "sf": 28,
-        "fantasy": 7,
-        "cyberpunk": 44,
-        "action": 43,
-        "slice_of_life": 11,
-        "mystery": 39,
-        "historical": 9
+        "sf": 26,
+        "fantasy": 23,
+        "cyberpunk": 31,
+        "action": 39,
+        "slice_of_life": 37,
+        "mystery": 33,
+        "historical": 25
       }
     },
     {
-      "key": "https://www.ign.com/articles/bambu-p2s-3d-printer-deal-december-2026",
-      "title": "Save $100 Off the Bambu P2S Combo Multi-Color 3D Printer Ahead of the Holiday Season",
+      "key": "https://www.ign.com/articles/ramageddon-seems-to-be-coming-for-physical-switch-games-now-too",
+      "title": "RAMageddon Seems to Be Coming For Physical Switch Games Now, Too",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 16,
+        "fantasy": 6,
+        "cyberpunk": 17,
+        "action": 12,
+        "slice_of_life": 16,
+        "mystery": 10,
+        "historical": 4
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/samsung-nintendo-switch-2-memory-card-deal-cyber-monday-2026",
+      "title": "Last Chance to Save on These Samsung Nintendo Switch 2 Memory Card Deals During Cyber Week",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 7,
+        "fantasy": 3,
+        "cyberpunk": 16,
+        "action": 6,
+        "slice_of_life": 11,
+        "mystery": 5,
+        "historical": 4
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/amazon-audible-deal-black-friday-sale-2026",
+      "title": "Audible's Black Friday Deal Is Live: Get 3 Months for Just $0.99 Per Month Plus $20 in Audiobook Credit",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 16,
+        "fantasy": 9,
+        "cyberpunk": 14,
+        "action": 11,
+        "slice_of_life": 21,
+        "mystery": 16,
+        "historical": 11
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/bose-smart-ultra-dolby-atmos-soundbar-deal-cyber-monday-sale-2026",
+      "title": "Better Than Black Friday: Save $400 On the Bose Smart Ultra Soundbar With Dolby Atmos",
       "source": "IGN RSS",
       "category": "kemono",
       "scores": {
         "sf": 6,
-        "fantasy": 3,
-        "cyberpunk": 13,
-        "action": 3,
+        "fantasy": 2,
+        "cyberpunk": 9,
+        "action": 6,
         "slice_of_life": 18,
         "mystery": 4,
-        "historical": 3
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/four-worlds-one-canvas-petit-planet-cartoon-saloon-story-of-seasons-and-terraria-paint-their-ideal-worlds",
-      "title": "Four Worlds, One Canvas: Petit Planet, Cartoon Saloon, Story of Seasons, and Terraria Paint Their Ideal Worlds",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 17,
-        "fantasy": 48,
-        "cyberpunk": 6,
-        "action": 19,
-        "slice_of_life": 35,
-        "mystery": 9,
-        "historical": 13
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/gta-6-is-so-realistic-that-its-leaving-real-life-experts-in-awe-over-details-like-radio-towers-and-rock-formations",
-      "title": "GTA 6 Is So Realistic That It's Leaving Real-Life Experts in Awe Over Details Like Radio Towers and Rock Formations",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 18,
-        "fantasy": 6,
-        "cyberpunk": 36,
-        "action": 76,
-        "slice_of_life": 19,
-        "mystery": 14,
-        "historical": 11
+        "historical": 4
       }
     },
     {
@@ -317,153 +242,228 @@
       }
     },
     {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-02/girl-crush-tv-anime-unveils-main-staff-at-pine-jam/.244413",
-      "title": "Girl Crush TV Anime Unveils Main Staff at Pine Jam",
-      "source": "Anime News Network",
+      "key": "https://www.ign.com/articles/skydance-reportedly-signals-that-50-of-staff-in-us-and-canada-could-face-layoffs-following-warner-bros-and-paramount-merger",
+      "title": "Skydance Reportedly Signals That 50% of Staff in US and Canada Could Face Layoffs Following Warner Bros. and Paramount Merger",
+      "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 18,
-        "fantasy": 22,
-        "cyberpunk": 16,
-        "action": 31,
-        "slice_of_life": 55,
-        "mystery": 18,
-        "historical": 6
+        "sf": 12,
+        "fantasy": 3,
+        "cyberpunk": 9,
+        "action": 8,
+        "slice_of_life": 20,
+        "mystery": 7,
+        "historical": 5
       }
     },
     {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-02/the-one-piece-anime-remake-trailer-confirms-return-of-more-voices-february-4-global-debut/.244410",
-      "title": "The One Piece Anime Remake's Trailer Confirms Return of More Voices, February 4 Global Debut",
-      "source": "Anime News Network",
+      "key": "https://www.ign.com/articles/hulk-war-infernal-rage-is-the-ultimate-bruce-banner-vs-hulk-story",
+      "title": "Hulk War: Infernal Rage Is the Ultimate Bruce Banner vs. Hulk Story",
+      "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 9,
-        "fantasy": 39,
-        "cyberpunk": 6,
-        "action": 58,
-        "slice_of_life": 19,
-        "mystery": 19,
-        "historical": 19
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-02/apothecary-diaries-anime-gets-1st-mobile-puzzle-game/.244378",
-      "title": "Apothecary Diaries Anime Gets 1st Mobile Puzzle Game",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 14,
-        "fantasy": 38,
-        "cyberpunk": 6,
-        "action": 14,
-        "slice_of_life": 47,
-        "mystery": 28,
-        "historical": 46
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-02/gkids-releases-the-imaginary-anime-film-on-4k-uhd-blu-ray-in-february/.244383",
-      "title": "GKIDS Releases The Imaginary Anime Film on 4K UHD Blu-ray in February",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 35,
-        "fantasy": 61,
-        "cyberpunk": 10,
-        "action": 20,
-        "slice_of_life": 41,
-        "mystery": 15,
+        "sf": 26,
+        "fantasy": 14,
+        "cyberpunk": 5,
+        "action": 52,
+        "slice_of_life": 8,
+        "mystery": 14,
         "historical": 9
       }
     },
     {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-02/novect-announces-project-code-m-game-finalized-killuminate-title-fall-2027-launch/.244387",
-      "title": "Novect Announces Project Code M Game's Finalized Killuminate Title, Fall 2027 Launch",
-      "source": "Anime News Network",
+      "key": "https://www.ign.com/articles/sonos-arc-ultra-soundbar-deal-december-2026",
+      "title": "Save $350 Off the Sonos Arc Ultra Soundbar During the Sonos Recertified Sale",
+      "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 34,
-        "fantasy": 11,
-        "cyberpunk": 39,
-        "action": 54,
-        "slice_of_life": 11,
-        "mystery": 19,
-        "historical": 7
+        "sf": 8,
+        "fantasy": 2,
+        "cyberpunk": 11,
+        "action": 4,
+        "slice_of_life": 21,
+        "mystery": 4,
+        "historical": 3
       }
     },
     {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-02/furyu-demonbane-writer-jin-haganeya-unveil-astercord-action-game/.244385",
-      "title": "FuRyu, Demonbane Writer Jin Haganeya Unveil Astercord Action Game",
-      "source": "Anime News Network",
+      "key": "https://www.ign.com/articles/proton-black-friday-deal-brings-our-favorite-vpn-down-to-its-lowest-price-yet",
+      "title": "Proton’s Holiday Deal Brings Our Favorite VPN Down to Its Lowest Price Yet",
+      "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 35,
-        "fantasy": 31,
-        "cyberpunk": 46,
-        "action": 83,
-        "slice_of_life": 9,
-        "mystery": 14,
-        "historical": 12
+        "sf": 6,
+        "fantasy": 2,
+        "cyberpunk": 24,
+        "action": 4,
+        "slice_of_life": 16,
+        "mystery": 5,
+        "historical": 4
       }
     },
     {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-02/lufia-i-and-ii-the-sinistrals-saga-rpg-collection-launches-on-april-22/.244386",
-      "title": "Lufia I & II: The Sinistrals Saga RPG Collection Launches on April 22",
-      "source": "Anime News Network",
+      "key": "https://www.ign.com/articles/sonos-era-100-smart-speaker-deal-december-2026",
+      "title": "Save 40% Off the Popular Sonos Era 100 Smart Speaker Through the Sonos' Official Recertified Store",
+      "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 25,
-        "fantasy": 80,
-        "cyberpunk": 4,
-        "action": 55,
-        "slice_of_life": 13,
-        "mystery": 19,
-        "historical": 21
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-02/new-spice-and-wolf-season-2-latest-video-reveals-more-cast-theme-song-artists-january-13-debut/.244400",
-      "title": "New Spice & Wolf Season 2's Latest Video Reveals More Cast, Theme Song Artists, January 13 Debut",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 21,
-        "fantasy": 55,
+        "sf": 9,
+        "fantasy": 3,
         "cyberpunk": 8,
-        "action": 32,
-        "slice_of_life": 19,
-        "mystery": 35,
-        "historical": 64
+        "action": 6,
+        "slice_of_life": 25,
+        "mystery": 5,
+        "historical": 4
       }
     },
     {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-02/reincarnation-in-the-game-world-dan-katsu-anime-new-video-unveils-more-cast-and-staff-january-9-/.244399",
-      "title": "Reincarnation in the Game World Dan-Katsu Anime's New Video Unveils More Cast & Staff, January 9 Debut",
+      "key": "https://www.animenewsnetwork.com/news/2026-12-03/firefly-wedding-oreco-tachibana-new-manga-launches-in-december/.244422",
+      "title": "Firefly Wedding's Oreco Tachibana's New Manga Launches in December",
       "source": "Anime News Network",
       "category": "kemono",
       "scores": {
-        "sf": 44,
-        "fantasy": 50,
-        "cyberpunk": 18,
-        "action": 37,
-        "slice_of_life": 30,
-        "mystery": 19,
-        "historical": 12
+        "sf": 23,
+        "fantasy": 32,
+        "cyberpunk": 24,
+        "action": 30,
+        "slice_of_life": 51,
+        "mystery": 24,
+        "historical": 14
       }
     },
     {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-02/yurayura-q-tv-anime-teaser-reveals-cast-staff-april-2027-debut/.244398",
-      "title": "Yurayura Q TV Anime's Teaser Reveals Cast, Staff, April 2027 Debut",
+      "key": "https://www.animenewsnetwork.com/news/2026-12-03/men-of-the-harem-live-action-series-set-for-2027-netflix-release/.244392",
+      "title": "Men of the Harem Live-Action Series Set for 2027 Netflix Release",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 12,
+        "fantasy": 24,
+        "cyberpunk": 4,
+        "action": 33,
+        "slice_of_life": 39,
+        "mystery": 19,
+        "historical": 48
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-03/webtoon-based-live-action-series-study-group-season-2-set-for-2027-release/.244393",
+      "title": "Webtoon-Based Live-Action Series Study Group Season 2 Set for 2027 Release",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 20,
+        "fantasy": 36,
+        "cyberpunk": 16,
+        "action": 39,
+        "slice_of_life": 37,
+        "mystery": 24,
+        "historical": 13
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-03/dark-gathering-season-2-casts-koji-yusa/.244446",
+      "title": "Dark Gathering Season 2 Casts Kōji Yusa",
       "source": "Anime News Network",
       "category": "kemono",
       "scores": {
         "sf": 34,
-        "fantasy": 40,
-        "cyberpunk": 21,
-        "action": 38,
-        "slice_of_life": 36,
-        "mystery": 23,
-        "historical": 16
+        "fantasy": 58,
+        "cyberpunk": 22,
+        "action": 32,
+        "slice_of_life": 20,
+        "mystery": 29,
+        "historical": 17
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-03/matcha-made-in-heaven-manga-resumes-serialization-on-december-28/.244359",
+      "title": "Matcha Made in Heaven Manga Resumes Serialization on December 28",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 17,
+        "fantasy": 34,
+        "cyberpunk": 12,
+        "action": 28,
+        "slice_of_life": 55,
+        "mystery": 20,
+        "historical": 15
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-03/30th-detective-conan-film-teaser-hints-return-to-fateful-tropical-land/.244445",
+      "title": "30th Detective Conan Film's Teaser Hints Return to Fateful Tropical Land",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 10,
+        "fantasy": 7,
+        "cyberpunk": 6,
+        "action": 52,
+        "slice_of_life": 19,
+        "mystery": 82,
+        "historical": 9
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-03/jump-shorts-anime-film-unveils-3-stories-2027-debut/.244443",
+      "title": "Jump+ Shorts Anime Film Unveils 3 Stories, 2027 Debut",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 33,
+        "fantasy": 28,
+        "cyberpunk": 28,
+        "action": 42,
+        "slice_of_life": 39,
+        "mystery": 28,
+        "historical": 12
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-03/keiko-nishi-sayonara-gohan-manga-ends-with-3rd-volume/.244360",
+      "title": "Keiko Nishi's Sayonara Gohan Manga Ends with 3rd Volume",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 17,
+        "fantasy": 17,
+        "cyberpunk": 10,
+        "action": 27,
+        "slice_of_life": 63,
+        "mystery": 18,
+        "historical": 23
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-03/acacia-good-smile-company-reveals-magical-girl-taboo-village-game-april-27-release-on-steam/.244388",
+      "title": "Acacia, Good Smile Company Reveals Magical Girl Taboo Village Game's April 27 Release on Steam",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 27,
+        "fantasy": 46,
+        "cyberpunk": 18,
+        "action": 32,
+        "slice_of_life": 34,
+        "mystery": 33,
+        "historical": 12
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-03/game-developer-haze-denki-good-smile-company-reveals-new-game-by-needy-streamer-overload-writer-/.244396",
+      "title": "Game Developer Haze Denki, Good Smile Company Reveals New Game by Needy Streamer Overload Writer nyalra",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 22,
+        "fantasy": 17,
+        "cyberpunk": 27,
+        "action": 29,
+        "slice_of_life": 48,
+        "mystery": 26,
+        "historical": 6
       }
     },
     {
@@ -497,18 +497,18 @@
       }
     },
     {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-01/miracle-girls-manga-creator-nami-akimoto-dies-at-58/.244369",
-      "title": "Miracle Girls Manga Creator Nami Akimoto Dies at 58\n      Akimoto's numerous other shōjo, josei titles include Ultra Cute, Miyo",
+      "key": "https://www.animenewsnetwork.com/news/2026-12-03/space-battleship-yamato-remake-gets-new-sequel-project/.244440",
+      "title": "Space Battleship Yamato Remake Gets New Sequel Project\n      Chief director/writer Harutoshi Fukui, writer Hideki Oka, designer Nobuteru Yūki return at Satelight",
       "source": "Anime News Network",
       "category": "kemono",
       "scores": {
-        "sf": 13,
-        "fantasy": 36,
-        "cyberpunk": 3,
-        "action": 14,
-        "slice_of_life": 54,
-        "mystery": 13,
-        "historical": 5
+        "sf": 68,
+        "fantasy": 8,
+        "cyberpunk": 22,
+        "action": 47,
+        "slice_of_life": 10,
+        "mystery": 12,
+        "historical": 14
       }
     },
     {
@@ -1336,6 +1336,6 @@
       }
     }
   ],
-  "api_calls": 31,
-  "cache_hits": 62
+  "api_calls": 30,
+  "cache_hits": 63
 }
