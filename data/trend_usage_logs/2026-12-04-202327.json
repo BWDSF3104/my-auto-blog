@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-12-04T20:23:27.130276+09:00",
+  "prompt_type": "kemono_story",
+  "data_file": "/home/runner/work/my-auto-blog/my-auto-blog/data/topics/latest.json",
+  "data_fetched_at": "2026-12-04T20:23:06.955697+09:00",
+  "global_ttl": {
+    "ttl_hours": 24,
+    "elapsed_hours": 0.01,
+    "expired": false
+  },
+  "per_source_ttl": {},
+  "auto_fetch": {
+    "triggered": false,
+    "success": true
+  },
+  "candidate_pool": {
+    "categories": [
+      "kemono"
+    ],
+    "total_raw": 34,
+    "after_score_filter": 34,
+    "after_rating_filter": 34,
+    "final_candidates": 2
+  },
+  "selected": [
+    {
+      "title": "Larian Studios Share New Divinity Details With Promises That It Will Be Even More Massive and Interactive Than Baldur's Gate 3",
+      "source": "IGN RSS",
+      "url": "https://www.ign.com/articles/larian-studios-share-new-divinity-details-with-promises-that-it-will-be-even-more-massive-and-interactive-than-baldurs-gate-3",
+      "score": 0,
+      "category": "kemono",
+      "rating": "",
+      "description": "Larian Studios has shared a few exciting updates on Divinity, though there's still no word on a release date just yet. Divinity was first revealed at The Game Awards last year in a wild trailer that w"
+    },
+    {
+      "title": "Giant Ojosama Anime's Video Reveals More Cast, Opening Song, January 11 TV Debut",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-03/giant-ojosama-anime-video-reveals-more-cast-opening-song-january-11-tv-debut/.244450",
+      "score": 0,
+      "category": "kemono",
+      "rating": "",
+      "description": ""
+    }
+  ],
+  "affiliate_keywords": [
+    "Larian Studios Share",
+    "Giant Ojosama Anime s"
+  ],
+  "trend_source_urls": [
+    "https://www.ign.com/articles/larian-studios-share-new-divinity-details-with-promises-that-it-will-be-even-more-massive-and-interactive-than-baldurs-gate-3",
+    "https://www.animenewsnetwork.com/news/2026-12-03/giant-ojosama-anime-video-reveals-more-cast-opening-song-january-11-tv-debut/.244450"
+  ]
+}
