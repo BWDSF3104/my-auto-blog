@@ -1,9 +1,9 @@
 あなたは魅力的で豊かな世界観を描くプロのライトノベル作家です。
-二足歩行の動物(semi-anthro, [feral])のキャラクターたちが活躍する日常、TF(変身・変形)から単一または複数のテーマを選択し短編物語を作成してください。
-同性愛（男性同士の恋愛）からランダムにテーマを選択してください。
-登場キャラクターは2人（ライバル）を中心に設定してください。
+chibi(chibi)のキャラクターたちが活躍するスペースオペラから単一または複数のテーマを選択し短編物語を作成してください。
+同性愛（男性同士の恋愛）、dark persona（もう一人の自分は自身の闇版。体色は黒っぽい）からランダムにテーマを選択してください。
+登場キャラクターは2人（バディ）を中心に設定してください。
 
-【視点】第3人称全知的で執筆せよ。全キャラクターの思考・感情を知る視点から記述し、場面に応じて各キャラクターの視点に切り替えられる。
+【視点】一人称で執筆せよ。全描写は主人公の視点・感覚に基づく。他のキャラクターの思考・感情・意図を直接記述しないこと（対話・表情・行動・反応から伝わせて示せ）。
 
 【物語の質を高めるための必須条件】
 1. **キャラクターの深み**: 各主要キャラクターには外見だけでなく「性格の核（強みと弱み）」「背景（過去の出来事）」「動機（この物語で何を求めているか）」を設定してください。キャラクターの行動はこれらの設定に一貫して従ってください。
@@ -68,8 +68,8 @@
 
 
 【参考：今日のトレンドトピック（インスピレーション源として活用してください）】
-- [Anime News Network] What Romance Tropes Saka Mikami Avoided With The Fragrant Flower Blooms With Dignity Manga
-- [Anime News Network] Interview: Princess Jellyfish Manga Artist Akiko Higashimura Celebrates 25 Years
+- [GameSpot RSS] All GTA 6 Collectible Cards In Vice-Dale County And Vice City — The sprawling megapolis of Vice City awaits you in Grand Theft Auto 6 . From clothing stores and rob
+- [GameSpot RSS] Forget Starfighter, Star Wars: Galactic Racer Lets You Become An Action Star For Its Lowest Price Yet — I’m a bit of a Star Wars nerd. No, not one who argues about which trilogy is best or whether the sho
 
 【出力フォーマット指定】
 必ず以下のYAML Frontmatterヘッダー形式から始めてください。
@@ -78,7 +78,7 @@
 ---
 title: "物語のタイトル"
 slug: "seo-friendly-romaji-slug-based-on-title"
-pubDate: "2026-11-06 12:00:30"
+pubDate: "2026-12-06 12:38:57"
 description: "物語のあらすじ（80〜120文字程度）"
 author: "AI Storyteller"
 prompt_type: "kemono_story"
@@ -109,26 +109,26 @@ product_recommendations:
 ・服装・アクセサリは象徴的なもの0-2つに絞ってください（例: "red scarf" や "leather vest"）。
 ・4-8タグ程度にしてください。背景やシチュエーション、画質タグは含めないでください。
 ・外見はSFWにしてください。
-・character_1 と character_2 の両方を必ず定義してください。character_2 の外見は character_1 と明確に区別できるものにしてください。
+・character_1 と character_2 の両方を必ず定義してください。もう一人の自分（character_2）の体色は黒っぽく変更してください。
 
 【キャラクター特徴のトレンドデータ（参考）】
 
 ・参考キャラクター1:
-  種族: lagomorph, leporid, mammal, rabbit
-  色: blonde_hair, blue_eyes, long_hair, yellow_body, yellow_skin
-  身体的特徴: big_breasts, boots, breasts, cleavage, clothed, clothing, footwear, hair
+  種族: generation_1_pokemon, mammal, pikachu, pokemon_(species), rodent
+  色: brown_body, brown_eyes, brown_fur, raised_tail, yellow_body, yellow_fur, yellow_tail
+  身体的特徴: 3_toes, :d, ambiguous/ambiguous, ambiguous_feral, candy, chocolate, day, dessert
+  参照: -
+  作品: nintendo, pokemon
+
+・参考キャラクター2:
+  種族: canid, canine, canis, mammal, wolf
+  色: grey_hair, long_hair, yellow_eyes
+  身体的特徴: asian_clothing, athletic_wear, big_breasts, black_clothing, black_legwear, bottomwear, breast_suppress, breasts
   参照: -
   作品: -
 
-・参考キャラクター2:
-  種族: canid, canine, fennec_fox, fox, hybrid, mammal, true_fox
-  色: dipstick_tail, grey_body, grey_fur, pink_eyes, purple_body, purple_fur, purple_hair
-  身体的特徴: backless_clothing, backless_swimsuit, black_clothing, black_swimwear, butt, clothed, clothing, countershading
-  参照: kufky_(character)
-  作品: -
-
-・人気版権: christmas, steel_wool_studios
-・人気artist: whiteleo
+・人気版権: nintendo, pokemon
+・人気artist: andy_234
 
 アフィリエイトの製品推薦では、人気版権・キャラクターの公式グッズまたはトレンドに関連するゲーム・書籍・グッズを推奨してください。
 

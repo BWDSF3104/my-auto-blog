@@ -1,5 +1,5 @@
 {
-  "scored_at": "2026-12-05T04:00:17.317600+00:00",
+  "scored_at": "2026-12-06T03:38:56.925333+00:00",
   "topics": [
     {
       "key": "https://github.com/LinKennt/LoFS-VN",
@@ -14,6 +14,111 @@
         "slice_of_life": 50,
         "mystery": 24,
         "historical": 12
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/all-the-guns-weapons-and-other-useful-items-in-fortnite-infinite/",
+      "title": "All The Guns, Weapons, And Other Useful Items In Fortnite Infinite",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 10,
+        "fantasy": 8,
+        "cyberpunk": 20,
+        "action": 52,
+        "slice_of_life": 7,
+        "mystery": 9,
+        "historical": 8
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/lets-take-a-closer-look-at-the-fortnite-infinite-map/",
+      "title": "Let’s Take A Closer Look At The Fortnite Infinite Map",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 21,
+        "fantasy": 8,
+        "cyberpunk": 18,
+        "action": 43,
+        "slice_of_life": 11,
+        "mystery": 12,
+        "historical": 7
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/meet-leonida-man-the-worst-thing-to-happen-to-gta-6/",
+      "title": "Meet Leonida Man, The Worst Thing To Happen To GTA 6",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 9,
+        "fantasy": 6,
+        "cyberpunk": 11,
+        "action": 42,
+        "slice_of_life": 21,
+        "mystery": 21,
+        "historical": 57
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/videos/how-quickly-can-we-make-jason-irredeemable-in-gta-6-leonida-man-chapter-1/",
+      "title": "How Quickly Can We Make Jason Irredeemable in GTA 6? – Leonida Man: Chapter 1",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 13,
+        "fantasy": 4,
+        "cyberpunk": 32,
+        "action": 47,
+        "slice_of_life": 19,
+        "mystery": 18,
+        "historical": 7
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/wholesome-snack-direct-2026-every-game-reveal-and-announcement/",
+      "title": "Wholesome Snack Direct 2026: Every Game Reveal And Announcement",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 8,
+        "fantasy": 10,
+        "cyberpunk": 8,
+        "action": 15,
+        "slice_of_life": 26,
+        "mystery": 8,
+        "historical": 7
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/everything-new-in-fortnite-infinite-chapter-8/",
+      "title": "Everything New In Fortnite Infinite (Chapter 8)",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 9,
+        "fantasy": 6,
+        "cyberpunk": 25,
+        "action": 35,
+        "slice_of_life": 11,
+        "mystery": 11,
+        "historical": 6
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/forget-starfighter-star-wars-galactic-racer-lets-you-become-an-action-star-for-its-lowest-price-yet/",
+      "title": "Forget Starfighter, Star Wars: Galactic Racer Lets You Become An Action Star For Its Lowest Price Yet",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 76,
+        "fantasy": 20,
+        "cyberpunk": 21,
+        "action": 48,
+        "slice_of_life": 8,
+        "mystery": 10,
+        "historical": 7
       }
     },
     {
@@ -62,108 +167,123 @@
       }
     },
     {
-      "key": "https://www.gamespot.com/articles/gta-6-collectible-cards-kelly-county-port-gellhorn/",
-      "title": "All GTA 6 Collectible Cards In Kelly County",
-      "source": "GameSpot RSS",
+      "key": "https://www.ign.com/articles/road-house-2-release-date-set-for-march-2027-with-shirtless-jake-gyllenhaal-poster-ahead-of-first-trailer",
+      "title": "Road House 2 Release Date Set for March 2027 With Shirtless Jake Gyllenhaal Poster Ahead of First Trailer",
+      "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 18,
-        "fantasy": 7,
-        "cyberpunk": 30,
-        "action": 60,
-        "slice_of_life": 15,
-        "mystery": 18,
-        "historical": 9
+        "sf": 6,
+        "fantasy": 3,
+        "cyberpunk": 5,
+        "action": 71,
+        "slice_of_life": 11,
+        "mystery": 10,
+        "historical": 6
       }
     },
     {
-      "key": "https://www.gamespot.com/articles/gta-6-scarface-little-friend-easter-egg/",
-      "title": "Say Hello To My Little GTA 6 Scarface Easter Egg And Rewards",
-      "source": "GameSpot RSS",
+      "key": "https://www.ign.com/articles/vought-rising-reveals-early-2027-release-date-with-trailer-teasing-americas-early-supe-struggles",
+      "title": "Vought Rising Reveals Early 2027 Release Date With Trailer Teasing America's Early Supe Struggles",
+      "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 13,
-        "fantasy": 7,
-        "cyberpunk": 39,
-        "action": 66,
-        "slice_of_life": 15,
+        "sf": 43,
+        "fantasy": 9,
+        "cyberpunk": 29,
+        "action": 59,
+        "slice_of_life": 12,
         "mystery": 17,
-        "historical": 9
+        "historical": 14
       }
     },
     {
-      "key": "https://www.gamespot.com/articles/gta-6-pet-cemetery-black-cat-benson-real-estate/",
-      "title": "How To Solve The Mystery Of The Black Cat And Pet Cemetery In GTA 6",
-      "source": "GameSpot RSS",
+      "key": "https://www.ign.com/articles/best-deals-for-december-5-2026",
+      "title": "The Best Deals Today: Nintendo Switch 2 Console, Onimusha: Way of the Sword, Metaphor: ReFantazio, and More",
+      "source": "IGN RSS",
       "category": "kemono",
       "scores": {
         "sf": 24,
-        "fantasy": 7,
-        "cyberpunk": 25,
-        "action": 68,
+        "fantasy": 45,
+        "cyberpunk": 17,
+        "action": 45,
         "slice_of_life": 17,
-        "mystery": 36,
+        "mystery": 18,
+        "historical": 22
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/fortnite-breaks-world-record-after-more-than-18-million-players-tune-in-to-drakes-out-of-time-concert",
+      "title": "Fortnite Breaks World Record After More Than 19 Million Players Tune in to Drake's Out of Time Concert",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 14,
+        "fantasy": 13,
+        "cyberpunk": 22,
+        "action": 32,
+        "slice_of_life": 13,
+        "mystery": 9,
+        "historical": 6
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/fortnite-infinite-everything-announced-out-of-time-reveals-new-map-patch-notes-and-more",
+      "title": "Fortnite Infinite Everything Announced: Out of Time Reveals, New Map, Patch Notes, and More",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 29,
+        "fantasy": 18,
+        "cyberpunk": 21,
+        "action": 47,
+        "slice_of_life": 11,
+        "mystery": 15,
         "historical": 9
       }
     },
     {
-      "key": "https://www.gamespot.com/articles/gta-6-spectacles-reading-glasses-clear-glasses/",
-      "title": "If You Want Reading Glasses In GTA 6, You’ll Have To Fight For Them",
-      "source": "GameSpot RSS",
+      "key": "https://www.ign.com/articles/fortnite-infinite-kicks-off-new-era-with-major-gameplay-changes-in-launch-trailer",
+      "title": "Fortnite Infinite Kicks Off New Era With Major Gameplay Changes in Launch Trailer",
+      "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 14,
-        "fantasy": 6,
-        "cyberpunk": 42,
-        "action": 69,
-        "slice_of_life": 19,
-        "mystery": 16,
-        "historical": 12
+        "sf": 22,
+        "fantasy": 16,
+        "cyberpunk": 19,
+        "action": 53,
+        "slice_of_life": 8,
+        "mystery": 9,
+        "historical": 8
       }
     },
     {
-      "key": "https://www.gamespot.com/articles/all-gold-vehicles-and-locations-in-gta-6/",
-      "title": "All Gold Vehicles And Locations In GTA 6",
-      "source": "GameSpot RSS",
+      "key": "https://www.ign.com/articles/another-99-incredible-details-in-gta-6",
+      "title": "Another 99 Incredible Details in GTA 6",
+      "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 12,
-        "fantasy": 5,
-        "cyberpunk": 35,
-        "action": 60,
-        "slice_of_life": 19,
-        "mystery": 14,
-        "historical": 7
+        "sf": 18,
+        "fantasy": 8,
+        "cyberpunk": 38,
+        "action": 75,
+        "slice_of_life": 21,
+        "mystery": 17,
+        "historical": 14
       }
     },
     {
-      "key": "https://www.gamespot.com/articles/the-gta-6-story-wont-take-you-to-lummox-county-but-heres-why-you-should-make-time-for-it-anyway/",
-      "title": "The GTA 6 Story Won’t Take You To Lummox County, But Here’s Why You Should Make Time For It Anyway",
-      "source": "GameSpot RSS",
+      "key": "https://www.ign.com/articles/ray-gunn-pride-and-prejudice-and-8-more-of-our-most-anticipated-tv-shows-and-movies-streaming-in-december",
+      "title": "Ray Gunn, Pride and Prejudice, and 8 More of Our Most Anticipated TV Shows and Movies Streaming in December",
+      "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 19,
-        "fantasy": 7,
-        "cyberpunk": 30,
-        "action": 62,
-        "slice_of_life": 29,
-        "mystery": 22,
-        "historical": 11
-      }
-    },
-    {
-      "key": "https://www.gamespot.com/articles/in-gta-6-the-most-dangerous-crime-is-texting-and-driving/",
-      "title": "In GTA 6, The Most Dangerous Crime Is Texting And Driving",
-      "source": "GameSpot RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 16,
-        "fantasy": 5,
-        "cyberpunk": 43,
-        "action": 60,
-        "slice_of_life": 25,
-        "mystery": 20,
-        "historical": 7
+        "sf": 13,
+        "fantasy": 18,
+        "cyberpunk": 6,
+        "action": 23,
+        "slice_of_life": 53,
+        "mystery": 36,
+        "historical": 43
       }
     },
     {
@@ -197,273 +317,153 @@
       }
     },
     {
-      "key": "https://www.ign.com/articles/spider-man-beyond-the-spider-verse-teaser-suggests-brand-new-day-post-credits-scene-was-pointing-to-miles-morales-all-along",
-      "title": "Spider-Man: Beyond the Spider-Verse Teaser Suggests Brand New Day Post-Credits Scene Was Pointing to Miles Morales All Along",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 18,
-        "fantasy": 22,
-        "cyberpunk": 9,
-        "action": 58,
-        "slice_of_life": 10,
-        "mystery": 13,
-        "historical": 6
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/above-the-below-review",
-      "title": "Above the Below Review",
-      "source": "IGN RSS",
+      "key": "https://www.animenewsnetwork.com/news/2026-12-05/that-time-i-got-reincarnated-as-a-slime-side-story-novels-delayed-to-february-27/.244507",
+      "title": "That Time I Got Reincarnated as a Slime Side Story Novels Delayed to February 27",
+      "source": "Anime News Network",
       "category": "kemono",
       "scores": {
         "sf": 19,
-        "fantasy": 22,
-        "cyberpunk": 8,
-        "action": 15,
-        "slice_of_life": 46,
-        "mystery": 36,
-        "historical": 21
+        "fantasy": 78,
+        "cyberpunk": 4,
+        "action": 47,
+        "slice_of_life": 26,
+        "mystery": 13,
+        "historical": 22
       }
     },
     {
-      "key": "https://www.ign.com/articles/marvels-iron-man-was-reportedly-removed-from-the-game-awards-following-gameplay-leak",
-      "title": "Marvel's Iron Man Was Reportedly Removed From The Game Awards Following Gameplay Leak",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 27,
-        "fantasy": 10,
-        "cyberpunk": 27,
-        "action": 57,
-        "slice_of_life": 10,
-        "mystery": 14,
-        "historical": 9
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/first-trailer-for-spider-man-beyond-the-spider-verse-showing-in-certain-spider-man-brand-new-day-screenings",
-      "title": "First Trailer for Spider-Man: Beyond the Spider-Verse Showing in Certain Spider-Man: Brand New Day Screenings",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 25,
-        "fantasy": 31,
-        "cyberpunk": 9,
-        "action": 58,
-        "slice_of_life": 16,
-        "mystery": 14,
-        "historical": 6
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/carly-rae-jepsen-plays-gta-6-in-new-video-featuring-one-of-the-games-best-missions",
-      "title": "Carly Rae Jepsen Plays GTA 6 in New Video Featuring One of the Game's Best Missions",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 10,
-        "fantasy": 4,
-        "cyberpunk": 24,
-        "action": 35,
-        "slice_of_life": 21,
-        "mystery": 14,
-        "historical": 7
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/pokemon-gets-runway-ready-with-30th-anniversary-gcds-luxury-fashion-collab",
-      "title": "Pokémon Gets Runway Ready With 30th Anniversary GCDS Luxury Fashion Collab",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 7,
-        "fantasy": 23,
-        "cyberpunk": 5,
-        "action": 7,
-        "slice_of_life": 22,
-        "mystery": 5,
-        "historical": 4
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/arkham-horror-the-card-game-is-coming-to-pc-and-mac-in-2027",
-      "title": "Arkham Horror: The Card Game Is Coming to PC and Mac in 2027",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 41,
-        "fantasy": 34,
-        "cyberpunk": 7,
-        "action": 14,
-        "slice_of_life": 10,
-        "mystery": 52,
-        "historical": 14
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/fortnite-confirms-extended-treasure-hours-after-fans-campaign-for-the-pirate-token-at-seasons-end",
-      "title": "Fortnite Confirms Extended Treasure Hours After Fans Campaign for the Pirate Token at Season's End",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 8,
-        "fantasy": 13,
-        "cyberpunk": 21,
-        "action": 26,
-        "slice_of_life": 11,
-        "mystery": 11,
-        "historical": 7
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-04/street-fighter-duel-smartphone-rpg-to-end-global-service-on-march-1/.244344",
-      "title": "Street Fighter: Duel Smartphone RPG to End Global Service on March 1",
+      "key": "https://www.animenewsnetwork.com/news/2026-12-05/cherry-magic-manga-creator-yu-toyota-to-launch-new-series/.244417",
+      "title": "Cherry Magic! Manga Creator Yū Toyota to Launch New Series",
       "source": "Anime News Network",
       "category": "kemono",
       "scores": {
         "sf": 16,
-        "fantasy": 15,
-        "cyberpunk": 25,
-        "action": 53,
-        "slice_of_life": 9,
-        "mystery": 10,
+        "fantasy": 29,
+        "cyberpunk": 6,
+        "action": 20,
+        "slice_of_life": 70,
+        "mystery": 17,
         "historical": 10
       }
     },
     {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-04/midori-tayama-k-pop-themed-manga-girl-crush-resumes-serialization/.244301",
-      "title": "Midori Tayama's K-Pop-Themed Manga Girl Crush  Resumes Serialization",
+      "key": "https://www.animenewsnetwork.com/news/2026-12-05/the-apothecary-diaries-film-streams-final-trailer/.244504",
+      "title": "The Apothecary Diaries Film Streams Final Trailer",
       "source": "Anime News Network",
       "category": "kemono",
       "scores": {
-        "sf": 10,
-        "fantasy": 8,
-        "cyberpunk": 7,
-        "action": 15,
-        "slice_of_life": 68,
-        "mystery": 10,
-        "historical": 5
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-04/webtoon-based-live-action-series-nameless-lantern-to-debut-in-2027/.244467",
-      "title": "Webtoon-Based Live-Action Series Nameless Lantern to Debut in 2027",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 36,
-        "fantasy": 33,
-        "cyberpunk": 29,
-        "action": 53,
-        "slice_of_life": 18,
-        "mystery": 23,
-        "historical": 9
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-04/omniscient-reader-wins-grand-prize-at-2026-world-webtoon-awards/.244466",
-      "title": "Omniscient Reader Wins Grand Prize at 2026 World Webtoon Awards",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 41,
-        "fantasy": 50,
-        "cyberpunk": 32,
-        "action": 39,
-        "slice_of_life": 25,
-        "mystery": 26,
-        "historical": 12
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-04/new-live-action-hana-kimi-series-casts-manahiro-ishikawa/.244347",
-      "title": "New Live-Action Hana-Kimi Series Casts Manahiro Ishikawa",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 12,
-        "fantasy": 28,
-        "cyberpunk": 8,
-        "action": 36,
+        "sf": 8,
+        "fantasy": 32,
+        "cyberpunk": 3,
+        "action": 22,
         "slice_of_life": 49,
-        "mystery": 22,
-        "historical": 25
+        "mystery": 44,
+        "historical": 82
       }
     },
     {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-04/ai-okaue-roar-a-star-in-the-abyss-manga-resumes-after-almost-2-years/.244358",
-      "title": "Ai Okaue's Roar: A Star in the Abyss Manga Resumes After Almost 2 Years",
+      "key": "https://www.animenewsnetwork.com/news/2026-12-05/murcielago-anime-new-video-unveils-more-cast-theme-songs-january-9-debut/.244502",
+      "title": "Murciélago Anime's New Video Unveils More Cast, Theme Songs, January 9 Debut",
       "source": "Anime News Network",
       "category": "kemono",
       "scores": {
-        "sf": 26,
-        "fantasy": 40,
-        "cyberpunk": 17,
-        "action": 55,
-        "slice_of_life": 25,
-        "mystery": 25,
-        "historical": 11
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-04/panzer-dragoon-ii-zwei-remake-game-launches-january-21/.244419",
-      "title": "Panzer Dragoon II Zwei: Remake Game Launches January 21",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 20,
-        "fantasy": 13,
-        "cyberpunk": 31,
-        "action": 75,
-        "slice_of_life": 6,
-        "mystery": 8,
-        "historical": 9
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-04/he-does-a-body-good-anime-video-reveals-theme-song-december-11-debut/.244468",
-      "title": "He Does a Body Good Anime's Video Reveals Theme Song, December 11 Debut",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 29,
-        "fantasy": 20,
+        "sf": 27,
+        "fantasy": 42,
         "cyberpunk": 22,
-        "action": 64,
-        "slice_of_life": 32,
-        "mystery": 22,
-        "historical": 10
+        "action": 46,
+        "slice_of_life": 34,
+        "mystery": 29,
+        "historical": 14
       }
     },
     {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-04/booty-royale-never-go-down-without-a-fight-anime-reveals-theme-song-artist-january-3-debut/.244470",
-      "title": "Booty Royale: Never Go Down Without a Fight! Anime Reveals Theme Song Artist, January 3 Debut",
+      "key": "https://www.animenewsnetwork.com/news/2026-12-05/red-riding-hood-a-detective-story-anime-2nd-video-unveils-more-cast-songs-january-11-debut/.244496",
+      "title": "Red Riding Hood: A Detective Story Anime's 2nd Video Unveils More Cast, Songs, January 11 Debut",
       "source": "Anime News Network",
       "category": "kemono",
       "scores": {
-        "sf": 31,
-        "fantasy": 47,
-        "cyberpunk": 16,
-        "action": 64,
-        "slice_of_life": 24,
-        "mystery": 19,
+        "sf": 18,
+        "fantasy": 34,
+        "cyberpunk": 17,
+        "action": 33,
+        "slice_of_life": 27,
+        "mystery": 68,
         "historical": 13
       }
     },
     {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-04/ghost-mikawa-takami-nobi-sotsugyo-album-no-kanojo-tachi-manga-gets-tv-anime/.244478",
-      "title": "Ghost Mikawa, Takami Nobi's Sotsugyō Album no Kanojo-tachi Manga Gets TV Anime",
+      "key": "https://www.animenewsnetwork.com/news/2026-12-05/onegai-aipri-tv-anime-gets-2nd-season/.244495",
+      "title": "Onegai AiPri TV Anime Gets 2nd Season",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 28,
+        "fantasy": 28,
+        "cyberpunk": 28,
+        "action": 28,
+        "slice_of_life": 48,
+        "mystery": 19,
+        "historical": 7
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-05/mercedes-and-the-waning-moon-tv-anime-reveals-3rd-promo-video-theme-song-artists/.244488",
+      "title": "Mercedes and the Waning Moon TV Anime Reveals 3rd Promo Video, Theme Song Artists",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 40,
+        "fantasy": 38,
+        "cyberpunk": 31,
+        "action": 48,
+        "slice_of_life": 33,
+        "mystery": 36,
+        "historical": 14
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-05/emaqi-adds-ginva-dont-call-it-blue-4-more-manga-in-december/.244480",
+      "title": "emaqi Adds Ginva, Don't Call It Blue, 4 More Manga in December",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 34,
+        "fantasy": 41,
+        "cyberpunk": 28,
+        "action": 40,
+        "slice_of_life": 41,
+        "mystery": 31,
+        "historical": 18
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-05/new-n-american-based-yuri-manga-publisher-prism-shell-announces-1st-3-licenses/.244486",
+      "title": "New N. American-Based Yuri Manga Publisher Prism Shell Announces 1st 3 Licenses",
       "source": "Anime News Network",
       "category": "kemono",
       "scores": {
         "sf": 23,
-        "fantasy": 29,
-        "cyberpunk": 15,
-        "action": 30,
-        "slice_of_life": 53,
-        "mystery": 32,
-        "historical": 13
+        "fantasy": 33,
+        "cyberpunk": 26,
+        "action": 43,
+        "slice_of_life": 30,
+        "mystery": 19,
+        "historical": 11
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-05/independent-manga-alliance-to-launch-crowdfunding-campaign-to-release-shuho-sato-give-my-regards-to-/.244485",
+      "title": "Independent Manga Alliance to Launch Crowdfunding Campaign to Release Shuho Sato's Give My Regards to Black Jack Manga",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 10,
+        "fantasy": 18,
+        "cyberpunk": 9,
+        "action": 25,
+        "slice_of_life": 34,
+        "mystery": 20,
+        "historical": 14
       }
     },
     {
@@ -1351,6 +1351,6 @@
       }
     }
   ],
-  "api_calls": 31,
-  "cache_hits": 63
+  "api_calls": 26,
+  "cache_hits": 68
 }
