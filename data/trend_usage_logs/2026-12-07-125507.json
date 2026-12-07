@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-12-07T12:55:07.549715+09:00",
+  "prompt_type": "kemono_story",
+  "data_file": "/home/runner/work/my-auto-blog/my-auto-blog/data/topics/latest.json",
+  "data_fetched_at": "2026-12-07T12:54:36.511458+09:00",
+  "global_ttl": {
+    "ttl_hours": 24,
+    "elapsed_hours": 0.01,
+    "expired": false
+  },
+  "per_source_ttl": {},
+  "auto_fetch": {
+    "triggered": false,
+    "success": true
+  },
+  "candidate_pool": {
+    "categories": [
+      "kemono"
+    ],
+    "total_raw": 35,
+    "after_score_filter": 35,
+    "after_rating_filter": 35,
+    "final_candidates": 2
+  },
+  "selected": [
+    {
+      "title": "All Underwater Burg Facility Locations In GTA 6",
+      "source": "GameSpot RSS",
+      "url": "https://www.gamespot.com/articles/gta-6-underweater-burg-facilities-habs/",
+      "score": 0,
+      "category": "kemono",
+      "rating": "",
+      "description": "You’ll find a ton of cool stuff as you explore Leonida in Grand Theft Auto 6 . However, some secrets are actually far from land. Instead, you’ll discover them in the very depths of the ocean. These ha"
+    },
+    {
+      "title": "Road House 2 Release Date Set for March 2027 With Shirtless Jake Gyllenhaal Poster Ahead of First Trailer",
+      "source": "IGN RSS",
+      "url": "https://www.ign.com/articles/road-house-2-release-date-set-for-march-2027-with-shirtless-jake-gyllenhaal-poster-ahead-of-first-trailer",
+      "score": 0,
+      "category": "kemono",
+      "rating": "",
+      "description": "Prime Video has revealed a shirtless Jake Gyllenhaal poster and a March 2027 release date for Road House 2 ahead of the premiere of its first trailer. An update on the sequel to the 2024 remake arrive"
+    }
+  ],
+  "affiliate_keywords": [
+    "All Underwater Burg Facility L",
+    "Road House Release"
+  ],
+  "trend_source_urls": [
+    "https://www.gamespot.com/articles/gta-6-underweater-burg-facilities-habs/",
+    "https://www.ign.com/articles/road-house-2-release-date-set-for-march-2027-with-shirtless-jake-gyllenhaal-poster-ahead-of-first-trailer"
+  ]
+}

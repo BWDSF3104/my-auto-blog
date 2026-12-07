@@ -1,5 +1,5 @@
 {
-  "scored_at": "2026-12-06T03:38:56.925333+00:00",
+  "scored_at": "2026-12-07T03:55:06.905989+00:00",
   "topics": [
     {
       "key": "https://github.com/LinKennt/LoFS-VN",
@@ -13,6 +13,81 @@
         "action": 14,
         "slice_of_life": 50,
         "mystery": 24,
+        "historical": 12
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/my-favorite-part-of-marathon-is-the-part-i-used-to-hate/",
+      "title": "My Favorite Part Of Marathon Is The Part I Used To Hate",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 56,
+        "fantasy": 12,
+        "cyberpunk": 47,
+        "action": 44,
+        "slice_of_life": 11,
+        "mystery": 31,
+        "historical": 12
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/gta-6-collectible-cards-lummox-county/",
+      "title": "All GTA 6 Collectible Cards In Lummox County",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 15,
+        "fantasy": 6,
+        "cyberpunk": 28,
+        "action": 68,
+        "slice_of_life": 18,
+        "mystery": 20,
+        "historical": 11
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/gta-6-collectible-cards-leonard-county-belville-waning-sands/",
+      "title": "All GTA 6 Collectible Cards In Leonard County",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 15,
+        "fantasy": 5,
+        "cyberpunk": 33,
+        "action": 76,
+        "slice_of_life": 19,
+        "mystery": 18,
+        "historical": 7
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/gta-6-four-horses-monument-leonidan-supremacy/",
+      "title": "How To Solve The Four Horses Monument Puzzle In GTA 6",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 24,
+        "fantasy": 8,
+        "cyberpunk": 42,
+        "action": 58,
+        "slice_of_life": 16,
+        "mystery": 43,
+        "historical": 14
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/gta-6-underweater-burg-facilities-habs/",
+      "title": "All Underwater Burg Facility Locations In GTA 6",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 28,
+        "fantasy": 11,
+        "cyberpunk": 32,
+        "action": 64,
+        "slice_of_life": 13,
+        "mystery": 25,
         "historical": 12
       }
     },
@@ -92,78 +167,93 @@
       }
     },
     {
-      "key": "https://www.gamespot.com/articles/everything-new-in-fortnite-infinite-chapter-8/",
-      "title": "Everything New In Fortnite Infinite (Chapter 8)",
-      "source": "GameSpot RSS",
+      "key": "https://www.ign.com/articles/bethesda-invites-sick-fan-to-play-the-elder-scrolls-6-sentinel-early-after-they-feared-they-wouldnt-make-it-to-launch",
+      "title": "Bethesda Invites Sick Fan to Play The Elder Scrolls 6: Sentinel Early After They Feared They Wouldn't Make It to Launch",
+      "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 9,
-        "fantasy": 6,
-        "cyberpunk": 25,
-        "action": 35,
-        "slice_of_life": 11,
-        "mystery": 11,
-        "historical": 6
+        "sf": 19,
+        "fantasy": 27,
+        "cyberpunk": 7,
+        "action": 26,
+        "slice_of_life": 27,
+        "mystery": 8,
+        "historical": 27
       }
     },
     {
-      "key": "https://www.gamespot.com/articles/forget-starfighter-star-wars-galactic-racer-lets-you-become-an-action-star-for-its-lowest-price-yet/",
-      "title": "Forget Starfighter, Star Wars: Galactic Racer Lets You Become An Action Star For Its Lowest Price Yet",
-      "source": "GameSpot RSS",
+      "key": "https://www.ign.com/articles/best-deals-for-december-6-2026",
+      "title": "The Best Deals Today: Pragmata, AirPods Pro 3, Kirby and the World Beyond, and More",
+      "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 76,
-        "fantasy": 20,
-        "cyberpunk": 21,
+        "sf": 33,
+        "fantasy": 36,
+        "cyberpunk": 30,
         "action": 48,
-        "slice_of_life": 8,
-        "mystery": 10,
-        "historical": 7
+        "slice_of_life": 19,
+        "mystery": 24,
+        "historical": 13
       }
     },
     {
-      "key": "https://www.gamespot.com/articles/gta-6-fortune-teller-psychic-rita-mystery/",
-      "title": "There’s A Fortune Teller In GTA 6 Who Knows All Your Secrets",
-      "source": "GameSpot RSS",
+      "key": "https://www.ign.com/articles/denis-villeneuve-tells-florence-pugh-hes-thinking-about-it-after-she-asked-to-play-the-next-bond-villain",
+      "title": "Denis Villeneuve Tells Florence Pugh He's 'Thinking About It' After She Asked to Play the Next Bond Villain",
+      "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 31,
-        "fantasy": 20,
-        "cyberpunk": 60,
-        "action": 54,
-        "slice_of_life": 17,
-        "mystery": 26,
-        "historical": 7
-      }
-    },
-    {
-      "key": "https://www.gamespot.com/videos/gta-6-has-the-best-public-transit-in-video-game-history/",
-      "title": "GTA 6 Has The Best Public Transit In Video Game History",
-      "source": "GameSpot RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 9,
-        "fantasy": 6,
-        "cyberpunk": 32,
-        "action": 67,
-        "slice_of_life": 26,
-        "mystery": 14,
-        "historical": 12
-      }
-    },
-    {
-      "key": "https://www.gamespot.com/articles/gta-6-collectible-cards-vice-dale-county-vice-city/",
-      "title": "All GTA 6 Collectible Cards In Vice-Dale County And Vice City",
-      "source": "GameSpot RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 17,
-        "fantasy": 8,
-        "cyberpunk": 37,
-        "action": 73,
+        "sf": 32,
+        "fantasy": 7,
+        "cyberpunk": 21,
+        "action": 40,
         "slice_of_life": 16,
-        "mystery": 16,
-        "historical": 11
+        "mystery": 26,
+        "historical": 8
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/david-corenswet-breaks-silence-amid-uncertainty-surrounding-his-future-as-superman-in-the-dcu",
+      "title": "David Corenswet Breaks Silence Amid Uncertainty Surrounding His Future as Superman in the DCU",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 30,
+        "fantasy": 18,
+        "cyberpunk": 5,
+        "action": 36,
+        "slice_of_life": 10,
+        "mystery": 10,
+        "historical": 9
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/power-rangers-battle-for-the-grid-suddenly-delisting-across-all-platforms",
+      "title": "Power Rangers: Battle for the Grid Suddenly Delisting Across All Platforms",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 21,
+        "fantasy": 17,
+        "cyberpunk": 29,
+        "action": 63,
+        "slice_of_life": 6,
+        "mystery": 9,
+        "historical": 5
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/ed-boon-shuts-down-mortal-kombat-reboot-rumors",
+      "title": "UPDATED: Ed Boon Shuts Down Mortal Kombat Reboot Rumors",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 22,
+        "fantasy": 17,
+        "cyberpunk": 24,
+        "action": 59,
+        "slice_of_life": 6,
+        "mystery": 10,
+        "historical": 6
       }
     },
     {
@@ -227,243 +317,153 @@
       }
     },
     {
-      "key": "https://www.ign.com/articles/fortnite-infinite-everything-announced-out-of-time-reveals-new-map-patch-notes-and-more",
-      "title": "Fortnite Infinite Everything Announced: Out of Time Reveals, New Map, Patch Notes, and More",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 29,
-        "fantasy": 18,
-        "cyberpunk": 21,
-        "action": 47,
-        "slice_of_life": 11,
-        "mystery": 15,
-        "historical": 9
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/fortnite-infinite-kicks-off-new-era-with-major-gameplay-changes-in-launch-trailer",
-      "title": "Fortnite Infinite Kicks Off New Era With Major Gameplay Changes in Launch Trailer",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 22,
-        "fantasy": 16,
-        "cyberpunk": 19,
-        "action": 53,
-        "slice_of_life": 8,
-        "mystery": 9,
-        "historical": 8
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/another-99-incredible-details-in-gta-6",
-      "title": "Another 99 Incredible Details in GTA 6",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 18,
-        "fantasy": 8,
-        "cyberpunk": 38,
-        "action": 75,
-        "slice_of_life": 21,
-        "mystery": 17,
-        "historical": 14
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/ray-gunn-pride-and-prejudice-and-8-more-of-our-most-anticipated-tv-shows-and-movies-streaming-in-december",
-      "title": "Ray Gunn, Pride and Prejudice, and 8 More of Our Most Anticipated TV Shows and Movies Streaming in December",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 13,
-        "fantasy": 18,
-        "cyberpunk": 6,
-        "action": 23,
-        "slice_of_life": 53,
-        "mystery": 36,
-        "historical": 43
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/level-5-boss-promises-to-relax-professor-layton-and-the-new-world-of-steam-streaming-restrictions-over-time-amid-backlash",
-      "title": "Level 5 Boss Promises to Relax Professor Layton and the New World of Steam Streaming Restrictions Over Time Amid Backlash",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 21,
-        "fantasy": 29,
-        "cyberpunk": 8,
-        "action": 15,
-        "slice_of_life": 35,
-        "mystery": 67,
-        "historical": 23
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
-      "title": "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 16,
-        "fantasy": 9,
-        "cyberpunk": 39,
-        "action": 56,
-        "slice_of_life": 19,
-        "mystery": 17,
-        "historical": 10
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-05/that-time-i-got-reincarnated-as-a-slime-side-story-novels-delayed-to-february-27/.244507",
-      "title": "That Time I Got Reincarnated as a Slime Side Story Novels Delayed to February 27",
+      "key": "https://www.animenewsnetwork.com/news/2026-12-06/the-cynical-knight-and-gentle-princess-fantasy-romance-manga-gets-tv-anime/.244536",
+      "title": "The Cynical Knight and Gentle Princess Fantasy Romance Manga Gets TV Anime",
       "source": "Anime News Network",
       "category": "kemono",
       "scores": {
         "sf": 19,
-        "fantasy": 78,
+        "fantasy": 86,
         "cyberpunk": 4,
-        "action": 47,
-        "slice_of_life": 26,
-        "mystery": 13,
-        "historical": 22
+        "action": 30,
+        "slice_of_life": 23,
+        "mystery": 14,
+        "historical": 27
       }
     },
     {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-05/cherry-magic-manga-creator-yu-toyota-to-launch-new-series/.244417",
-      "title": "Cherry Magic! Manga Creator Yū Toyota to Launch New Series",
+      "key": "https://www.animenewsnetwork.com/news/2026-12-06/hirayasumi-anime-trailer-reveals-gen-hoshino-opening-song-january-9-debut/.244534",
+      "title": "Hirayasumi Anime's Trailer Reveals Gen Hoshino's Opening Song, January 9 Debut",
       "source": "Anime News Network",
       "category": "kemono",
       "scores": {
-        "sf": 16,
-        "fantasy": 29,
-        "cyberpunk": 6,
-        "action": 20,
-        "slice_of_life": 70,
-        "mystery": 17,
+        "sf": 21,
+        "fantasy": 27,
+        "cyberpunk": 11,
+        "action": 23,
+        "slice_of_life": 50,
+        "mystery": 20,
         "historical": 10
       }
     },
     {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-05/the-apothecary-diaries-film-streams-final-trailer/.244504",
-      "title": "The Apothecary Diaries Film Streams Final Trailer",
+      "key": "https://www.animenewsnetwork.com/news/2026-12-06/dead-account-manga-enters-hiatus-due-to-parental-leave/.244526",
+      "title": "Dead Account Manga Enters Hiatus Due to Parental Leave",
       "source": "Anime News Network",
       "category": "kemono",
       "scores": {
-        "sf": 8,
-        "fantasy": 32,
-        "cyberpunk": 3,
-        "action": 22,
-        "slice_of_life": 49,
-        "mystery": 44,
-        "historical": 82
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-05/murcielago-anime-new-video-unveils-more-cast-theme-songs-january-9-debut/.244502",
-      "title": "Murciélago Anime's New Video Unveils More Cast, Theme Songs, January 9 Debut",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 27,
-        "fantasy": 42,
-        "cyberpunk": 22,
-        "action": 46,
-        "slice_of_life": 34,
-        "mystery": 29,
-        "historical": 14
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-05/red-riding-hood-a-detective-story-anime-2nd-video-unveils-more-cast-songs-january-11-debut/.244496",
-      "title": "Red Riding Hood: A Detective Story Anime's 2nd Video Unveils More Cast, Songs, January 11 Debut",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 18,
-        "fantasy": 34,
-        "cyberpunk": 17,
-        "action": 33,
-        "slice_of_life": 27,
-        "mystery": 68,
-        "historical": 13
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-05/onegai-aipri-tv-anime-gets-2nd-season/.244495",
-      "title": "Onegai AiPri TV Anime Gets 2nd Season",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 28,
-        "fantasy": 28,
-        "cyberpunk": 28,
-        "action": 28,
-        "slice_of_life": 48,
-        "mystery": 19,
-        "historical": 7
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-05/mercedes-and-the-waning-moon-tv-anime-reveals-3rd-promo-video-theme-song-artists/.244488",
-      "title": "Mercedes and the Waning Moon TV Anime Reveals 3rd Promo Video, Theme Song Artists",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 40,
-        "fantasy": 38,
-        "cyberpunk": 31,
-        "action": 48,
-        "slice_of_life": 33,
-        "mystery": 36,
-        "historical": 14
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-05/emaqi-adds-ginva-dont-call-it-blue-4-more-manga-in-december/.244480",
-      "title": "emaqi Adds Ginva, Don't Call It Blue, 4 More Manga in December",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 34,
-        "fantasy": 41,
-        "cyberpunk": 28,
-        "action": 40,
-        "slice_of_life": 41,
+        "sf": 14,
+        "fantasy": 20,
+        "cyberpunk": 21,
+        "action": 29,
+        "slice_of_life": 50,
         "mystery": 31,
-        "historical": 18
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-05/new-n-american-based-yuri-manga-publisher-prism-shell-announces-1st-3-licenses/.244486",
-      "title": "New N. American-Based Yuri Manga Publisher Prism Shell Announces 1st 3 Licenses",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 23,
-        "fantasy": 33,
-        "cyberpunk": 26,
-        "action": 43,
-        "slice_of_life": 30,
-        "mystery": 19,
         "historical": 11
       }
     },
     {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-05/independent-manga-alliance-to-launch-crowdfunding-campaign-to-release-shuho-sato-give-my-regards-to-/.244485",
-      "title": "Independent Manga Alliance to Launch Crowdfunding Campaign to Release Shuho Sato's Give My Regards to Black Jack Manga",
+      "key": "https://www.animenewsnetwork.com/news/2026-12-06/super-psychic-policeman-chojo-anime-casts-jun-fukuyama/.244525",
+      "title": "Super Psychic Policeman Chojo Anime Casts Jun Fukuyama",
       "source": "Anime News Network",
       "category": "kemono",
       "scores": {
-        "sf": 10,
-        "fantasy": 18,
-        "cyberpunk": 9,
-        "action": 25,
-        "slice_of_life": 34,
-        "mystery": 20,
-        "historical": 14
+        "sf": 39,
+        "fantasy": 28,
+        "cyberpunk": 24,
+        "action": 45,
+        "slice_of_life": 20,
+        "mystery": 30,
+        "historical": 6
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-06/spy-family-anime-season-4-streams-teaser/.244530",
+      "title": "Spy×Family Anime Season 4 Streams Teaser",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 25,
+        "fantasy": 13,
+        "cyberpunk": 8,
+        "action": 41,
+        "slice_of_life": 47,
+        "mystery": 37,
+        "historical": 12
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-06/undead-unluck-anime-season-2-to-air-in-2028/.244524",
+      "title": "Undead Unluck Anime Season 2 to Air in 2028",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 45,
+        "fantasy": 40,
+        "cyberpunk": 23,
+        "action": 64,
+        "slice_of_life": 18,
+        "mystery": 31,
+        "historical": 8
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-06/cover-corporation-invests-in-korean-virtual-idol-agency-vrecord/.244465",
+      "title": "Cover Corporation Invests in Korean Virtual Idol Agency VRECORD",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 13,
+        "fantasy": 6,
+        "cyberpunk": 22,
+        "action": 7,
+        "slice_of_life": 23,
+        "mystery": 9,
+        "historical": 4
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-06/the-fledgling-demon-lord-starter-shop-anime-reveals-more-cast-theme-songs-january-4-debut/.244523",
+      "title": "The Fledgling Demon Lord's Starter Shop Anime Reveals More Cast, Theme Songs, January 4 Debut",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 28,
+        "fantasy": 74,
+        "cyberpunk": 5,
+        "action": 42,
+        "slice_of_life": 25,
+        "mystery": 15,
+        "historical": 11
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-06/darkroom-streams-the-piano-forest-anime-film/.244518",
+      "title": "Darkroom Streams The Piano Forest Anime Film",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 11,
+        "fantasy": 17,
+        "cyberpunk": 13,
+        "action": 7,
+        "slice_of_life": 58,
+        "mystery": 12,
+        "historical": 10
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-06/the-guy-she-was-interested-in-wasnt-a-guy-at-all-anime-unveils-main-video-ending-song-artist/.244522",
+      "title": "The Guy She Was Interested In Wasn't A Guy at All Anime Unveils Main Video, Ending Song Artist",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 20,
+        "fantasy": 27,
+        "cyberpunk": 22,
+        "action": 31,
+        "slice_of_life": 49,
+        "mystery": 26,
+        "historical": 8
       }
     },
     {
@@ -592,12 +592,12 @@
       "source": "PokéCommunity Art Studio",
       "category": "pokemon",
       "scores": {
-        "sf": 17,
+        "sf": 15,
         "fantasy": 44,
         "cyberpunk": 8,
-        "action": 28,
+        "action": 30,
         "slice_of_life": 30,
-        "mystery": 13,
+        "mystery": 15,
         "historical": 7
       }
     },
@@ -607,11 +607,11 @@
       "source": "PokéCommunity Art Studio",
       "category": "pokemon",
       "scores": {
-        "sf": 19,
+        "sf": 20,
         "fantasy": 39,
-        "cyberpunk": 13,
-        "action": 23,
-        "slice_of_life": 38,
+        "cyberpunk": 15,
+        "action": 25,
+        "slice_of_life": 35,
         "mystery": 18,
         "historical": 10
       }
@@ -758,12 +758,12 @@
       "category": "pokemon",
       "scores": {
         "sf": 12,
-        "fantasy": 21,
-        "cyberpunk": 9,
-        "action": 14,
+        "fantasy": 18,
+        "cyberpunk": 11,
+        "action": 13,
         "slice_of_life": 12,
-        "mystery": 9,
-        "historical": 8
+        "mystery": 10,
+        "historical": 9
       }
     },
     {
@@ -773,12 +773,12 @@
       "category": "pokemon",
       "scores": {
         "sf": 9,
-        "fantasy": 19,
-        "cyberpunk": 6,
-        "action": 14,
-        "slice_of_life": 17,
-        "mystery": 5,
-        "historical": 6
+        "fantasy": 17,
+        "cyberpunk": 5,
+        "action": 12,
+        "slice_of_life": 16,
+        "mystery": 7,
+        "historical": 7
       }
     },
     {
@@ -818,12 +818,12 @@
       "category": "pokemon",
       "scores": {
         "sf": 13,
-        "fantasy": 20,
+        "fantasy": 19,
         "cyberpunk": 5,
-        "action": 33,
-        "slice_of_life": 15,
+        "action": 32,
+        "slice_of_life": 13,
         "mystery": 11,
-        "historical": 7
+        "historical": 6
       }
     },
     {
@@ -832,12 +832,12 @@
       "source": "PokemonBlog",
       "category": "pokemon",
       "scores": {
-        "sf": 11,
+        "sf": 14,
         "fantasy": 4,
-        "cyberpunk": 13,
-        "action": 10,
-        "slice_of_life": 14,
-        "mystery": 5,
+        "cyberpunk": 12,
+        "action": 11,
+        "slice_of_life": 11,
+        "mystery": 6,
         "historical": 4
       }
     },
@@ -877,11 +877,11 @@
       "source": "PokemonBlog",
       "category": "pokemon",
       "scores": {
-        "sf": 11,
-        "fantasy": 31,
-        "cyberpunk": 4,
+        "sf": 9,
+        "fantasy": 35,
+        "cyberpunk": 5,
         "action": 20,
-        "slice_of_life": 22,
+        "slice_of_life": 24,
         "mystery": 10,
         "historical": 7
       }
@@ -907,12 +907,12 @@
       "source": "PokemonBlog",
       "category": "pokemon",
       "scores": {
-        "sf": 10,
-        "fantasy": 30,
-        "cyberpunk": 3,
-        "action": 35,
-        "slice_of_life": 15,
-        "mystery": 11,
+        "sf": 13,
+        "fantasy": 29,
+        "cyberpunk": 4,
+        "action": 39,
+        "slice_of_life": 13,
+        "mystery": 14,
         "historical": 8
       }
     },
@@ -922,13 +922,13 @@
       "source": "PokemonBlog",
       "category": "pokemon",
       "scores": {
-        "sf": 12,
-        "fantasy": 32,
-        "cyberpunk": 5,
-        "action": 19,
-        "slice_of_life": 20,
-        "mystery": 9,
-        "historical": 7
+        "sf": 11,
+        "fantasy": 37,
+        "cyberpunk": 4,
+        "action": 16,
+        "slice_of_life": 17,
+        "mystery": 8,
+        "historical": 6
       }
     },
     {
@@ -937,11 +937,11 @@
       "source": "PokemonBlog",
       "category": "pokemon",
       "scores": {
-        "sf": 15,
-        "fantasy": 31,
-        "cyberpunk": 13,
-        "action": 20,
-        "slice_of_life": 18,
+        "sf": 12,
+        "fantasy": 32,
+        "cyberpunk": 14,
+        "action": 21,
+        "slice_of_life": 21,
         "mystery": 12,
         "historical": 7
       }
@@ -1027,13 +1027,13 @@
       "source": "PocketMonsters",
       "category": "pokemon",
       "scores": {
-        "sf": 12,
-        "fantasy": 48,
+        "sf": 10,
+        "fantasy": 49,
         "cyberpunk": 3,
-        "action": 21,
-        "slice_of_life": 33,
-        "mystery": 15,
-        "historical": 5
+        "action": 19,
+        "slice_of_life": 37,
+        "mystery": 16,
+        "historical": 6
       }
     },
     {
@@ -1351,6 +1351,6 @@
       }
     }
   ],
-  "api_calls": 26,
-  "cache_hits": 68
+  "api_calls": 60,
+  "cache_hits": 34
 }
