@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-12-08T16:59:12.475932+09:00",
+  "prompt_type": "kemono_story",
+  "data_file": "/home/runner/work/my-auto-blog/my-auto-blog/data/topics/latest.json",
+  "data_fetched_at": "2026-12-08T16:58:54.019863+09:00",
+  "global_ttl": {
+    "ttl_hours": 24,
+    "elapsed_hours": 0.01,
+    "expired": false
+  },
+  "per_source_ttl": {},
+  "auto_fetch": {
+    "triggered": false,
+    "success": true
+  },
+  "candidate_pool": {
+    "categories": [
+      "kemono"
+    ],
+    "total_raw": 35,
+    "after_score_filter": 35,
+    "after_rating_filter": 35,
+    "final_candidates": 2
+  },
+  "selected": [
+    {
+      "title": "You’ll Be Sitting In This Expensive Halo Chair For A Few Years Until The Next Game Arrives",
+      "source": "GameSpot RSS",
+      "url": "https://www.gamespot.com/articles/youll-be-sitting-in-this-expensive-halo-chair-for-a-few-years-until-the-next-game-arrives/",
+      "score": 0,
+      "category": "kemono",
+      "rating": "",
+      "description": "The future of Halo is coming into focus, as Microsoft has shifted the series to Activision and assigned a new team, Methodical Games , to make the next entry in the sci-fi series. It's going to be a w"
+    },
+    {
+      "title": "Marvel Shares Touching Tribute to Sir Patrick Stewart at London Fan Event Ahead of Avengers: Doomsday Release",
+      "source": "IGN RSS",
+      "url": "https://www.ign.com/articles/marvel-shares-touching-tribute-to-sir-patrick-stewart-at-london-fan-event-ahead-of-avengers-doomsday-release",
+      "score": 0,
+      "category": "kemono",
+      "rating": "",
+      "description": "The Avengers: Doomsday fan event in London has already produced a slew of viral moments, one of those being a tear-jerking tribute that Marvel created in honor of the late great Patrick Stewart. Sir P"
+    }
+  ],
+  "affiliate_keywords": [
+    "You ll Be Sitting",
+    "Doomsday Release"
+  ],
+  "trend_source_urls": [
+    "https://www.gamespot.com/articles/youll-be-sitting-in-this-expensive-halo-chair-for-a-few-years-until-the-next-game-arrives/",
+    "https://www.ign.com/articles/marvel-shares-touching-tribute-to-sir-patrick-stewart-at-london-fan-event-ahead-of-avengers-doomsday-release"
+  ]
+}

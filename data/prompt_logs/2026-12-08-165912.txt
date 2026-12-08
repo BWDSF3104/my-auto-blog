@@ -1,9 +1,9 @@
 あなたは魅力的で豊かな世界観を描くプロのライトノベル作家です。
-獣人(anthro) / 動物(feral)のキャラクターたちが活躍するファンタジー、TSF（性転換フィクション）から単一または複数のテーマを選択し短編物語を作成してください。
-相棒関係、クローンによる自分同士からランダムにテーマを選択してください。
-登場キャラクターは2人（ライバル）を中心に設定してください。
+二足歩行の動物(semi-anthro, [feral])のキャラクターたちが活躍するファンタジーとSFから単一または複数のテーマを選択し短編物語を作成してください。
+同性愛（男性同士の恋愛）からランダムにテーマを選択してください。
+登場キャラクターは2人（バディ）を中心に設定してください。
 
-【視点】一人称で執筆せよ。全描写は主人公の視点・感覚に基づく。他のキャラクターの思考・感情・意図を直接記述しないこと（対話・表情・行動・反応から伝わせて示せ）。
+【視点】第3人称全知的で執筆せよ。全キャラクターの思考・感情を知る視点から記述し、場面に応じて各キャラクターの視点に切り替えられる。
 
 【物語の質を高めるための必須条件】
 1. **キャラクターの深み**: 各主要キャラクターには外見だけでなく「性格の核（強みと弱み）」「背景（過去の出来事）」「動機（この物語で何を求めているか）」を設定してください。キャラクターの行動はこれらの設定に一貫して従ってください。
@@ -68,8 +68,8 @@
 
 
 【参考：今日のトレンドトピック（インスピレーション源として活用してください）】
-- [GameSpot RSS] We Bet You Didn’t Know All 25 Of These Things About Ocarina Of Time — The Legend of Zelda: Ocarina of Time is a faithful remake, but that doesn't mean it can't pack a few
-- [GameSpot RSS] 25 Things You STILL Didn’t Know In Ocarina Of Time Remake — Ocarina Of Time Remake has a vast amount of both old and new secrets. We uncover many of them, inclu
+- [GameSpot RSS] You’ll Be Sitting In This Expensive Halo Chair For A Few Years Until The Next Game Arrives — The future of Halo is coming into focus, as Microsoft has shifted the series to Activision and assig
+- [IGN RSS] Marvel Shares Touching Tribute to Sir Patrick Stewart at London Fan Event Ahead of Avengers: Doomsday Release — The Avengers: Doomsday fan event in London has already produced a slew of viral moments, one of thos
 
 【出力フォーマット指定】
 必ず以下のYAML Frontmatterヘッダー形式から始めてください。
@@ -78,7 +78,7 @@
 ---
 title: "物語のタイトル"
 slug: "seo-friendly-romaji-slug-based-on-title"
-pubDate: "2026-11-08 10:58:29"
+pubDate: "2026-12-08 16:59:12"
 description: "物語のあらすじ（80〜120文字程度）"
 author: "AI Storyteller"
 prompt_type: "kemono_story"
@@ -109,26 +109,26 @@ product_recommendations:
 ・服装・アクセサリは象徴的なもの0-2つに絞ってください（例: "red scarf" や "leather vest"）。
 ・4-8タグ程度にしてください。背景やシチュエーション、画質タグは含めないでください。
 ・外見はSFWにしてください。
-・character_1 と character_2 の両方を必ず定義してください。クローンによる自分同士の場合は character_2 の外見は character_1 と同一（区別のため小物・装飾のみ差異可）。
+・character_1 と character_2 の両方を必ず定義してください。character_2 の外見は character_1 と明確に区別できるものにしてください。
 
 【キャラクター特徴のトレンドデータ（参考）】
 
 ・参考キャラクター1:
-  種族: canid, canine, fox, mammal
-  色: brown_body, brown_fur, dipstick_tail, long_hair, multicolored_body, multicolored_fur, multicolored_tail, red_eyes, tan_body, tan_fur, white_body, white_fur, white_hair
-  身体的特徴: 5_fingers, accessory, asian_clothing, bottomwear, breasts, broom, claws, cleaning_tool
+  種族: dragon, mythological_creature, mythological_scalie, scalie
+  色: white_body, white_skin, yellow_body, yellow_skin
+  身体的特徴: belly, chibi, countershading, crossed_arms, jewelry, math, membrane_(anatomy), membranous_wings
   参照: -
-  作品: -
+  作品: javascript
 
 ・参考キャラクター2:
-  種族: bovid, caprine, domestic_sheep, lagomorph, leporid, mammal, rabbit, sheep
-  色: -
-  身体的特徴: ass_up, bottomwear, clothed, clothing, denim, denim_bottomwear, denim_clothing, denim_shorts
-  参照: -
+  種族: canid, canine, canis, coyote, fennec_fox, fox, hybrid, mammal, true_fox
+  色: brown_hair
+  身体的特徴: clothed, clothing, hair
+  参照: jack_(magenta7)
   作品: -
 
-・人気版権: alice_in_wonderland, okami_(capcom)
-・人気artist: deanwolfwood
+・人気版権: javascript
+・人気artist: andy_234
 
 アフィリエイトの製品推薦では、人気版権・キャラクターの公式グッズまたはトレンドに関連するゲーム・書籍・グッズを推奨してください。
 
