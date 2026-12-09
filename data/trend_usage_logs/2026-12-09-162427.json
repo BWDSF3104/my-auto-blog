@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-12-09T16:24:27.384135+09:00",
+  "prompt_type": "kemono_story",
+  "data_file": "/home/runner/work/my-auto-blog/my-auto-blog/data/topics/latest.json",
+  "data_fetched_at": "2026-12-09T16:24:09.028049+09:00",
+  "global_ttl": {
+    "ttl_hours": 24,
+    "elapsed_hours": 0.01,
+    "expired": false
+  },
+  "per_source_ttl": {},
+  "auto_fetch": {
+    "triggered": false,
+    "success": true
+  },
+  "candidate_pool": {
+    "categories": [
+      "kemono"
+    ],
+    "total_raw": 36,
+    "after_score_filter": 36,
+    "after_rating_filter": 36,
+    "final_candidates": 2
+  },
+  "selected": [
+    {
+      "title": "Kanon, Air, Clannad, Heaven Burns Red's Jun Maeda Dies at 51\n      Maeda diagnosed with pharyngeal cancer, went on palliative care in October",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-08/kanon-air-clannad-heaven-burns-red-jun-maeda-dies-at-51/.244586",
+      "score": 0,
+      "category": "kemono",
+      "rating": "",
+      "description": ""
+    },
+    {
+      "title": "P.A. Works' Shirobako Anime Gets Live-Action Film Next Spring",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-09/p.a-works-shirobako-anime-gets-live-action-film-next-spring/.244615",
+      "score": 0,
+      "category": "kemono",
+      "rating": "",
+      "description": ""
+    }
+  ],
+  "affiliate_keywords": [
+    "Kanon  Air  Clannad",
+    "P A  Works  Shirobako"
+  ],
+  "trend_source_urls": [
+    "https://www.animenewsnetwork.com/news/2026-12-08/kanon-air-clannad-heaven-burns-red-jun-maeda-dies-at-51/.244586",
+    "https://www.animenewsnetwork.com/news/2026-12-09/p.a-works-shirobako-anime-gets-live-action-film-next-spring/.244615"
+  ]
+}
