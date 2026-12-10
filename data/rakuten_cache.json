@@ -1,37 +1,4 @@
 {
-  "ケモノ 冒険": {
-    "fetched_at": "2026-11-10T04:29:14.759098+00:00",
-    "product": {
-      "itemName": "【中古】コースター 内河イラスト アクリルコースター 「ライトノベル 単独行動派の彼が、私を離さないんですけど 〜出会って一年。凄腕冒険者な虎獣人が絶倫のケモノに豹変しました〜」 書泉有償特典",
-      "itemPrice": 1490,
-      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qk9ao.eo1qw529.g00qk9ao.eo1qxcaa/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fsurugaya-a-too%2F152589298-1%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fsurugaya-a-too%2Fi%2F362316155%2F&rafcid=wsc_i_is_8df5dd9a-a2e5-49fb-be18-a23da967fa10",
-      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/surugaya-a-too/cabinet/no_photo.jpg?_ex=128x128",
-      "reviewCount": 0
-    },
-    "hits": 3
-  },
-  "ケモノ BL": {
-    "fetched_at": "2026-11-10T04:29:16.058237+00:00",
-    "product": {
-      "itemName": "バケモノの子 Blu-ray スタンダード・エディション（本編ディスク＋特典映像ディスク）【Blu-ray】 [ 役所広司 ]",
-      "itemPrice": 5104,
-      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q072o.eo1qwe56.g00q072o.eo1qx20b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F13477275%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F17690217%2F&rafcid=wsc_i_is_8df5dd9a-a2e5-49fb-be18-a23da967fa10",
-      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4082/4988021714082.jpg?_ex=128x128",
-      "reviewCount": 5
-    },
-    "hits": 3
-  },
-  "ケモノ": {
-    "fetched_at": "2026-11-10T04:29:17.547752+00:00",
-    "product": {
-      "itemName": "【BESTEVER】 ワイルドアニマル ペンケース ブタ ハリネズミ シマリス ナマケモノ イルカ キツネ パンダ カラス フラミンゴ チンチラ カピバラゆず ウーパールーパー シロクマ ラッコ ペンギン 錦鯉 三色 黄金 ニシキアナゴ チンアナゴ",
-      "itemPrice": 3000,
-      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00qkt1o.eo1qw418.g00qkt1o.eo1qxe00/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbesteverjapan%2F48078%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbesteverjapan%2Fi%2F10005232%2F&rafcid=wsc_i_is_8df5dd9a-a2e5-49fb-be18-a23da967fa10",
-      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/besteverjapan/cabinet/thumbmail/tn_48078_202602.jpg?_ex=128x128",
-      "reviewCount": 195
-    },
-    "hits": 3
-  },
   "機動戦士ガンダム 水星の魔女 vol.1 (特装限定版) [Blu-ray]": {
     "fetched_at": "2026-11-11T02:31:49.711176+00:00",
     "product": {
@@ -580,6 +547,22 @@
       "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00tcaqo.eo1qwe6f.g00tcaqo.eo1qx6db/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Ffavolic%2Ffv-cosplay-0161%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Ffavolic%2Fi%2F10001911%2F&rafcid=wsc_i_is_8df5dd9a-a2e5-49fb-be18-a23da967fa10",
       "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/favolic/cabinet/item/item13/imgrc0102657011.jpg?_ex=128x128",
       "reviewCount": 1
+    },
+    "hits": 3
+  },
+  "ケモノ サイバーパンク": {
+    "fetched_at": "2026-12-10T11:02:25.745333+00:00",
+    "product": null,
+    "hits": 0
+  },
+  "ケモノ BL": {
+    "fetched_at": "2026-12-10T11:02:26.919107+00:00",
+    "product": {
+      "itemName": "バケモノの子 Blu-ray スタンダード・エディション（本編ディスク＋特典映像ディスク）【Blu-ray】 [ 役所広司 ]",
+      "itemPrice": 5104,
+      "affiliateUrl": "https://hb.afl.rakuten.co.jp/hgc/g00q072o.eo1qwe56.g00q072o.eo1qx20b/?pc=https%3A%2F%2Fitem.rakuten.co.jp%2Fbook%2F13477275%2F&m=http%3A%2F%2Fm.rakuten.co.jp%2Fbook%2Fi%2F17690217%2F&rafcid=wsc_i_is_8df5dd9a-a2e5-49fb-be18-a23da967fa10",
+      "imageUrl": "https://thumbnail.image.rakuten.co.jp/@0_mall/book/cabinet/4082/4988021714082.jpg?_ex=128x128",
+      "reviewCount": 5
     },
     "hits": 3
   }

@@ -1,7 +1,7 @@
 あなたは魅力的で豊かな世界観を描くプロのライトノベル作家です。
-獣人(anthro)のキャラクターたちが活躍する冒険から単一または複数のテーマを選択し短編物語を作成してください。
+二足歩行の動物(semi-anthro, [feral])のキャラクターたちが活躍するサイバーパンクから単一または複数のテーマを選択し短編物語を作成してください。
 同性愛（男性同士の恋愛）、dark persona（もう一人の自分は自身の闇版。体色は黒っぽい）からランダムにテーマを選択してください。
-登場キャラクターは2人（ライバル）を中心に設定してください。
+登場キャラクターは2人（バディ）を中心に設定してください。
 
 【視点】一人称で執筆せよ。全描写は主人公の視点・感覚に基づく。他のキャラクターの思考・感情・意図を直接記述しないこと（対話・表情・行動・反応から伝わせて示せ）。
 
@@ -68,8 +68,8 @@
 
 
 【参考：今日のトレンドトピック（インスピレーション源として活用してください）】
-- [IGN RSS] 'I’ve Been In a Lot of Harry Potter Already' — Daniel Radcliffe Isn't Sure If He'll Watch HBO's Harry Potter TV Series — Former Harry Potter actor Daniel Radcliffe isn't sure if he's going to watch HBO's TV adaptation of 
-- [Anime News Network] MEGATERA・ZERO and VK Blanka Bring Fresh Beats to Dragon Ball Super: Beerus Anime
+- [Anime News Network] Patlabor EZY Anime's 'File 3' Film Reveals Trailer
+- [GameSpot RSS] How To Get All Secret Romance Scenes In GTA 6 — Throughout the story of Grand Theft Auto 6, Jason and Lucia will have several romantic scenes if you
 
 【出力フォーマット指定】
 必ず以下のYAML Frontmatterヘッダー形式から始めてください。
@@ -78,7 +78,7 @@
 ---
 title: "物語のタイトル"
 slug: "seo-friendly-romaji-slug-based-on-title"
-pubDate: "2026-11-10 13:27:08"
+pubDate: "2026-12-10 19:58:50"
 description: "物語のあらすじ（80〜120文字程度）"
 author: "AI Storyteller"
 prompt_type: "kemono_story"
@@ -114,21 +114,21 @@ product_recommendations:
 【キャラクター特徴のトレンドデータ（参考）】
 
 ・参考キャラクター1:
-  種族: arctic_fox, canid, canine, canis, fox, mammal, true_fox, wolf
-  色: brown_body, brown_fur, grey_body, grey_fur, white_body, white_fur
-  身体的特徴: bandage, battle, blood, bottomwear, breasts, claws, clothed, clothing
+  種族: felid, lagomorph, leporid, mammal, pantherine, rabbit, tiger
+  色: brown_body
+  身体的特徴: clothing, kemono, musclegut, muscular, shirt, topwear
   参照: -
   作品: -
 
 ・参考キャラクター2:
-  種族: dragon, mythological_creature, mythological_scalie, scalie
-  色: -
-  身体的特徴: clothed, clothing, saloon, tail
-  参照: macintosh_charlemagne
+  種族: avian, bear, beaver, bird, canid, canine, corvid, corvus_(genus), crow, fox, lagomorph, leporid, mammal, mustelid, oscine, passerine, procyonid, rabbit, raccoon, rodent, sciurid, tree_squirrel
+  色: fluffy_tail, ringed_tail, striped_tail
+  身体的特徴: axe, barefoot, beak, bottomwear, claws, clothed, clothing, doorway
+  参照: -
   作品: -
 
-・人気版権: teenage_mutant_ninja_turtles, metal_gear
-・人気artist: conditional_dnp
+・人気版権: star_fox, bandai_namco
+・人気artist: andy_234
 
 アフィリエイトの製品推薦では、人気版権・キャラクターの公式グッズまたはトレンドに関連するゲーム・書籍・グッズを推奨してください。
 
