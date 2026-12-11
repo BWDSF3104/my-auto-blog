@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-12-11T20:52:43.588685+09:00",
+  "prompt_type": "kemono_story",
+  "data_file": "/home/runner/work/my-auto-blog/my-auto-blog/data/topics/latest.json",
+  "data_fetched_at": "2026-12-11T20:52:24.917404+09:00",
+  "global_ttl": {
+    "ttl_hours": 24,
+    "elapsed_hours": 0.01,
+    "expired": false
+  },
+  "per_source_ttl": {},
+  "auto_fetch": {
+    "triggered": false,
+    "success": true
+  },
+  "candidate_pool": {
+    "categories": [
+      "kemono"
+    ],
+    "total_raw": 35,
+    "after_score_filter": 35,
+    "after_rating_filter": 35,
+    "final_candidates": 2
+  },
+  "selected": [
+    {
+      "title": "Wow, A “Save Mass Effect” At The Game Awards",
+      "source": "GameSpot RSS",
+      "url": "https://www.gamespot.com/articles/wow-a-save-mass-effect-at-the-game-awards/",
+      "score": 0,
+      "category": "kemono",
+      "rating": "",
+      "description": "I didn't expect for the #SaveMassEffect petition to be acknowledged at The Game Awards , but then the original trilogy's director, Casey Hudson, walked out onto the stage and here we are. Admittedly, "
+    },
+    {
+      "title": "Shinji Mikami's Unbound Studio Reveals Project Sanguis, 2 More Games",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-11/shinji-mikami-unbound-studio-reveals-project-sanguis-2-more-games/.244673",
+      "score": 0,
+      "category": "kemono",
+      "rating": "",
+      "description": ""
+    }
+  ],
+  "affiliate_keywords": [
+    "Wow  A  Save Mass Effect  At T",
+    "Shinji Mikami s Unbound"
+  ],
+  "trend_source_urls": [
+    "https://www.gamespot.com/articles/wow-a-save-mass-effect-at-the-game-awards/",
+    "https://www.animenewsnetwork.com/news/2026-12-11/shinji-mikami-unbound-studio-reveals-project-sanguis-2-more-games/.244673"
+  ]
+}
