@@ -1,5 +1,5 @@
 {
-  "scored_at": "2026-12-12T12:04:49.638656+00:00",
+  "scored_at": "2026-12-13T09:52:42.370581+00:00",
   "topics": [
     {
       "key": "https://github.com/LinKennt/LoFS-VN",
@@ -14,6 +14,141 @@
         "slice_of_life": 50,
         "mystery": 24,
         "historical": 12
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/videos/i-really-want-to-like-stage-tour-but/",
+      "title": "I Really Want To Like Stage Tour But…",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 6,
+        "fantasy": 3,
+        "cyberpunk": 7,
+        "action": 29,
+        "slice_of_life": 8,
+        "mystery": 6,
+        "historical": 5
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/gta-6-is-just-a-cozy-life-sim-with-guns/",
+      "title": "GTA 6 Is Just A Cozy Life Sim With Guns",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 5,
+        "fantasy": 4,
+        "cyberpunk": 26,
+        "action": 72,
+        "slice_of_life": 28,
+        "mystery": 10,
+        "historical": 7
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/videos/the-chaotic-road-trip-leonida-man-chapter-2/",
+      "title": "The Chaotic Road Trip – Leonida Man: Chapter 2",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 18,
+        "fantasy": 15,
+        "cyberpunk": 5,
+        "action": 36,
+        "slice_of_life": 29,
+        "mystery": 13,
+        "historical": 5
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/the-best-ps5-games-of-2026-according-to-metacritic/",
+      "title": "The Best PS5 Games Of 2026 According To Metacritic",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 38,
+        "fantasy": 30,
+        "cyberpunk": 40,
+        "action": 64,
+        "slice_of_life": 29,
+        "mystery": 30,
+        "historical": 21
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/rock-band-and-guitar-hero-successor-stage-tour-is-not-the-smash-hit-we-were-hoping-for/",
+      "title": "Rock Band And Guitar Hero Successor Stage Tour Is Not The Smash-Hit We Were Hoping For",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 4,
+        "fantasy": 2,
+        "cyberpunk": 5,
+        "action": 18,
+        "slice_of_life": 7,
+        "mystery": 4,
+        "historical": 4
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/gta-6-hidden-bunker-locations/",
+      "title": "All Hidden Bunker Locations In GTA 6",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 27,
+        "fantasy": 3,
+        "cyberpunk": 33,
+        "action": 71,
+        "slice_of_life": 13,
+        "mystery": 29,
+        "historical": 17
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/gta-6-space-debris-powdered-sugar-cheat/",
+      "title": "Where To Find All Space Debris For The GTA 6 Powdered Sugar Cheat",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 36,
+        "fantasy": 6,
+        "cyberpunk": 43,
+        "action": 77,
+        "slice_of_life": 21,
+        "mystery": 20,
+        "historical": 7
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/all-fences-in-gta-6-and-what-to-sell-them/",
+      "title": "All Fences In GTA 6 And What To Sell Them",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 24,
+        "fantasy": 4,
+        "cyberpunk": 42,
+        "action": 51,
+        "slice_of_life": 14,
+        "mystery": 13,
+        "historical": 8
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/play-it-now-who-needs-bloodborne-remastered-now-that-theres-bloodborne-for-bisexuals/",
+      "title": "Play It Now: Who Needs Bloodborne Remastered Now That There’s Bloodborne For Bisexuals",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 29,
+        "fantasy": 29,
+        "cyberpunk": 30,
+        "action": 55,
+        "slice_of_life": 9,
+        "mystery": 31,
+        "historical": 9
       }
     },
     {
@@ -32,138 +167,138 @@
       }
     },
     {
-      "key": "https://www.gamespot.com/articles/zombie-games-2027/",
-      "title": "Zombie Games Are So Back",
-      "source": "GameSpot RSS",
+      "key": "https://www.ign.com/articles/joe-carnahan-says-he-wrote-a-version-of-bad-boys-5-in-just-35-weeks-thanks-to-ai",
+      "title": "Joe Carnahan Says He Wrote a Version of Bad Boys 5 in Just 3.5 Weeks, Thanks to AI",
+      "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 37,
-        "fantasy": 5,
-        "cyberpunk": 11,
-        "action": 62,
-        "slice_of_life": 8,
-        "mystery": 17,
-        "historical": 6
+        "sf": 14,
+        "fantasy": 2,
+        "cyberpunk": 13,
+        "action": 84,
+        "slice_of_life": 7,
+        "mystery": 15,
+        "historical": 5
       }
     },
     {
-      "key": "https://www.gamespot.com/articles/how-to-solve-the-strength-of-the-sea-riddle-in-hollow-knight-silksong-sea-of-sorrow/",
-      "title": "How To Solve The Strength of The Sea Riddle In Hollow Knight Silksong Sea of Sorrow",
-      "source": "GameSpot RSS",
+      "key": "https://www.ign.com/articles/james-cameron-fires-back-against-claims-he-has-bad-blood-with-disney-following-skydance-deal",
+      "title": "James Cameron Fires Back Against Claims He Has 'Bad Blood' With Disney Following Skydance Deal",
+      "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 18,
-        "fantasy": 54,
-        "cyberpunk": 4,
-        "action": 60,
-        "slice_of_life": 11,
-        "mystery": 31,
-        "historical": 9
+        "sf": 65,
+        "fantasy": 12,
+        "cyberpunk": 23,
+        "action": 30,
+        "slice_of_life": 7,
+        "mystery": 6,
+        "historical": 20
       }
     },
     {
-      "key": "https://www.gamespot.com/videos/gamespot-breaks-down-the-latest-announcements-for-warframe-and-soulframe/",
-      "title": "Gamespot Breaks Down the Latest Announcements for Warframe and Soulframe",
-      "source": "GameSpot RSS",
+      "key": "https://www.ign.com/articles/best-deals-for-december-12-2026",
+      "title": "The Best Deals Today: Lego Batman: Legacy of the Dark Knight, Onimusha: Way of the Sword, and More",
+      "source": "IGN RSS",
       "category": "kemono",
       "scores": {
         "sf": 25,
-        "fantasy": 18,
-        "cyberpunk": 34,
-        "action": 33,
+        "fantasy": 52,
+        "cyberpunk": 10,
+        "action": 59,
+        "slice_of_life": 14,
+        "mystery": 23,
+        "historical": 27
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/charlie-cox-knows-marvel-could-recast-daredevil-but-says-it-doesnt-worry-me",
+      "title": "Charlie Cox Knows Marvel Could Recast Daredevil But Says 'It Doesn't Worry Me'",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 21,
+        "fantasy": 10,
+        "cyberpunk": 14,
+        "action": 50,
+        "slice_of_life": 17,
+        "mystery": 33,
+        "historical": 5
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/al-leong-martial-arts-movie-star-from-die-hard-and-lethal-weapon-dead-at-74",
+      "title": "Al Leong, Martial Arts Movie Star From Die Hard and Lethal Weapon, Dead at 74",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 6,
+        "fantasy": 2,
+        "cyberpunk": 5,
+        "action": 42,
         "slice_of_life": 7,
-        "mystery": 11,
-        "historical": 7
-      }
-    },
-    {
-      "key": "https://www.gamespot.com/articles/marathons-big-symbiosis-update-is-a-step-forward-but-bungies-still-got-work-to-do/",
-      "title": "Marathon’s Big Symbiosis Update Is A Step Forward, But Bungie’s Still Got Work To Do",
-      "source": "GameSpot RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 61,
-        "fantasy": 6,
-        "cyberpunk": 32,
-        "action": 65,
-        "slice_of_life": 7,
-        "mystery": 14,
-        "historical": 7
-      }
-    },
-    {
-      "key": "https://www.gamespot.com/videos/amazon-luna-i-just-want-to-play-a-video-game-extended-cut/",
-      "title": "Amazon Luna – I Just Want to Play a Video Game | Extended Cut",
-      "source": "GameSpot RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 10,
-        "fantasy": 4,
-        "cyberpunk": 15,
-        "action": 18,
-        "slice_of_life": 28,
-        "mystery": 6,
-        "historical": 4
-      }
-    },
-    {
-      "key": "https://www.gamespot.com/articles/bioshock-movie-is-not-a-cash-grab-boss-says/",
-      "title": "BioShock Movie Is Not A Cash Grab, Boss Says",
-      "source": "GameSpot RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 39,
-        "fantasy": 6,
-        "cyberpunk": 43,
-        "action": 33,
-        "slice_of_life": 11,
-        "mystery": 35,
-        "historical": 11
-      }
-    },
-    {
-      "key": "https://www.gamespot.com/videos/the-best-tga-2026-trailers/",
-      "title": "The Best TGA 2026 Trailers",
-      "source": "GameSpot RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 19,
-        "fantasy": 17,
-        "cyberpunk": 23,
-        "action": 52,
-        "slice_of_life": 12,
-        "mystery": 28,
-        "historical": 8
-      }
-    },
-    {
-      "key": "https://www.gamespot.com/articles/the-bioshock-memento-mori-trailer-was-supposed-to-confuse-you-dev-says/",
-      "title": "The BioShock Memento Mori Trailer Was Supposed To Confuse You, Dev Says",
-      "source": "GameSpot RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 31,
-        "fantasy": 9,
-        "cyberpunk": 40,
-        "action": 39,
-        "slice_of_life": 9,
-        "mystery": 41,
-        "historical": 11
-      }
-    },
-    {
-      "key": "https://www.gamespot.com/articles/why-is-the-injustice-3-tga-trailer-lying-to-me/",
-      "title": "Why Is The Injustice 3 TGA Trailer Lying To Me?",
-      "source": "GameSpot RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 30,
-        "fantasy": 20,
-        "cyberpunk": 15,
-        "action": 62,
-        "slice_of_life": 7,
-        "mystery": 13,
+        "mystery": 7,
         "historical": 6
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/the-cosmere-rpg-mistborn-expansion-review",
+      "title": "The Cosmere RPG: Mistborn Expansion Review",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 50,
+        "fantasy": 83,
+        "cyberpunk": 6,
+        "action": 37,
+        "slice_of_life": 16,
+        "mystery": 37,
+        "historical": 15
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/harry-potter-hbo-series-dumbledore-detective-storyline",
+      "title": "'Was That in the Books?' Is Exactly the Question HBO's Harry Potter Wants You Asking",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 11,
+        "fantasy": 83,
+        "cyberpunk": 2,
+        "action": 19,
+        "slice_of_life": 23,
+        "mystery": 17,
+        "historical": 10
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/ign-community-awards-2026",
+      "title": "IGN Community Awards 2026",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 44,
+        "fantasy": 19,
+        "cyberpunk": 23,
+        "action": 29,
+        "slice_of_life": 29,
+        "mystery": 25,
+        "historical": 13
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/gta-6-is-nothing-like-gta-5-and-i-love-it-for-that",
+      "title": "GTA 6 Is Nothing Like GTA 5 – and I Love It for That",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 9,
+        "fantasy": 4,
+        "cyberpunk": 28,
+        "action": 42,
+        "slice_of_life": 17,
+        "mystery": 10,
+        "historical": 8
       }
     },
     {
@@ -182,138 +317,93 @@
       }
     },
     {
-      "key": "https://www.ign.com/articles/ign-new-2026-holiday-gift-generator-for-gamers-and-beyond",
-      "title": "ICYMI: IGN Launched Its Own Gift Generator for the 2026 Holidays for Every Geek and Gamer on Your List",
-      "source": "IGN RSS",
+      "key": "https://www.animenewsnetwork.com/news/2026-12-13/a-girl-and-her-guard-dog-manga-resumes-on-january-13/.244736",
+      "title": "A Girl & Her Guard Dog Manga Resumes on January 13",
+      "source": "Anime News Network",
       "category": "kemono",
       "scores": {
-        "sf": 21,
-        "fantasy": 6,
-        "cyberpunk": 14,
-        "action": 11,
-        "slice_of_life": 21,
-        "mystery": 7,
-        "historical": 4
+        "sf": 9,
+        "fantasy": 10,
+        "cyberpunk": 5,
+        "action": 40,
+        "slice_of_life": 53,
+        "mystery": 31,
+        "historical": 13
       }
     },
     {
-      "key": "https://www.ign.com/articles/professor-layton-and-the-new-world-of-steam-review",
-      "title": "Professor Layton and the New World of Steam Review So Far",
-      "source": "IGN RSS",
+      "key": "https://www.animenewsnetwork.com/news/2026-12-13/isshiki-san-wants-to-know-about-love-anime-reveals-ending-theme-artist-january-7-debut/.244730",
+      "title": "Isshiki-san Wants to Know About Love Anime Reveals Ending Theme Artist, January 7 Debut",
+      "source": "Anime News Network",
       "category": "kemono",
       "scores": {
-        "sf": 25,
-        "fantasy": 11,
-        "cyberpunk": 3,
-        "action": 2,
-        "slice_of_life": 27,
-        "mystery": 53,
-        "historical": 36
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/lady-gaga-films-her-witcher-4-debut-in-perfectly-creepy-behind-the-scenes-video",
-      "title": "Lady Gaga Films Her Witcher 4 Debut in Perfectly Creepy Behind-the-Scenes Video",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 13,
-        "fantasy": 82,
+        "sf": 14,
+        "fantasy": 25,
         "cyberpunk": 8,
-        "action": 39,
-        "slice_of_life": 8,
-        "mystery": 21,
-        "historical": 27
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/samsung-nintendo-switch-2-memory-card-deal-holiday-gift-idea-2026",
-      "title": "Not Sure What Game to Get For a Switch 2 Gamer? Gift a Memory Card Instead and Save 38% Off",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 18,
-        "fantasy": 62,
-        "cyberpunk": 10,
-        "action": 32,
-        "slice_of_life": 18,
-        "mystery": 15,
-        "historical": 15
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/proton-black-friday-deal-brings-our-favorite-vpn-down-to-its-lowest-price-yet",
-      "title": "Proton’s Holiday Deal Brings Our Favorite VPN Down to Its Lowest Price Yet",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 5,
-        "fantasy": 2,
-        "cyberpunk": 19,
-        "action": 3,
-        "slice_of_life": 16,
-        "mystery": 5,
-        "historical": 3
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/path-of-exile-2-review",
-      "title": "Path of Exile 2 Review So Far",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 11,
-        "fantasy": 53,
-        "cyberpunk": 19,
-        "action": 52,
-        "slice_of_life": 6,
+        "action": 29,
+        "slice_of_life": 56,
         "mystery": 17,
+        "historical": 7
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-13/matsurika-kanriden-tv-anime-reveals-more-cast-january-5-debut-in-2nd-main-promo-video/.244738",
+      "title": "Matsurika Kanriden TV Anime Reveals More Cast, January 5 Debut in 2nd Main Promo Video",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 37,
+        "fantasy": 41,
+        "cyberpunk": 28,
+        "action": 42,
+        "slice_of_life": 39,
+        "mystery": 28,
         "historical": 14
       }
     },
     {
-      "key": "https://www.ign.com/articles/mcdonalds-us-is-getting-the-uno-x-anime-happy-meal-but-some-fans-arent-pleased-with-the-featured-characters",
-      "title": "McDonald’s U.S. Is Getting the Uno x Anime Happy Meal — But Some Fans Aren’t Pleased With the Featured Characters",
-      "source": "IGN RSS",
+      "key": "https://www.animenewsnetwork.com/news/2026-12-12/avocado-house-imprint-licenses-caring-for-a-corpse-laplace-movement-2-more-novels/.244727",
+      "title": "Avocado House Imprint Licenses Caring for a Corpse, Laplace's Movement, 2 More Novels",
+      "source": "Anime News Network",
       "category": "kemono",
       "scores": {
-        "sf": 6,
-        "fantasy": 5,
-        "cyberpunk": 4,
-        "action": 5,
-        "slice_of_life": 20,
-        "mystery": 4,
-        "historical": 3
+        "sf": 26,
+        "fantasy": 8,
+        "cyberpunk": 25,
+        "action": 16,
+        "slice_of_life": 32,
+        "mystery": 48,
+        "historical": 10
       }
     },
     {
-      "key": "https://www.ign.com/articles/james-cameron-offers-update-on-avatar-4-after-signing-movie-and-tv-deal-with-skydance",
-      "title": "James Cameron Offers Update on Avatar 4 After Signing Movie and TV Deal With Skydance",
-      "source": "IGN RSS",
+      "key": "https://www.animenewsnetwork.com/news/2026-12-12/titan-manga-replaces-its-initial-five-star-stories-run-with-retranslated-edition-next-fall/.244726",
+      "title": "Titan Manga Replaces Its Initial Five Star Stories Run With Retranslated Edition Next Fall",
+      "source": "Anime News Network",
       "category": "kemono",
       "scores": {
-        "sf": 56,
-        "fantasy": 17,
+        "sf": 49,
+        "fantasy": 18,
         "cyberpunk": 28,
-        "action": 36,
-        "slice_of_life": 7,
-        "mystery": 9,
-        "historical": 26
+        "action": 55,
+        "slice_of_life": 14,
+        "mystery": 17,
+        "historical": 19
       }
     },
     {
-      "key": "https://www.ign.com/articles/this-awesome-duskbloods-themed-switch-2-is-now-available-to-preorder",
-      "title": "This Awesome Duskbloods-Themed Switch 2 Is Now Available to Preorder",
-      "source": "IGN RSS",
+      "key": "https://www.animenewsnetwork.com/news/2026-12-12/girl-meets-rock-manga-gets-tv-anime-in-july-2027/.244707",
+      "title": "Girl Meets Rock! Manga Gets TV Anime in July 2027",
+      "source": "Anime News Network",
       "category": "kemono",
       "scores": {
-        "sf": 33,
-        "fantasy": 54,
-        "cyberpunk": 14,
-        "action": 55,
-        "slice_of_life": 11,
-        "mystery": 20,
-        "historical": 18
+        "sf": 20,
+        "fantasy": 22,
+        "cyberpunk": 10,
+        "action": 32,
+        "slice_of_life": 57,
+        "mystery": 19,
+        "historical": 9
       }
     },
     {
@@ -377,96 +467,6 @@
       }
     },
     {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-11/north-american-anime-manga-releases-december-6-12/.244568",
-      "title": "North American Anime, Manga Releases, December 6-12",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 41,
-        "fantasy": 47,
-        "cyberpunk": 36,
-        "action": 54,
-        "slice_of_life": 44,
-        "mystery": 35,
-        "historical": 20
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-11/madoka-magica-walpurgisnacht-rising-anime-film-screens-u.s-premiere-at-los-angeles-on-january-9/.244705",
-      "title": "Madoka Magica -Walpurgisnacht: Rising- Anime Film Screens U.S. Premiere at Los Angeles on January 9",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 27,
-        "fantasy": 54,
-        "cyberpunk": 7,
-        "action": 37,
-        "slice_of_life": 22,
-        "mystery": 19,
-        "historical": 6
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-11/witch-on-the-holy-night-anime-film-reveals-english-dub-trailer-cast/.244704",
-      "title": "Witch on the Holy Night Anime Film Reveals English Dub Trailer, Cast",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 20,
-        "fantasy": 67,
-        "cyberpunk": 4,
-        "action": 22,
-        "slice_of_life": 27,
-        "mystery": 26,
-        "historical": 16
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-11/sumida-penguin-renai-hakusho-tv-anime-announced-based-on-observed-love-lives-of-real-penguins/.244703",
-      "title": "Sumida Penguin Renai Hakusho TV Anime Announced Based on Observed Love Lives of Real Penguins",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 4,
-        "fantasy": 12,
-        "cyberpunk": 2,
-        "action": 4,
-        "slice_of_life": 69,
-        "mystery": 7,
-        "historical": 4
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-11/ore-to-yu-nii-tv-anime-main-promo-video-reveals-more-cast-opening-theme-song-january-10-debut/.244702",
-      "title": "Ore to Yu Nii!! TV Anime's Main Promo Video Reveals More Cast, Opening Theme Song, January 10 Debut",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 35,
-        "fantasy": 40,
-        "cyberpunk": 19,
-        "action": 48,
-        "slice_of_life": 34,
-        "mystery": 23,
-        "historical": 14
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-11/arcanadea-tv-anime-reveals-more-cast-theme-song-artists-january-9-premiere/.244701",
-      "title": "Arcanadea TV Anime Reveals More Cast, Theme Song Artists, January 9 Premiere",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 42,
-        "fantasy": 55,
-        "cyberpunk": 29,
-        "action": 51,
-        "slice_of_life": 30,
-        "mystery": 28,
-        "historical": 16
-      }
-    },
-    {
       "key": "https://www.animenewsnetwork.com/interview/2026-12-07/cherry-and-virgin-anime-director-is-inspired-by-classic-american-rom-coms/.244086",
       "title": "Cherry & Virgin Anime Director Is Inspired by Classic American Rom-Coms",
       "source": "Anime News Network",
@@ -502,13 +502,13 @@
       "source": "Anime News Network",
       "category": "kemono",
       "scores": {
-        "sf": 9,
-        "fantasy": 20,
-        "cyberpunk": 6,
-        "action": 14,
-        "slice_of_life": 30,
-        "mystery": 7,
-        "historical": 6
+        "sf": 8,
+        "fantasy": 18,
+        "cyberpunk": 3,
+        "action": 13,
+        "slice_of_life": 32,
+        "mystery": 6,
+        "historical": 5
       }
     },
     {
@@ -524,6 +524,21 @@
         "slice_of_life": 26,
         "mystery": 10,
         "historical": 9
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-11/hikaru-nakamura-black-night-parade-manga-gets-tv-anime-in-2027/.244692",
+      "title": "Hikaru Nakamura's Black Night Parade Manga Gets TV Anime in 2027\n      Kazuki Ura, Yuichi Nakamura star in comedy about Santa for naughty kids from Liden Films",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 16,
+        "fantasy": 43,
+        "cyberpunk": 5,
+        "action": 16,
+        "slice_of_life": 34,
+        "mystery": 16,
+        "historical": 7
       }
     },
     {
@@ -1351,6 +1366,6 @@
       }
     }
   ],
-  "api_calls": 31,
-  "cache_hits": 63
+  "api_calls": 26,
+  "cache_hits": 69
 }
