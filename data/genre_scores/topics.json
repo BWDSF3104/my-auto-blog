@@ -1,5 +1,5 @@
 {
-  "scored_at": "2026-12-13T09:52:42.370581+00:00",
+  "scored_at": "2026-12-14T10:23:06.692809+00:00",
   "topics": [
     {
       "key": "https://github.com/LinKennt/LoFS-VN",
@@ -7,13 +7,43 @@
       "source": "GitHub",
       "category": "kemono",
       "scores": {
-        "sf": 27,
-        "fantasy": 47,
-        "cyberpunk": 11,
-        "action": 14,
-        "slice_of_life": 50,
+        "sf": 24,
+        "fantasy": 44,
+        "cyberpunk": 12,
+        "action": 13,
+        "slice_of_life": 54,
         "mystery": 24,
+        "historical": 10
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/the-best-nintendo-switch-games-of-2026-according-to-metacritic/",
+      "title": "The Best Nintendo Switch Games Of 2026 According to Metacritic",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 22,
+        "fantasy": 26,
+        "cyberpunk": 16,
+        "action": 47,
+        "slice_of_life": 34,
+        "mystery": 26,
         "historical": 12
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/play-it-now-am-i-nima-might-just-be-the-smartest-horror-game-of-the-year/",
+      "title": "Play It Now: Am I Nima Might Just Be The Smartest Horror Game Of The Year",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 8,
+        "fantasy": 8,
+        "cyberpunk": 18,
+        "action": 19,
+        "slice_of_life": 20,
+        "mystery": 38,
+        "historical": 7
       }
     },
     {
@@ -137,33 +167,123 @@
       }
     },
     {
-      "key": "https://www.gamespot.com/articles/play-it-now-who-needs-bloodborne-remastered-now-that-theres-bloodborne-for-bisexuals/",
-      "title": "Play It Now: Who Needs Bloodborne Remastered Now That There’s Bloodborne For Bisexuals",
-      "source": "GameSpot RSS",
+      "key": "https://www.ign.com/articles/microsoft-issues-statement-after-ai-moderation-incorrectly-banned-xbox-users-for-unlocking-profanity-riddled-gta-6-achievement",
+      "title": "Microsoft Issues Statement After AI Moderation Incorrectly Banned Xbox Users for Unlocking Profanity-Riddled GTA 6 Achievement",
+      "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 29,
-        "fantasy": 29,
-        "cyberpunk": 30,
-        "action": 55,
-        "slice_of_life": 9,
-        "mystery": 31,
-        "historical": 9
+        "sf": 11,
+        "fantasy": 2,
+        "cyberpunk": 22,
+        "action": 29,
+        "slice_of_life": 13,
+        "mystery": 5,
+        "historical": 3
       }
     },
     {
-      "key": "https://www.gamespot.com/videos/amazon-lunas-latest-releases-discussed/",
-      "title": "Amazon Luna’s Latest Releases Discussed",
-      "source": "GameSpot RSS",
+      "key": "https://www.ign.com/articles/nway-dev-behind-power-rangers-battle-for-the-grid-is-shutting-down",
+      "title": "nWay, Dev Behind Power Rangers: Battle for the Grid, Is Shutting Down",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 26,
+        "fantasy": 20,
+        "cyberpunk": 23,
+        "action": 73,
+        "slice_of_life": 8,
+        "mystery": 9,
+        "historical": 5
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/fortnite-dev-calls-ali-a-infinite-token-video-misleading-confirms-it-has-been-taken-down",
+      "title": "Fortnite Dev Calls Ali-A Infinite Token Video 'Misleading,' Confirms It Has Been Taken Down",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 7,
+        "fantasy": 4,
+        "cyberpunk": 9,
+        "action": 15,
+        "slice_of_life": 13,
+        "mystery": 7,
+        "historical": 4
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/best-deals-for-december-13-2026",
+      "title": "The Best Deals Today: Hyrule Warriors: Age of Imprisonment, Astro Bot, Control Resonant, and More",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 27,
+        "fantasy": 54,
+        "cyberpunk": 21,
+        "action": 63,
+        "slice_of_life": 13,
+        "mystery": 16,
+        "historical": 27
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/robert-downey-jr-reveals-avengers-doomsday-teaser-featuring-extended-magneto-fight-dubs-doctor-doom-sorcerer-supreme",
+      "title": "Robert Downey Jr. Reveals Avengers: Doomsday Teaser Featuring Extended Magneto Fight, Dubs Doctor Doom 'Sorcerer Supreme'",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 58,
+        "fantasy": 23,
+        "cyberpunk": 5,
+        "action": 70,
+        "slice_of_life": 4,
+        "mystery": 11,
+        "historical": 5
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/kai-cenat-tells-entire-avengers-doomsday-cast-to-shut-the-fk-up-during-chaotic-livestream",
+      "title": "Kai Cenat Tells Entire Avengers: Doomsday Cast to 'Shut the F**k Up' During Chaotic Livestream",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 20,
+        "fantasy": 6,
+        "cyberpunk": 5,
+        "action": 26,
+        "slice_of_life": 14,
+        "mystery": 6,
+        "historical": 5
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/lee-majors-the-six-million-dollar-man-star-dead-at-87",
+      "title": "Lee Majors, The Six Million Dollar Man Star, Dead at 87",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 66,
+        "fantasy": 6,
+        "cyberpunk": 19,
+        "action": 51,
+        "slice_of_life": 13,
+        "mystery": 11,
+        "historical": 8
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/one-of-gta-6s-best-side-quest-could-not-happen-without-lucia-in-the-drivers-seat",
+      "title": "One of GTA 6’s Best Side Quest Could Not Happen Without Lucia in the Driver’s Seat",
+      "source": "IGN RSS",
       "category": "kemono",
       "scores": {
         "sf": 8,
-        "fantasy": 5,
-        "cyberpunk": 17,
-        "action": 14,
-        "slice_of_life": 16,
-        "mystery": 7,
-        "historical": 4
+        "fantasy": 4,
+        "cyberpunk": 23,
+        "action": 28,
+        "slice_of_life": 26,
+        "mystery": 18,
+        "historical": 7
       }
     },
     {
@@ -197,123 +317,93 @@
       }
     },
     {
-      "key": "https://www.ign.com/articles/best-deals-for-december-12-2026",
-      "title": "The Best Deals Today: Lego Batman: Legacy of the Dark Knight, Onimusha: Way of the Sword, and More",
-      "source": "IGN RSS",
+      "key": "https://www.animenewsnetwork.com/news/2026-12-14/breakers-performs-detective-conan-anime-new-opening-song/.244759",
+      "title": "BREAKERS Performs  Detective Conan Anime's New Opening Song",
+      "source": "Anime News Network",
       "category": "kemono",
       "scores": {
-        "sf": 25,
-        "fantasy": 52,
-        "cyberpunk": 10,
-        "action": 59,
-        "slice_of_life": 14,
-        "mystery": 23,
-        "historical": 27
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/charlie-cox-knows-marvel-could-recast-daredevil-but-says-it-doesnt-worry-me",
-      "title": "Charlie Cox Knows Marvel Could Recast Daredevil But Says 'It Doesn't Worry Me'",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 21,
-        "fantasy": 10,
-        "cyberpunk": 14,
-        "action": 50,
-        "slice_of_life": 17,
-        "mystery": 33,
-        "historical": 5
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/al-leong-martial-arts-movie-star-from-die-hard-and-lethal-weapon-dead-at-74",
-      "title": "Al Leong, Martial Arts Movie Star From Die Hard and Lethal Weapon, Dead at 74",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 6,
-        "fantasy": 2,
-        "cyberpunk": 5,
-        "action": 42,
-        "slice_of_life": 7,
-        "mystery": 7,
+        "sf": 7,
+        "fantasy": 5,
+        "cyberpunk": 13,
+        "action": 38,
+        "slice_of_life": 20,
+        "mystery": 47,
         "historical": 6
       }
     },
     {
-      "key": "https://www.ign.com/articles/the-cosmere-rpg-mistborn-expansion-review",
-      "title": "The Cosmere RPG: Mistborn Expansion Review",
-      "source": "IGN RSS",
+      "key": "https://www.animenewsnetwork.com/news/2026-12-13/mashle-magic-and-muscles-season-3-casts-daisuke-ono-as-original-character/.244762",
+      "title": "Mashle: Magic and Muscles Season 3 Casts Daisuke Ono as Original Character",
+      "source": "Anime News Network",
       "category": "kemono",
       "scores": {
-        "sf": 50,
-        "fantasy": 83,
-        "cyberpunk": 6,
-        "action": 37,
-        "slice_of_life": 16,
-        "mystery": 37,
-        "historical": 15
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/harry-potter-hbo-series-dumbledore-detective-storyline",
-      "title": "'Was That in the Books?' Is Exactly the Question HBO's Harry Potter Wants You Asking",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 11,
-        "fantasy": 83,
+        "sf": 12,
+        "fantasy": 62,
         "cyberpunk": 2,
-        "action": 19,
-        "slice_of_life": 23,
-        "mystery": 17,
-        "historical": 10
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/ign-community-awards-2026",
-      "title": "IGN Community Awards 2026",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 44,
-        "fantasy": 19,
-        "cyberpunk": 23,
-        "action": 29,
-        "slice_of_life": 29,
-        "mystery": 25,
-        "historical": 13
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/gta-6-is-nothing-like-gta-5-and-i-love-it-for-that",
-      "title": "GTA 6 Is Nothing Like GTA 5 – and I Love It for That",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 9,
-        "fantasy": 4,
-        "cyberpunk": 28,
-        "action": 42,
-        "slice_of_life": 17,
-        "mystery": 10,
+        "action": 58,
+        "slice_of_life": 25,
+        "mystery": 14,
         "historical": 8
       }
     },
     {
-      "key": "https://www.ign.com/articles/avengers-doomsday-fans-stunned-after-marvel-actually-uses-mf-doom-song-in-official-teaser",
-      "title": "Avengers: Doomsday Fans Stunned After Marvel Actually Uses MF DOOM Song in Official Teaser",
-      "source": "IGN RSS",
+      "key": "https://www.animenewsnetwork.com/news/2026-12-13/zeikin-de-katta-hon-anime-teaser-unveils-cast-staff-april-debut/.244747",
+      "title": "Zeikin de Katta Hon Anime's Teaser Unveils Cast, Staff, April Debut",
+      "source": "Anime News Network",
       "category": "kemono",
       "scores": {
-        "sf": 41,
-        "fantasy": 13,
-        "cyberpunk": 10,
-        "action": 75,
-        "slice_of_life": 7,
-        "mystery": 10,
-        "historical": 5
+        "sf": 28,
+        "fantasy": 35,
+        "cyberpunk": 18,
+        "action": 32,
+        "slice_of_life": 51,
+        "mystery": 30,
+        "historical": 10
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-13/red-cat-ramen-anime-season-2-casts-show-hayami-shiori-izawa/.244743",
+      "title": "Red Cat Ramen Anime Season 2 Casts Show Hayami, Shiori Izawa",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 17,
+        "fantasy": 17,
+        "cyberpunk": 34,
+        "action": 30,
+        "slice_of_life": 57,
+        "mystery": 24,
+        "historical": 7
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-13/shoichi-usui-ultimate-exorcist-kiyoshi-manga-gets-tv-anime/.244733",
+      "title": "Shoichi Usui's Ultimate Exorcist Kiyoshi Manga Gets TV Anime",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 15,
+        "fantasy": 47,
+        "cyberpunk": 4,
+        "action": 46,
+        "slice_of_life": 17,
+        "mystery": 23,
+        "historical": 12
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-13/asato-asato-yaebuki-kikan-novels-get-manga-adaptation/.244739",
+      "title": "Asato Asato's Yaebuki Kikan Novels Get Manga Adaptation",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 27,
+        "fantasy": 24,
+        "cyberpunk": 32,
+        "action": 38,
+        "slice_of_life": 40,
+        "mystery": 38,
+        "historical": 32
       }
     },
     {
@@ -374,96 +464,6 @@
         "slice_of_life": 32,
         "mystery": 48,
         "historical": 10
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-12/titan-manga-replaces-its-initial-five-star-stories-run-with-retranslated-edition-next-fall/.244726",
-      "title": "Titan Manga Replaces Its Initial Five Star Stories Run With Retranslated Edition Next Fall",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 49,
-        "fantasy": 18,
-        "cyberpunk": 28,
-        "action": 55,
-        "slice_of_life": 14,
-        "mystery": 17,
-        "historical": 19
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-12/girl-meets-rock-manga-gets-tv-anime-in-july-2027/.244707",
-      "title": "Girl Meets Rock! Manga Gets TV Anime in July 2027",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 20,
-        "fantasy": 22,
-        "cyberpunk": 10,
-        "action": 32,
-        "slice_of_life": 57,
-        "mystery": 19,
-        "historical": 9
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-12/the-cat-and-the-dragon-season-2-2nd-video-unveils-more-cast-january-9-tv-debut/.244718",
-      "title": "The Cat and the Dragon Season 2's 2nd Video Unveils More Cast, January 9 TV Debut",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 25,
-        "fantasy": 72,
-        "cyberpunk": 5,
-        "action": 38,
-        "slice_of_life": 25,
-        "mystery": 21,
-        "historical": 18
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-12/2027-crayon-shin-chan-film-teaser-reveals-title-magical-world-setting-summer-debut/.244717",
-      "title": "2027 Crayon Shin-chan Film's Teaser Reveals Title, Magical World Setting, Summer Debut",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 29,
-        "fantasy": 56,
-        "cyberpunk": 3,
-        "action": 27,
-        "slice_of_life": 33,
-        "mystery": 16,
-        "historical": 6
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-12/the-unwanted-undead-adventurer-tv-anime-2nd-season-debuts-in-april-2027/.244706",
-      "title": "The Unwanted Undead Adventurer TV Anime's 2nd Season Debuts in April 2027",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 18,
-        "fantasy": 75,
-        "cyberpunk": 5,
-        "action": 49,
-        "slice_of_life": 27,
-        "mystery": 17,
-        "historical": 12
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-12/yaiba-samurai-legend-season-2-anime-reveals-main-promo-video-ending-theme-artists/.244716",
-      "title": "Yaiba: Samurai Legend Season 2 Anime Reveals Main Promo Video, Ending Theme Artists",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 13,
-        "fantasy": 38,
-        "cyberpunk": 5,
-        "action": 83,
-        "slice_of_life": 9,
-        "mystery": 13,
-        "historical": 68
       }
     },
     {
@@ -547,13 +547,13 @@
       "source": "PokéCommunity Art Studio",
       "category": "pokemon",
       "scores": {
-        "sf": 27,
-        "fantasy": 25,
-        "cyberpunk": 27,
-        "action": 20,
+        "sf": 25,
+        "fantasy": 23,
+        "cyberpunk": 25,
+        "action": 22,
         "slice_of_life": 30,
-        "mystery": 16,
-        "historical": 9
+        "mystery": 15,
+        "historical": 8
       }
     },
     {
@@ -564,11 +564,11 @@
       "scores": {
         "sf": 11,
         "fantasy": 21,
-        "cyberpunk": 11,
+        "cyberpunk": 13,
         "action": 9,
-        "slice_of_life": 31,
-        "mystery": 8,
-        "historical": 8
+        "slice_of_life": 33,
+        "mystery": 9,
+        "historical": 7
       }
     },
     {
@@ -578,12 +578,12 @@
       "category": "pokemon",
       "scores": {
         "sf": 29,
-        "fantasy": 41,
-        "cyberpunk": 28,
-        "action": 31,
-        "slice_of_life": 53,
-        "mystery": 27,
-        "historical": 14
+        "fantasy": 44,
+        "cyberpunk": 29,
+        "action": 29,
+        "slice_of_life": 55,
+        "mystery": 28,
+        "historical": 13
       }
     },
     {
@@ -592,13 +592,13 @@
       "source": "PokéCommunity Art Studio",
       "category": "pokemon",
       "scores": {
-        "sf": 9,
-        "fantasy": 15,
-        "cyberpunk": 11,
-        "action": 6,
-        "slice_of_life": 22,
+        "sf": 6,
+        "fantasy": 16,
+        "cyberpunk": 6,
+        "action": 4,
+        "slice_of_life": 21,
         "mystery": 6,
-        "historical": 5
+        "historical": 4
       }
     },
     {
@@ -608,10 +608,10 @@
       "category": "pokemon",
       "scores": {
         "sf": 15,
-        "fantasy": 44,
-        "cyberpunk": 8,
-        "action": 30,
-        "slice_of_life": 30,
+        "fantasy": 51,
+        "cyberpunk": 6,
+        "action": 33,
+        "slice_of_life": 32,
         "mystery": 15,
         "historical": 7
       }
@@ -622,13 +622,13 @@
       "source": "PokéCommunity Art Studio",
       "category": "pokemon",
       "scores": {
-        "sf": 20,
-        "fantasy": 39,
-        "cyberpunk": 15,
-        "action": 25,
-        "slice_of_life": 35,
-        "mystery": 18,
-        "historical": 10
+        "sf": 18,
+        "fantasy": 41,
+        "cyberpunk": 11,
+        "action": 22,
+        "slice_of_life": 37,
+        "mystery": 15,
+        "historical": 8
       }
     },
     {
@@ -638,10 +638,10 @@
       "category": "pokemon",
       "scores": {
         "sf": 15,
-        "fantasy": 29,
+        "fantasy": 28,
         "cyberpunk": 18,
-        "action": 11,
-        "slice_of_life": 32,
+        "action": 10,
+        "slice_of_life": 29,
         "mystery": 10,
         "historical": 7
       }
@@ -652,13 +652,13 @@
       "source": "PokéCommunity Art Studio",
       "category": "pokemon",
       "scores": {
-        "sf": 25,
-        "fantasy": 41,
-        "cyberpunk": 10,
-        "action": 13,
-        "slice_of_life": 43,
+        "sf": 26,
+        "fantasy": 39,
+        "cyberpunk": 12,
+        "action": 15,
+        "slice_of_life": 44,
         "mystery": 14,
-        "historical": 8
+        "historical": 6
       }
     },
     {
@@ -668,12 +668,12 @@
       "category": "pokemon",
       "scores": {
         "sf": 17,
-        "fantasy": 28,
-        "cyberpunk": 24,
+        "fantasy": 24,
+        "cyberpunk": 21,
         "action": 17,
-        "slice_of_life": 31,
-        "mystery": 13,
-        "historical": 11
+        "slice_of_life": 33,
+        "mystery": 12,
+        "historical": 8
       }
     },
     {
@@ -682,13 +682,13 @@
       "source": "PokéCommunity Art Studio",
       "category": "pokemon",
       "scores": {
-        "sf": 15,
+        "sf": 13,
         "fantasy": 17,
         "cyberpunk": 14,
-        "action": 12,
-        "slice_of_life": 38,
-        "mystery": 14,
-        "historical": 8
+        "action": 11,
+        "slice_of_life": 44,
+        "mystery": 12,
+        "historical": 7
       }
     },
     {
@@ -697,13 +697,13 @@
       "source": "PokeBeach News",
       "category": "pokemon",
       "scores": {
-        "sf": 14,
-        "fantasy": 25,
-        "cyberpunk": 5,
-        "action": 16,
+        "sf": 9,
+        "fantasy": 28,
+        "cyberpunk": 3,
+        "action": 17,
         "slice_of_life": 17,
         "mystery": 8,
-        "historical": 6
+        "historical": 5
       }
     },
     {
@@ -712,12 +712,12 @@
       "source": "PokeBeach News",
       "category": "pokemon",
       "scores": {
-        "sf": 13,
-        "fantasy": 24,
-        "cyberpunk": 5,
-        "action": 13,
-        "slice_of_life": 19,
-        "mystery": 7,
+        "sf": 11,
+        "fantasy": 16,
+        "cyberpunk": 6,
+        "action": 10,
+        "slice_of_life": 17,
+        "mystery": 6,
         "historical": 5
       }
     },
@@ -727,12 +727,12 @@
       "source": "PokeBeach News",
       "category": "pokemon",
       "scores": {
-        "sf": 15,
-        "fantasy": 35,
+        "sf": 11,
+        "fantasy": 38,
         "cyberpunk": 5,
-        "action": 25,
-        "slice_of_life": 21,
-        "mystery": 14,
+        "action": 28,
+        "slice_of_life": 24,
+        "mystery": 13,
         "historical": 8
       }
     },
@@ -742,10 +742,10 @@
       "source": "PokeBeach News",
       "category": "pokemon",
       "scores": {
-        "sf": 16,
-        "fantasy": 35,
-        "cyberpunk": 9,
-        "action": 30,
+        "sf": 14,
+        "fantasy": 39,
+        "cyberpunk": 6,
+        "action": 29,
         "slice_of_life": 17,
         "mystery": 14,
         "historical": 7
@@ -757,13 +757,13 @@
       "source": "PokeBeach News",
       "category": "pokemon",
       "scores": {
-        "sf": 18,
-        "fantasy": 26,
-        "cyberpunk": 15,
+        "sf": 14,
+        "fantasy": 21,
+        "cyberpunk": 12,
         "action": 23,
         "slice_of_life": 19,
-        "mystery": 13,
-        "historical": 8
+        "mystery": 11,
+        "historical": 6
       }
     },
     {
@@ -772,13 +772,13 @@
       "source": "PokeBeach News",
       "category": "pokemon",
       "scores": {
-        "sf": 12,
-        "fantasy": 18,
-        "cyberpunk": 11,
-        "action": 13,
-        "slice_of_life": 12,
-        "mystery": 10,
-        "historical": 9
+        "sf": 9,
+        "fantasy": 19,
+        "cyberpunk": 8,
+        "action": 16,
+        "slice_of_life": 9,
+        "mystery": 8,
+        "historical": 7
       }
     },
     {
@@ -787,13 +787,13 @@
       "source": "PokeBeach News",
       "category": "pokemon",
       "scores": {
-        "sf": 9,
-        "fantasy": 17,
-        "cyberpunk": 5,
-        "action": 12,
-        "slice_of_life": 16,
-        "mystery": 7,
-        "historical": 7
+        "sf": 8,
+        "fantasy": 12,
+        "cyberpunk": 3,
+        "action": 8,
+        "slice_of_life": 14,
+        "mystery": 4,
+        "historical": 6
       }
     },
     {
@@ -802,13 +802,13 @@
       "source": "PokeBeach News",
       "category": "pokemon",
       "scores": {
-        "sf": 16,
-        "fantasy": 9,
-        "cyberpunk": 9,
-        "action": 29,
-        "slice_of_life": 15,
+        "sf": 12,
+        "fantasy": 10,
+        "cyberpunk": 5,
+        "action": 21,
+        "slice_of_life": 16,
         "mystery": 8,
-        "historical": 6
+        "historical": 5
       }
     },
     {
@@ -817,12 +817,12 @@
       "source": "PokeBeach News",
       "category": "pokemon",
       "scores": {
-        "sf": 10,
-        "fantasy": 23,
-        "cyberpunk": 4,
+        "sf": 8,
+        "fantasy": 20,
+        "cyberpunk": 3,
         "action": 8,
-        "slice_of_life": 13,
-        "mystery": 5,
+        "slice_of_life": 14,
+        "mystery": 6,
         "historical": 5
       }
     },
@@ -832,12 +832,12 @@
       "source": "PokeBeach News",
       "category": "pokemon",
       "scores": {
-        "sf": 13,
-        "fantasy": 19,
-        "cyberpunk": 5,
-        "action": 32,
-        "slice_of_life": 13,
-        "mystery": 11,
+        "sf": 12,
+        "fantasy": 26,
+        "cyberpunk": 4,
+        "action": 30,
+        "slice_of_life": 12,
+        "mystery": 9,
         "historical": 6
       }
     },
@@ -847,13 +847,13 @@
       "source": "PokemonBlog",
       "category": "pokemon",
       "scores": {
-        "sf": 14,
-        "fantasy": 4,
-        "cyberpunk": 12,
-        "action": 11,
-        "slice_of_life": 11,
-        "mystery": 6,
-        "historical": 4
+        "sf": 8,
+        "fantasy": 2,
+        "cyberpunk": 7,
+        "action": 7,
+        "slice_of_life": 9,
+        "mystery": 5,
+        "historical": 3
       }
     },
     {
@@ -862,13 +862,13 @@
       "source": "PokemonBlog",
       "category": "pokemon",
       "scores": {
-        "sf": 10,
-        "fantasy": 6,
-        "cyberpunk": 8,
-        "action": 12,
-        "slice_of_life": 11,
-        "mystery": 5,
-        "historical": 4
+        "sf": 8,
+        "fantasy": 2,
+        "cyberpunk": 5,
+        "action": 8,
+        "slice_of_life": 9,
+        "mystery": 4,
+        "historical": 3
       }
     },
     {
@@ -877,13 +877,13 @@
       "source": "PokemonBlog",
       "category": "pokemon",
       "scores": {
-        "sf": 10,
-        "fantasy": 39,
-        "cyberpunk": 5,
-        "action": 31,
+        "sf": 9,
+        "fantasy": 44,
+        "cyberpunk": 3,
+        "action": 35,
         "slice_of_life": 26,
         "mystery": 13,
-        "historical": 6
+        "historical": 7
       }
     },
     {
@@ -892,13 +892,13 @@
       "source": "PokemonBlog",
       "category": "pokemon",
       "scores": {
-        "sf": 9,
+        "sf": 7,
         "fantasy": 35,
-        "cyberpunk": 5,
+        "cyberpunk": 3,
         "action": 20,
-        "slice_of_life": 24,
-        "mystery": 10,
-        "historical": 7
+        "slice_of_life": 23,
+        "mystery": 9,
+        "historical": 5
       }
     },
     {
@@ -907,11 +907,11 @@
       "source": "PokemonBlog",
       "category": "pokemon",
       "scores": {
-        "sf": 10,
-        "fantasy": 30,
-        "cyberpunk": 4,
-        "action": 14,
-        "slice_of_life": 14,
+        "sf": 7,
+        "fantasy": 32,
+        "cyberpunk": 3,
+        "action": 19,
+        "slice_of_life": 15,
         "mystery": 10,
         "historical": 7
       }
@@ -922,12 +922,12 @@
       "source": "PokemonBlog",
       "category": "pokemon",
       "scores": {
-        "sf": 13,
-        "fantasy": 29,
-        "cyberpunk": 4,
+        "sf": 11,
+        "fantasy": 38,
+        "cyberpunk": 3,
         "action": 39,
         "slice_of_life": 13,
-        "mystery": 14,
+        "mystery": 12,
         "historical": 8
       }
     },
@@ -937,13 +937,13 @@
       "source": "PokemonBlog",
       "category": "pokemon",
       "scores": {
-        "sf": 11,
-        "fantasy": 37,
-        "cyberpunk": 4,
-        "action": 16,
-        "slice_of_life": 17,
-        "mystery": 8,
-        "historical": 6
+        "sf": 7,
+        "fantasy": 29,
+        "cyberpunk": 3,
+        "action": 13,
+        "slice_of_life": 18,
+        "mystery": 6,
+        "historical": 4
       }
     },
     {
@@ -952,13 +952,13 @@
       "source": "PokemonBlog",
       "category": "pokemon",
       "scores": {
-        "sf": 12,
-        "fantasy": 32,
-        "cyberpunk": 14,
-        "action": 21,
-        "slice_of_life": 21,
-        "mystery": 12,
-        "historical": 7
+        "sf": 10,
+        "fantasy": 29,
+        "cyberpunk": 11,
+        "action": 18,
+        "slice_of_life": 19,
+        "mystery": 9,
+        "historical": 6
       }
     },
     {
@@ -967,13 +967,13 @@
       "source": "PocketMonsters",
       "category": "pokemon",
       "scores": {
-        "sf": 19,
-        "fantasy": 36,
-        "cyberpunk": 6,
+        "sf": 13,
+        "fantasy": 41,
+        "cyberpunk": 4,
         "action": 31,
-        "slice_of_life": 13,
-        "mystery": 10,
-        "historical": 5
+        "slice_of_life": 14,
+        "mystery": 11,
+        "historical": 6
       }
     },
     {
@@ -982,13 +982,13 @@
       "source": "PocketMonsters",
       "category": "pokemon",
       "scores": {
-        "sf": 15,
-        "fantasy": 57,
-        "cyberpunk": 5,
-        "action": 24,
-        "slice_of_life": 41,
-        "mystery": 14,
-        "historical": 7
+        "sf": 12,
+        "fantasy": 58,
+        "cyberpunk": 4,
+        "action": 18,
+        "slice_of_life": 39,
+        "mystery": 11,
+        "historical": 5
       }
     },
     {
@@ -997,13 +997,13 @@
       "source": "PocketMonsters",
       "category": "pokemon",
       "scores": {
-        "sf": 22,
-        "fantasy": 51,
-        "cyberpunk": 11,
-        "action": 37,
-        "slice_of_life": 18,
-        "mystery": 15,
-        "historical": 9
+        "sf": 14,
+        "fantasy": 58,
+        "cyberpunk": 6,
+        "action": 39,
+        "slice_of_life": 17,
+        "mystery": 14,
+        "historical": 6
       }
     },
     {
@@ -1012,13 +1012,13 @@
       "source": "PocketMonsters",
       "category": "pokemon",
       "scores": {
-        "sf": 13,
-        "fantasy": 40,
-        "cyberpunk": 4,
+        "sf": 12,
+        "fantasy": 50,
+        "cyberpunk": 3,
         "action": 24,
         "slice_of_life": 23,
-        "mystery": 11,
-        "historical": 9
+        "mystery": 10,
+        "historical": 6
       }
     },
     {
@@ -1027,12 +1027,12 @@
       "source": "PocketMonsters",
       "category": "pokemon",
       "scores": {
-        "sf": 9,
-        "fantasy": 36,
-        "cyberpunk": 5,
-        "action": 17,
+        "sf": 6,
+        "fantasy": 42,
+        "cyberpunk": 4,
+        "action": 21,
         "slice_of_life": 23,
-        "mystery": 11,
+        "mystery": 9,
         "historical": 7
       }
     },
@@ -1042,13 +1042,13 @@
       "source": "PocketMonsters",
       "category": "pokemon",
       "scores": {
-        "sf": 10,
-        "fantasy": 49,
-        "cyberpunk": 3,
-        "action": 19,
-        "slice_of_life": 37,
+        "sf": 8,
+        "fantasy": 53,
+        "cyberpunk": 2,
+        "action": 17,
+        "slice_of_life": 39,
         "mystery": 16,
-        "historical": 6
+        "historical": 5
       }
     },
     {
@@ -1057,13 +1057,13 @@
       "source": "PocketMonsters",
       "category": "pokemon",
       "scores": {
-        "sf": 25,
-        "fantasy": 53,
-        "cyberpunk": 6,
-        "action": 35,
+        "sf": 18,
+        "fantasy": 61,
+        "cyberpunk": 5,
+        "action": 39,
         "slice_of_life": 19,
-        "mystery": 16,
-        "historical": 9
+        "mystery": 15,
+        "historical": 10
       }
     },
     {
@@ -1072,13 +1072,13 @@
       "source": "PocketMonsters",
       "category": "pokemon",
       "scores": {
-        "sf": 9,
-        "fantasy": 35,
-        "cyberpunk": 5,
-        "action": 10,
-        "slice_of_life": 22,
+        "sf": 7,
+        "fantasy": 33,
+        "cyberpunk": 4,
+        "action": 9,
+        "slice_of_life": 20,
         "mystery": 5,
-        "historical": 4
+        "historical": 3
       }
     },
     {
@@ -1087,13 +1087,13 @@
       "source": "PocketMonsters",
       "category": "pokemon",
       "scores": {
-        "sf": 13,
-        "fantasy": 33,
-        "cyberpunk": 5,
-        "action": 21,
+        "sf": 12,
+        "fantasy": 36,
+        "cyberpunk": 6,
+        "action": 25,
         "slice_of_life": 11,
-        "mystery": 10,
-        "historical": 7
+        "mystery": 9,
+        "historical": 6
       }
     },
     {
@@ -1102,13 +1102,13 @@
       "source": "PocketMonsters",
       "category": "pokemon",
       "scores": {
-        "sf": 11,
-        "fantasy": 41,
-        "cyberpunk": 6,
-        "action": 33,
-        "slice_of_life": 14,
-        "mystery": 15,
-        "historical": 9
+        "sf": 10,
+        "fantasy": 49,
+        "cyberpunk": 5,
+        "action": 36,
+        "slice_of_life": 15,
+        "mystery": 14,
+        "historical": 8
       }
     }
   ],
@@ -1366,6 +1366,6 @@
       }
     }
   ],
-  "api_calls": 26,
-  "cache_hits": 69
+  "api_calls": 55,
+  "cache_hits": 40
 }
