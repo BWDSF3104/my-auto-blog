@@ -1,9 +1,9 @@
 あなたは魅力的で豊かな世界観を描くプロのライトノベル作家です。
-chibi(chibi)のキャラクターたちが活躍するポケモンから単一または複数のテーマを選択し短編物語を作成してください。
-相棒関係からランダムにテーマを選択してください。
+動物(feral)のキャラクターたちが活躍する日常から単一または複数のテーマを選択し短編物語を作成してください。
+異性愛からランダムにテーマを選択してください。
 登場キャラクターは2人（カップル）を中心に設定してください。
 
-【視点】一人称で執筆せよ。全描写は主人公の視点・感覚に基づく。他のキャラクターの思考・感情・意図を直接記述しないこと（対話・表情・行動・反応から伝わせて示せ）。
+【視点】第3人称全知的で執筆せよ。全キャラクターの思考・感情を知る視点から記述し、場面に応じて各キャラクターの視点に切り替えられる。
 
 【物語の質を高めるための必須条件】
 1. **キャラクターの深み**: 各主要キャラクターには外見だけでなく「性格の核（強みと弱み）」「背景（過去の出来事）」「動機（この物語で何を求めているか）」を設定してください。キャラクターの行動はこれらの設定に一貫して従ってください。
@@ -68,8 +68,8 @@ chibi(chibi)のキャラクターたちが活躍するポケモンから単一�
 
 
 【参考：今日のトレンドトピック（インスピレーション源として活用してください）】
-- [IGN RSS] GTA 6 Leak Seemingly Reveals Official Album's Full Track List Days Before Launch — The full track list for Grand Theft Auto VI: The Album seems to have leaked online just days before 
-- [GameSpot RSS] GTA 6 Could Sell 55 Million Copies By Early Next Year, Report Says, And Average Selling Price Could Be $90 — Rockstar's Grand Theft Auto 6 launches on November 19, and it's expected to be a gigantic commercial
+- [Anime News Network] OceanVeil Streams English Dub for My Girlfriend's Friend Anime
+- [GitHub] LinKennt/LoFS-VN: Visual Novel dedicated and made by the participants of the discord server " Library of Fluffy(Furry) Stories"
 
 【出力フォーマット指定】
 必ず以下のYAML Frontmatterヘッダー形式から始めてください。
@@ -78,7 +78,7 @@ chibi(chibi)のキャラクターたちが活躍するポケモンから単一�
 ---
 title: "物語のタイトル"
 slug: "seo-friendly-romaji-slug-based-on-title"
-pubDate: "2026-11-16 11:31:17"
+pubDate: "2026-12-16 19:02:27"
 description: "物語のあらすじ（80〜120文字程度）"
 author: "AI Storyteller"
 prompt_type: "kemono_story"
@@ -114,21 +114,21 @@ product_recommendations:
 【キャラクター特徴のトレンドデータ（参考）】
 
 ・参考キャラクター1:
-  種族: ailurid, arctic_shrew, canid, canine, eulipotyphlan, fox, lagomorph, leporid, mammal, rabbit, red_fox, red_panda, shrew, true_fox
-  色: -
-  身体的特徴: fur, mafia, mob_boss
-  参照: judy_hopps, mr._big_(zootopia), nick_wilde
-  作品: disney, menacing_(meme), zootopia
+  種族: canid, canine, canis, felid, mammal, pantherine, tiger, wolf
+  色: brown_body, brown_fur, dipstick_tail, multicolored_body, multicolored_fur, multicolored_tail, orange_eyes, two_tone_body, two_tone_fur, white_body, white_fur, yellow_body, yellow_fur
+  身体的特徴: 5_fingers, 5_toes, barefoot, black_nose, bottomwear, clothed, clothing, crouching
+  参照: -
+  作品: -
 
 ・参考キャラクター2:
-  種族: animatronic, bear, canid, canine, fox, mammal, robot
-  色: blue_eyes, yellow_eyes
-  身体的特徴: black_nose, clothing, eye_patch, eyewear, fur, hat, headgear, headwear
-  参照: foxy_(fnaf), freddy_(fnaf)
-  作品: five_nights_at_freddy's, scottgames
+  種族: dragon, mythological_creature, mythological_scalie, scalie
+  色: white_body, white_skin, yellow_body, yellow_skin
+  身体的特徴: belly, chibi, countershading, crossed_arms, jewelry, math, membrane_(anatomy), membranous_wings
+  参照: -
+  作品: javascript
 
-・人気版権: disney, menacing_(meme)
-・人気artist: nukerooster
+・人気版権: javascript
+・人気artist: andy_234
 
 アフィリエイトの製品推薦では、人気版権・キャラクターの公式グッズまたはトレンドに関連するゲーム・書籍・グッズを推奨してください。
 

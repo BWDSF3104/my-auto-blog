@@ -38655,2646 +38655,6 @@
     "source": "e621",
     "timestamp": "2026-11-18T03:59:14.073533+00:00"
   },
-  "0f7d65e8b956aa39884da812ada70270def608c1fa546d8e409e3cc60b819f11": {
-    "input": "Thief: The Dark Project Remastered Faithfully Restores One Of The Stealth Genre’s Progenitors\nStealth games are a rare breed nowadays. Sneaking past enemy patrols might be a facet of many contemporary action games, but the stealthy approach is often optional or infrequent rather than the entir",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 9,
-      "fantasy": 4,
-      "cyberpunk": 21,
-      "action": 30,
-      "slice_of_life": 7,
-      "mystery": 20,
-      "historical": 14
-    },
-    "raw_scores": {
-      "sf": 0.3658,
-      "fantasy": 0.1755,
-      "cyberpunk": 0.8255,
-      "action": 1.1826,
-      "slice_of_life": 0.2854,
-      "mystery": 0.8072,
-      "historical": 0.5757
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.7749,
-        "1": 0.1408,
-        "2": 0.0508,
-        "3": 0.0106,
-        "4": 0.0229
-      },
-      "fantasy": {
-        "0": 0.8729,
-        "1": 0.0933,
-        "2": 0.0246,
-        "3": 0.0039,
-        "4": 0.0053
-      },
-      "cyberpunk": {
-        "0": 0.4623,
-        "1": 0.3219,
-        "2": 0.1673,
-        "3": 0.025,
-        "4": 0.0235
-      },
-      "action": {
-        "0": 0.2962,
-        "1": 0.3501,
-        "2": 0.2693,
-        "3": 0.0437,
-        "4": 0.0407
-      },
-      "slice_of_life": {
-        "0": 0.7586,
-        "1": 0.2059,
-        "2": 0.0298,
-        "3": 0.0028,
-        "4": 0.0029
-      },
-      "mystery": {
-        "0": 0.4323,
-        "1": 0.3722,
-        "2": 0.1657,
-        "3": 0.0155,
-        "4": 0.0143
-      },
-      "historical": {
-        "0": 0.5787,
-        "1": 0.2936,
-        "2": 0.1102,
-        "3": 0.0083,
-        "4": 0.0092
-      }
-    },
-    "usage": {
-      "input_tokens": 1246,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "GameSpot RSS",
-    "timestamp": "2026-12-09T07:24:18.031085+00:00"
-  },
-  "9f9fa4d62d7528c6023e254231756389c31b44366b4a1706be876b1d8005e48a": {
-    "input": "South Of Midnight TV Show Announced, Obamas Producing Via Higher Ground\nCompulsion Games has announced that its well-regarded action-adventure game South of Midnight has secured a transmedia deal for a TV version of the game. The Canadian studio partnered with Higher Grou",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 31,
-      "fantasy": 17,
-      "cyberpunk": 39,
-      "action": 76,
-      "slice_of_life": 23,
-      "mystery": 44,
-      "historical": 13
-    },
-    "raw_scores": {
-      "sf": 1.2381,
-      "fantasy": 0.6777,
-      "cyberpunk": 1.5446,
-      "action": 3.0447,
-      "slice_of_life": 0.9273,
-      "mystery": 1.7615,
-      "historical": 0.5221
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.3111,
-        "1": 0.3227,
-        "2": 0.2485,
-        "3": 0.0523,
-        "4": 0.0654
-      },
-      "fantasy": {
-        "0": 0.5432,
-        "1": 0.2939,
-        "2": 0.123,
-        "3": 0.0217,
-        "4": 0.0182
-      },
-      "cyberpunk": {
-        "0": 0.2387,
-        "1": 0.2966,
-        "2": 0.2569,
-        "3": 0.0969,
-        "4": 0.1109
-      },
-      "action": {
-        "0": 0.0444,
-        "1": 0.0488,
-        "2": 0.1037,
-        "3": 0.424,
-        "4": 0.3791
-      },
-      "slice_of_life": {
-        "0": 0.3859,
-        "1": 0.3727,
-        "2": 0.1938,
-        "3": 0.0233,
-        "4": 0.0243
-      },
-      "mystery": {
-        "0": 0.1683,
-        "1": 0.2708,
-        "2": 0.3172,
-        "3": 0.1186,
-        "4": 0.1251
-      },
-      "historical": {
-        "0": 0.6017,
-        "1": 0.3,
-        "2": 0.0823,
-        "3": 0.0066,
-        "4": 0.0094
-      }
-    },
-    "usage": {
-      "input_tokens": 1239,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "GameSpot RSS",
-    "timestamp": "2026-12-09T07:24:18.238295+00:00"
-  },
-  "c45ca3b091aa16bd02bd008fb39fc5984503d84bc896bac75030169449c85f51": {
-    "input": "Warframe’s Rebb Ford Talks Surviving Live-Service Challenges Without “Turning Into A Piece Of Shit”\nThese days, live-service titles rarely die of old age. Instead, they burn out--oftentimes in a blaze of crunch, overly-optimistic roadmaps, and severed community trust. Yet nearly 14 years after Warfr",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 49,
-      "fantasy": 11,
-      "cyberpunk": 45,
-      "action": 55,
-      "slice_of_life": 11,
-      "mystery": 12,
-      "historical": 6
-    },
-    "raw_scores": {
-      "sf": 1.9662,
-      "fantasy": 0.4517,
-      "cyberpunk": 1.7807,
-      "action": 2.1956,
-      "slice_of_life": 0.4579,
-      "mystery": 0.4632,
-      "historical": 0.222
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.1924,
-        "1": 0.1902,
-        "2": 0.2629,
-        "3": 0.1679,
-        "4": 0.1866
-      },
-      "fantasy": {
-        "0": 0.7219,
-        "1": 0.1527,
-        "2": 0.0925,
-        "3": 0.0175,
-        "4": 0.0154
-      },
-      "cyberpunk": {
-        "0": 0.1843,
-        "1": 0.2422,
-        "2": 0.3123,
-        "3": 0.131,
-        "4": 0.1302
-      },
-      "action": {
-        "0": 0.1889,
-        "1": 0.1364,
-        "2": 0.1869,
-        "3": 0.2658,
-        "4": 0.222
-      },
-      "slice_of_life": {
-        "0": 0.6603,
-        "1": 0.2455,
-        "2": 0.0786,
-        "3": 0.0071,
-        "4": 0.0085
-      },
-      "mystery": {
-        "0": 0.6398,
-        "1": 0.2708,
-        "2": 0.0804,
-        "3": 0.0043,
-        "4": 0.0047
-      },
-      "historical": {
-        "0": 0.8269,
-        "1": 0.1372,
-        "2": 0.0278,
-        "3": 0.0034,
-        "4": 0.0047
-      }
-    },
-    "usage": {
-      "input_tokens": 1255,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "GameSpot RSS",
-    "timestamp": "2026-12-09T07:24:18.491055+00:00"
-  },
-  "17da105435be8e4284ac9c576582c73408e4826c33c9ea87c0ab8f0c34bd8b98": {
-    "input": "GTA 6’s Fashion Is Where I Spend All My Money After Robberies\nI pull up to the Kingpin Bowling Alley, a Port Gellhorn spot where the Kolt & Associates gang runs an illegal drug operation, to rob them of all they’ve got. I shoot some goons in the knees to maintai",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 7,
-      "fantasy": 3,
-      "cyberpunk": 32,
-      "action": 81,
-      "slice_of_life": 7,
-      "mystery": 9,
-      "historical": 3
-    },
-    "raw_scores": {
-      "sf": 0.2896,
-      "fantasy": 0.1255,
-      "cyberpunk": 1.2906,
-      "action": 3.2243,
-      "slice_of_life": 0.2974,
-      "mystery": 0.358,
-      "historical": 0.1397
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.8354,
-        "1": 0.089,
-        "2": 0.0428,
-        "3": 0.0162,
-        "4": 0.0166
-      },
-      "fantasy": {
-        "0": 0.9206,
-        "1": 0.0511,
-        "2": 0.0169,
-        "3": 0.0051,
-        "4": 0.0063
-      },
-      "cyberpunk": {
-        "0": 0.2993,
-        "1": 0.3229,
-        "2": 0.2409,
-        "3": 0.0617,
-        "4": 0.0752
-      },
-      "action": {
-        "0": 0.0364,
-        "1": 0.0365,
-        "2": 0.0679,
-        "3": 0.3848,
-        "4": 0.4744
-      },
-      "slice_of_life": {
-        "0": 0.7696,
-        "1": 0.1774,
-        "2": 0.0439,
-        "3": 0.004,
-        "4": 0.0051
-      },
-      "mystery": {
-        "0": 0.7177,
-        "1": 0.2197,
-        "2": 0.0543,
-        "3": 0.0036,
-        "4": 0.0047
-      },
-      "historical": {
-        "0": 0.8915,
-        "1": 0.0886,
-        "2": 0.013,
-        "3": 0.0027,
-        "4": 0.0042
-      }
-    },
-    "usage": {
-      "input_tokens": 1251,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "GameSpot RSS",
-    "timestamp": "2026-12-09T07:24:18.734294+00:00"
-  },
-  "4c15e80b7571a53569b027949d9d96d259df8d3e8c4a78c575979eefe1194fe3": {
-    "input": "First Trailer For Fallout Reality Show Has 30 People Competing To Win $1 Million\nPrime Video has released the first trailer for Fallout Shelter: The Experiment, an upcoming reality competition series where 30 people take part in various post-apocalyptic drills until one person rem",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 39,
-      "fantasy": 6,
-      "cyberpunk": 23,
-      "action": 28,
-      "slice_of_life": 14,
-      "mystery": 15,
-      "historical": 10
-    },
-    "raw_scores": {
-      "sf": 1.5764,
-      "fantasy": 0.2211,
-      "cyberpunk": 0.936,
-      "action": 1.1329,
-      "slice_of_life": 0.5463,
-      "mystery": 0.6006,
-      "historical": 0.3903
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.1937,
-        "1": 0.2694,
-        "2": 0.3783,
-        "3": 0.0838,
-        "4": 0.0748
-      },
-      "fantasy": {
-        "0": 0.837,
-        "1": 0.1171,
-        "2": 0.0379,
-        "3": 0.0038,
-        "4": 0.0042
-      },
-      "cyberpunk": {
-        "0": 0.4012,
-        "1": 0.3367,
-        "2": 0.2108,
-        "3": 0.0274,
-        "4": 0.0239
-      },
-      "action": {
-        "0": 0.2803,
-        "1": 0.3972,
-        "2": 0.2605,
-        "3": 0.0332,
-        "4": 0.0288
-      },
-      "slice_of_life": {
-        "0": 0.5501,
-        "1": 0.3675,
-        "2": 0.0726,
-        "3": 0.0054,
-        "4": 0.0044
-      },
-      "mystery": {
-        "0": 0.5167,
-        "1": 0.3818,
-        "2": 0.0912,
-        "3": 0.0049,
-        "4": 0.0054
-      },
-      "historical": {
-        "0": 0.6915,
-        "1": 0.2407,
-        "2": 0.0589,
-        "3": 0.0036,
-        "4": 0.0053
-      }
-    },
-    "usage": {
-      "input_tokens": 1239,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "GameSpot RSS",
-    "timestamp": "2026-12-09T07:24:18.946924+00:00"
-  },
-  "4b3d65636336e758ef21631ca043e14ed70404e68eac14b8779234c1b0a733f7": {
-    "input": "Star Wars Is Magic: The Gathering’s Next Universes Beyond Expansion\nAfter a year with seven new expansions to Magic: The Gathering's card pool, players are now turning their attention to 2027. Four of the six planned expansions had been revealed, but today Wizards of ",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 23,
-      "fantasy": 36,
-      "cyberpunk": 3,
-      "action": 14,
-      "slice_of_life": 7,
-      "mystery": 8,
-      "historical": 9
-    },
-    "raw_scores": {
-      "sf": 0.911,
-      "fantasy": 1.4375,
-      "cyberpunk": 0.1264,
-      "action": 0.5792,
-      "slice_of_life": 0.2984,
-      "mystery": 0.3398,
-      "historical": 0.3487
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.4839,
-        "1": 0.2572,
-        "2": 0.1659,
-        "3": 0.0499,
-        "4": 0.0431
-      },
-      "fantasy": {
-        "0": 0.3014,
-        "1": 0.2533,
-        "2": 0.2553,
-        "3": 0.0866,
-        "4": 0.1034
-      },
-      "cyberpunk": {
-        "0": 0.9157,
-        "1": 0.0548,
-        "2": 0.0212,
-        "3": 0.0041,
-        "4": 0.0042
-      },
-      "action": {
-        "0": 0.6458,
-        "1": 0.191,
-        "2": 0.1203,
-        "3": 0.024,
-        "4": 0.0189
-      },
-      "slice_of_life": {
-        "0": 0.7678,
-        "1": 0.181,
-        "2": 0.0414,
-        "3": 0.0047,
-        "4": 0.0051
-      },
-      "mystery": {
-        "0": 0.732,
-        "1": 0.2098,
-        "2": 0.0492,
-        "3": 0.0044,
-        "4": 0.0046
-      },
-      "historical": {
-        "0": 0.7637,
-        "1": 0.1547,
-        "2": 0.0619,
-        "3": 0.0085,
-        "4": 0.0112
-      }
-    },
-    "usage": {
-      "input_tokens": 1242,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "GameSpot RSS",
-    "timestamp": "2026-12-09T07:24:19.737102+00:00"
-  },
-  "b3973a5a9d93331decba09227b6d3aef86fe68c494d98fb7314e12f18c737809": {
-    "input": "The Humbling History And Exciting Future of Camouflaj\nBellevue, Washington-based developer Camouflaj has been on quite the journey since its founding in 2011. The studio that started by intending to defy and prove Microsoft wrong has since gone from bein",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 16,
-      "fantasy": 3,
-      "cyberpunk": 20,
-      "action": 24,
-      "slice_of_life": 21,
-      "mystery": 11,
-      "historical": 13
-    },
-    "raw_scores": {
-      "sf": 0.6211,
-      "fantasy": 0.1287,
-      "cyberpunk": 0.7856,
-      "action": 0.9755,
-      "slice_of_life": 0.8485,
-      "mystery": 0.4287,
-      "historical": 0.506
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.6469,
-        "1": 0.1799,
-        "2": 0.1106,
-        "3": 0.0303,
-        "4": 0.0323
-      },
-      "fantasy": {
-        "0": 0.9088,
-        "1": 0.065,
-        "2": 0.0188,
-        "3": 0.0036,
-        "4": 0.0038
-      },
-      "cyberpunk": {
-        "0": 0.536,
-        "1": 0.2405,
-        "2": 0.1575,
-        "3": 0.0338,
-        "4": 0.0322
-      },
-      "action": {
-        "0": 0.49,
-        "1": 0.2178,
-        "2": 0.1757,
-        "3": 0.0596,
-        "4": 0.0569
-      },
-      "slice_of_life": {
-        "0": 0.4738,
-        "1": 0.2992,
-        "2": 0.1627,
-        "3": 0.0331,
-        "4": 0.0312
-      },
-      "mystery": {
-        "0": 0.6757,
-        "1": 0.2423,
-        "2": 0.0677,
-        "3": 0.0062,
-        "4": 0.0081
-      },
-      "historical": {
-        "0": 0.6681,
-        "1": 0.2024,
-        "2": 0.1006,
-        "3": 0.0133,
-        "4": 0.0156
-      }
-    },
-    "usage": {
-      "input_tokens": 1241,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "GameSpot RSS",
-    "timestamp": "2026-12-09T07:24:20.091208+00:00"
-  },
-  "07ac6c62fe9dedb9852446768aaa5f2092f317d105f8054537f913b81bf63231": {
-    "input": "How Halo Infinite Failed Cortana\nHalo Infinite is celebrating its 5-year anniversary today, December 8, 2026. Below, we look back at how it mishandled one of the series' most important characters . “Welcome home, John.” Three simple ",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 64,
-      "fantasy": 5,
-      "cyberpunk": 31,
-      "action": 69,
-      "slice_of_life": 8,
-      "mystery": 14,
-      "historical": 6
-    },
-    "raw_scores": {
-      "sf": 2.5672,
-      "fantasy": 0.189,
-      "cyberpunk": 1.2541,
-      "action": 2.7602,
-      "slice_of_life": 0.3363,
-      "mystery": 0.5577,
-      "historical": 0.2226
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.1048,
-        "1": 0.1055,
-        "2": 0.2269,
-        "3": 0.2433,
-        "4": 0.3195
-      },
-      "fantasy": {
-        "0": 0.8848,
-        "1": 0.0643,
-        "2": 0.0367,
-        "3": 0.0056,
-        "4": 0.0086
-      },
-      "cyberpunk": {
-        "0": 0.2886,
-        "1": 0.325,
-        "2": 0.2876,
-        "3": 0.0413,
-        "4": 0.0575
-      },
-      "action": {
-        "0": 0.0562,
-        "1": 0.0896,
-        "2": 0.2019,
-        "3": 0.3423,
-        "4": 0.31
-      },
-      "slice_of_life": {
-        "0": 0.721,
-        "1": 0.2316,
-        "2": 0.041,
-        "3": 0.0029,
-        "4": 0.0035
-      },
-      "mystery": {
-        "0": 0.5776,
-        "1": 0.3057,
-        "2": 0.1045,
-        "3": 0.0057,
-        "4": 0.0065
-      },
-      "historical": {
-        "0": 0.8368,
-        "1": 0.1168,
-        "2": 0.0381,
-        "3": 0.0036,
-        "4": 0.0047
-      }
-    },
-    "usage": {
-      "input_tokens": 1242,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "GameSpot RSS",
-    "timestamp": "2026-12-09T07:24:20.282380+00:00"
-  },
-  "26897610bf46a653c98a835b20b8fc70949d3147e90deb657b0d88ec0572cb81": {
-    "input": "Sony’s All-Digital PlayStation Future Appears Irreversible Now – Report\nWhile we know Sony intends to kill off its physical disc production for PlayStation games in January 2028 , there's reportedly new confirmation that the cut-off date for games to be printed on discs l",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 9,
-      "fantasy": 2,
-      "cyberpunk": 15,
-      "action": 5,
-      "slice_of_life": 9,
-      "mystery": 5,
-      "historical": 5
-    },
-    "raw_scores": {
-      "sf": 0.367,
-      "fantasy": 0.0764,
-      "cyberpunk": 0.5904,
-      "action": 0.1872,
-      "slice_of_life": 0.3563,
-      "mystery": 0.19,
-      "historical": 0.202
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.7977,
-        "1": 0.1079,
-        "2": 0.0478,
-        "3": 0.0229,
-        "4": 0.0237
-      },
-      "fantasy": {
-        "0": 0.956,
-        "1": 0.0257,
-        "2": 0.0092,
-        "3": 0.0042,
-        "4": 0.0049
-      },
-      "cyberpunk": {
-        "0": 0.6595,
-        "1": 0.1822,
-        "2": 0.0985,
-        "3": 0.028,
-        "4": 0.0318
-      },
-      "action": {
-        "0": 0.8622,
-        "1": 0.1034,
-        "2": 0.0243,
-        "3": 0.0052,
-        "4": 0.0049
-      },
-      "slice_of_life": {
-        "0": 0.7385,
-        "1": 0.1977,
-        "2": 0.0435,
-        "3": 0.0097,
-        "4": 0.0106
-      },
-      "mystery": {
-        "0": 0.8507,
-        "1": 0.1223,
-        "2": 0.0182,
-        "3": 0.0039,
-        "4": 0.0049
-      },
-      "historical": {
-        "0": 0.8555,
-        "1": 0.1047,
-        "2": 0.0289,
-        "3": 0.0041,
-        "4": 0.0068
-      }
-    },
-    "usage": {
-      "input_tokens": 1240,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "GameSpot RSS",
-    "timestamp": "2026-12-09T07:24:20.489580+00:00"
-  },
-  "a50b2b16bb9e4152acf775f1c4cd30248a07cd2a3458119935d5892da5340fb8": {
-    "input": "Samsung Now Lets You Play GTA 6 Without A Console\nJust before The Game Awards kicks off and Rockstar Games' latest open-world crime sim likely sweeps up the competition, Samsung is giving everyone the opportunity to play Grand Theft Auto 6 without a ",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 10,
-      "fantasy": 5,
-      "cyberpunk": 29,
-      "action": 57,
-      "slice_of_life": 14,
-      "mystery": 16,
-      "historical": 6
-    },
-    "raw_scores": {
-      "sf": 0.4186,
-      "fantasy": 0.1829,
-      "cyberpunk": 1.1796,
-      "action": 2.2735,
-      "slice_of_life": 0.5513,
-      "mystery": 0.6284,
-      "historical": 0.2469
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.7557,
-        "1": 0.1468,
-        "2": 0.0463,
-        "3": 0.0258,
-        "4": 0.0254
-      },
-      "fantasy": {
-        "0": 0.882,
-        "1": 0.0769,
-        "2": 0.0268,
-        "3": 0.0049,
-        "4": 0.0094
-      },
-      "cyberpunk": {
-        "0": 0.309,
-        "1": 0.3172,
-        "2": 0.2969,
-        "3": 0.039,
-        "4": 0.0379
-      },
-      "action": {
-        "0": 0.1224,
-        "1": 0.1426,
-        "2": 0.2823,
-        "3": 0.2445,
-        "4": 0.2082
-      },
-      "slice_of_life": {
-        "0": 0.6062,
-        "1": 0.265,
-        "2": 0.11,
-        "3": 0.0091,
-        "4": 0.0097
-      },
-      "mystery": {
-        "0": 0.552,
-        "1": 0.2897,
-        "2": 0.1438,
-        "3": 0.007,
-        "4": 0.0075
-      },
-      "historical": {
-        "0": 0.8088,
-        "1": 0.1458,
-        "2": 0.0389,
-        "3": 0.0026,
-        "4": 0.0039
-      }
-    },
-    "usage": {
-      "input_tokens": 1235,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "GameSpot RSS",
-    "timestamp": "2026-12-09T07:24:20.695300+00:00"
-  },
-  "8d2a024e3562653143792418fba198c69d8116ee2be16f9b4aa2f54bdf8bdf79": {
-    "input": "Save 25% Off SCUF's Valor Pro Wireless TMR Pro-Grade Gaming Controller for PC and Xbox\nFew gifts will make the hardcore gamer in your life squeal with joy more than a customized endgame controller. If you're deep into the esports scene, you're likely already familiar with the SCUF Gamin",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 8,
-      "fantasy": 3,
-      "cyberpunk": 14,
-      "action": 22,
-      "slice_of_life": 17,
-      "mystery": 4,
-      "historical": 3
-    },
-    "raw_scores": {
-      "sf": 0.3125,
-      "fantasy": 0.1052,
-      "cyberpunk": 0.5797,
-      "action": 0.8847,
-      "slice_of_life": 0.6997,
-      "mystery": 0.1684,
-      "historical": 0.1274
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.8196,
-        "1": 0.0973,
-        "2": 0.0524,
-        "3": 0.0125,
-        "4": 0.0182
-      },
-      "fantasy": {
-        "0": 0.9332,
-        "1": 0.0422,
-        "2": 0.0154,
-        "3": 0.0044,
-        "4": 0.0048
-      },
-      "cyberpunk": {
-        "0": 0.6581,
-        "1": 0.1805,
-        "2": 0.1111,
-        "3": 0.0243,
-        "4": 0.026
-      },
-      "action": {
-        "0": 0.4912,
-        "1": 0.2623,
-        "2": 0.1593,
-        "3": 0.0452,
-        "4": 0.042
-      },
-      "slice_of_life": {
-        "0": 0.5959,
-        "1": 0.2298,
-        "2": 0.0947,
-        "3": 0.0378,
-        "4": 0.0418
-      },
-      "mystery": {
-        "0": 0.8709,
-        "1": 0.1045,
-        "2": 0.0151,
-        "3": 0.0043,
-        "4": 0.0052
-      },
-      "historical": {
-        "0": 0.9094,
-        "1": 0.0681,
-        "2": 0.0132,
-        "3": 0.0043,
-        "4": 0.005
-      }
-    },
-    "usage": {
-      "input_tokens": 1250,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "IGN RSS",
-    "timestamp": "2026-12-09T07:24:20.970973+00:00"
-  },
-  "b2aa7422f3ae80957869f3fd629478df28d88939055c6cdecc9ed188700de111": {
-    "input": "Ex-DC Studios Boss James Gunn Reportedly Attempted to Merge Robert Pattinson's Batman into His DC Universe, Upsetting Matt Reeves\nThe Batman director Matt Reeves reportedly had tensions with ex-DC Studios boss James Gunn and Peter Safran over using Robert Pattinson in the DCU. A new article from The Hollywood Reporter alleges th",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 10,
-      "fantasy": 5,
-      "cyberpunk": 2,
-      "action": 22,
-      "slice_of_life": 17,
-      "mystery": 18,
-      "historical": 5
-    },
-    "raw_scores": {
-      "sf": 0.3882,
-      "fantasy": 0.1873,
-      "cyberpunk": 0.0729,
-      "action": 0.8739,
-      "slice_of_life": 0.6621,
-      "mystery": 0.7235,
-      "historical": 0.1936
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.7946,
-        "1": 0.1093,
-        "2": 0.0411,
-        "3": 0.0234,
-        "4": 0.0316
-      },
-      "fantasy": {
-        "0": 0.8883,
-        "1": 0.0637,
-        "2": 0.0295,
-        "3": 0.0094,
-        "4": 0.0091
-      },
-      "cyberpunk": {
-        "0": 0.956,
-        "1": 0.0276,
-        "2": 0.0083,
-        "3": 0.0038,
-        "4": 0.0043
-      },
-      "action": {
-        "0": 0.4787,
-        "1": 0.2931,
-        "2": 0.1436,
-        "3": 0.0448,
-        "4": 0.0398
-      },
-      "slice_of_life": {
-        "0": 0.6236,
-        "1": 0.204,
-        "2": 0.0987,
-        "3": 0.0342,
-        "4": 0.0395
-      },
-      "mystery": {
-        "0": 0.5705,
-        "1": 0.232,
-        "2": 0.1336,
-        "3": 0.0314,
-        "4": 0.0325
-      },
-      "historical": {
-        "0": 0.8516,
-        "1": 0.1141,
-        "2": 0.0275,
-        "3": 0.0029,
-        "4": 0.0039
-      }
-    },
-    "usage": {
-      "input_tokens": 1251,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "IGN RSS",
-    "timestamp": "2026-12-09T07:24:21.182734+00:00"
-  },
-  "90e20cf8df969ebe2145bacfe65eb7503bcc17c172cd2b6df002abb0f4f265b5": {
-    "input": "The Batman Director Matt Reeves Signs New Deal With Warner Bros. Following DC Studios Tensions\nMatt Reeves has signed a new deal to work with Warner Bros. following fears that his Batman trilogy would be abruptly canceled. As revealed by The Hollywood Reporter , Reeves has signed a three-year f",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 15,
-      "fantasy": 4,
-      "cyberpunk": 12,
-      "action": 50,
-      "slice_of_life": 6,
-      "mystery": 34,
-      "historical": 7
-    },
-    "raw_scores": {
-      "sf": 0.5998,
-      "fantasy": 0.1781,
-      "cyberpunk": 0.4666,
-      "action": 1.9856,
-      "slice_of_life": 0.2528,
-      "mystery": 1.3428,
-      "historical": 0.2946
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.6431,
-        "1": 0.194,
-        "2": 0.1107,
-        "3": 0.0243,
-        "4": 0.0279
-      },
-      "fantasy": {
-        "0": 0.8873,
-        "1": 0.0715,
-        "2": 0.0259,
-        "3": 0.0066,
-        "4": 0.0087
-      },
-      "cyberpunk": {
-        "0": 0.6964,
-        "1": 0.1728,
-        "2": 0.1088,
-        "3": 0.012,
-        "4": 0.01
-      },
-      "action": {
-        "0": 0.2027,
-        "1": 0.1931,
-        "2": 0.208,
-        "3": 0.2084,
-        "4": 0.1878
-      },
-      "slice_of_life": {
-        "0": 0.7996,
-        "1": 0.1617,
-        "2": 0.03,
-        "3": 0.0037,
-        "4": 0.005
-      },
-      "mystery": {
-        "0": 0.2611,
-        "1": 0.3221,
-        "2": 0.2923,
-        "3": 0.062,
-        "4": 0.0625
-      },
-      "historical": {
-        "0": 0.7791,
-        "1": 0.1606,
-        "2": 0.0519,
-        "3": 0.0033,
-        "4": 0.0051
-      }
-    },
-    "usage": {
-      "input_tokens": 1240,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "IGN RSS",
-    "timestamp": "2026-12-09T07:24:21.406839+00:00"
-  },
-  "203501094bc5c361a26232cab9b3f060d08c33b703f4c2c97b9dba92d95079cd": {
-    "input": "Amazon Has a Six-pack of Super Mario Hallmark Ornaments On Sale Before Christmas\nWith the winter holidays fast approaching, it's about time to start putting up your Christmas tree (mine's been up since November 1, sue me). If you're like me and enjoy expressing the love you have f",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 6,
-      "fantasy": 14,
-      "cyberpunk": 2,
-      "action": 5,
-      "slice_of_life": 35,
-      "mystery": 5,
-      "historical": 4
-    },
-    "raw_scores": {
-      "sf": 0.2336,
-      "fantasy": 0.5608,
-      "cyberpunk": 0.0792,
-      "action": 0.183,
-      "slice_of_life": 1.3842,
-      "mystery": 0.1817,
-      "historical": 0.1765
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.8569,
-        "1": 0.0838,
-        "2": 0.0398,
-        "3": 0.0078,
-        "4": 0.0117
-      },
-      "fantasy": {
-        "0": 0.6554,
-        "1": 0.2022,
-        "2": 0.095,
-        "3": 0.0211,
-        "4": 0.0263
-      },
-      "cyberpunk": {
-        "0": 0.9528,
-        "1": 0.0293,
-        "2": 0.0089,
-        "3": 0.0039,
-        "4": 0.0051
-      },
-      "action": {
-        "0": 0.8698,
-        "1": 0.0947,
-        "2": 0.0242,
-        "3": 0.0052,
-        "4": 0.0061
-      },
-      "slice_of_life": {
-        "0": 0.324,
-        "1": 0.2772,
-        "2": 0.1974,
-        "3": 0.0933,
-        "4": 0.1081
-      },
-      "mystery": {
-        "0": 0.8527,
-        "1": 0.126,
-        "2": 0.0128,
-        "3": 0.0037,
-        "4": 0.0048
-      },
-      "historical": {
-        "0": 0.8641,
-        "1": 0.1102,
-        "2": 0.0166,
-        "3": 0.0033,
-        "4": 0.0058
-      }
-    },
-    "usage": {
-      "input_tokens": 1245,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "IGN RSS",
-    "timestamp": "2026-12-09T07:24:21.588902+00:00"
-  },
-  "efc456a5ff0882f854a145e254babd76c7fa4cab1869fa2f1ad46b2dff30f49a": {
-    "input": "Jordan Peele's Next Movie Is Finally Preparing to Enter Production After Years of Delays\nJordan Peele's next film is finally getting ready to start filming, according to a new report. Deadline claims that Peele is finally ready to go on his next movie, which has been in development for a ",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 21,
-      "fantasy": 7,
-      "cyberpunk": 5,
-      "action": 20,
-      "slice_of_life": 18,
-      "mystery": 32,
-      "historical": 7
-    },
-    "raw_scores": {
-      "sf": 0.8205,
-      "fantasy": 0.2708,
-      "cyberpunk": 0.1977,
-      "action": 0.8131,
-      "slice_of_life": 0.7219,
-      "mystery": 1.2813,
-      "historical": 0.2919
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.5478,
-        "1": 0.2258,
-        "2": 0.135,
-        "3": 0.0408,
-        "4": 0.0506
-      },
-      "fantasy": {
-        "0": 0.8215,
-        "1": 0.1138,
-        "2": 0.0467,
-        "3": 0.0084,
-        "4": 0.0096
-      },
-      "cyberpunk": {
-        "0": 0.8648,
-        "1": 0.0909,
-        "2": 0.0325,
-        "3": 0.0055,
-        "4": 0.0063
-      },
-      "action": {
-        "0": 0.4681,
-        "1": 0.332,
-        "2": 0.1452,
-        "3": 0.0281,
-        "4": 0.0266
-      },
-      "slice_of_life": {
-        "0": 0.4773,
-        "1": 0.3701,
-        "2": 0.1215,
-        "3": 0.0155,
-        "4": 0.0156
-      },
-      "mystery": {
-        "0": 0.3027,
-        "1": 0.3246,
-        "2": 0.2346,
-        "3": 0.0649,
-        "4": 0.0732
-      },
-      "historical": {
-        "0": 0.7575,
-        "1": 0.2029,
-        "2": 0.0333,
-        "3": 0.0027,
-        "4": 0.0036
-      }
-    },
-    "usage": {
-      "input_tokens": 1246,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "IGN RSS",
-    "timestamp": "2026-12-09T07:24:21.802858+00:00"
-  },
-  "31de98123bd2f77784e5a45ae11186127a0d504869e97dc574cb10f630dae2ba": {
-    "input": "This LEGO Designer Is Making His Own Lord of the Rings Advent Calendar With 24 Mini-Builds\nLEGO has been releasing annual advent calendar sets themed around its go-to franchise collaborators since 1998. Somehow, one of the most popular LEGO franchise themes has never made the holiday cut, b",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 17,
-      "fantasy": 39,
-      "cyberpunk": 2,
-      "action": 19,
-      "slice_of_life": 27,
-      "mystery": 6,
-      "historical": 24
-    },
-    "raw_scores": {
-      "sf": 0.6928,
-      "fantasy": 1.5656,
-      "cyberpunk": 0.0968,
-      "action": 0.7726,
-      "slice_of_life": 1.0738,
-      "mystery": 0.2596,
-      "historical": 0.9542
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.6085,
-        "1": 0.2003,
-        "2": 0.1206,
-        "3": 0.0312,
-        "4": 0.0394
-      },
-      "fantasy": {
-        "0": 0.2515,
-        "1": 0.2647,
-        "2": 0.2688,
-        "3": 0.0966,
-        "4": 0.1184
-      },
-      "cyberpunk": {
-        "0": 0.9307,
-        "1": 0.0511,
-        "2": 0.012,
-        "3": 0.0029,
-        "4": 0.0033
-      },
-      "action": {
-        "0": 0.5011,
-        "1": 0.3028,
-        "2": 0.1439,
-        "3": 0.0268,
-        "4": 0.0254
-      },
-      "slice_of_life": {
-        "0": 0.3606,
-        "1": 0.361,
-        "2": 0.1776,
-        "3": 0.0455,
-        "4": 0.0553
-      },
-      "mystery": {
-        "0": 0.779,
-        "1": 0.1938,
-        "2": 0.02,
-        "3": 0.0029,
-        "4": 0.0043
-      },
-      "historical": {
-        "0": 0.4323,
-        "1": 0.3058,
-        "2": 0.181,
-        "3": 0.0374,
-        "4": 0.0435
-      }
-    },
-    "usage": {
-      "input_tokens": 1247,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "IGN RSS",
-    "timestamp": "2026-12-09T07:24:22.093594+00:00"
-  },
-  "f795c51bd6f7bc72173ea158e019a504b038e767c475ecd0546bcb2234b07c0b": {
-    "input": "Save $100 Off the Latest Generation 2026 Apple Watch Series 12 During the Holiday Season\nThe latest Apple Watch is back on sale during the holiday season. The base model Apple Watch Series 12 42mm GPS watch has been marked under $300 for only the second time since its September release (t",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 6,
-      "fantasy": 2,
-      "cyberpunk": 14,
-      "action": 4,
-      "slice_of_life": 18,
-      "mystery": 4,
-      "historical": 4
-    },
-    "raw_scores": {
-      "sf": 0.2264,
-      "fantasy": 0.0605,
-      "cyberpunk": 0.5662,
-      "action": 0.1464,
-      "slice_of_life": 0.7229,
-      "mystery": 0.147,
-      "historical": 0.1515
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.8779,
-        "1": 0.0633,
-        "2": 0.03,
-        "3": 0.0121,
-        "4": 0.0167
-      },
-      "fantasy": {
-        "0": 0.9652,
-        "1": 0.0209,
-        "2": 0.0065,
-        "3": 0.0032,
-        "4": 0.0042
-      },
-      "cyberpunk": {
-        "0": 0.6877,
-        "1": 0.1557,
-        "2": 0.0942,
-        "3": 0.0274,
-        "4": 0.035
-      },
-      "action": {
-        "0": 0.8964,
-        "1": 0.0744,
-        "2": 0.0201,
-        "3": 0.0045,
-        "4": 0.0046
-      },
-      "slice_of_life": {
-        "0": 0.535,
-        "1": 0.3038,
-        "2": 0.0979,
-        "3": 0.0297,
-        "4": 0.0336
-      },
-      "mystery": {
-        "0": 0.8881,
-        "1": 0.0908,
-        "2": 0.012,
-        "3": 0.0042,
-        "4": 0.0049
-      },
-      "historical": {
-        "0": 0.8884,
-        "1": 0.087,
-        "2": 0.0152,
-        "3": 0.0036,
-        "4": 0.0058
-      }
-    },
-    "usage": {
-      "input_tokens": 1256,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "IGN RSS",
-    "timestamp": "2026-12-09T07:24:22.283247+00:00"
-  },
-  "649ad1b0303eba920d1d22b5914dcdd2ead98e9ff2cbdfbe5cf96476b326d004": {
-    "input": "GTA 6, Resident Evil Requiem, and Mixtape Among 60 Games on 2027 BAFTA Games Awards Longlist\nBAFTA has announced the longlist for its 2027 Games Awards, with 60 games in the running for nominations across 17 competitive categories. Among the 10 titles in contention for the coveted Best Game a",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 36,
-      "fantasy": 11,
-      "cyberpunk": 38,
-      "action": 70,
-      "slice_of_life": 14,
-      "mystery": 32,
-      "historical": 9
-    },
-    "raw_scores": {
-      "sf": 1.4321,
-      "fantasy": 0.4257,
-      "cyberpunk": 1.5131,
-      "action": 2.8151,
-      "slice_of_life": 0.5521,
-      "mystery": 1.2802,
-      "historical": 0.3628
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.292,
-        "1": 0.2777,
-        "2": 0.2388,
-        "3": 0.0892,
-        "4": 0.1023
-      },
-      "fantasy": {
-        "0": 0.7027,
-        "1": 0.2036,
-        "2": 0.0704,
-        "3": 0.0117,
-        "4": 0.0116
-      },
-      "cyberpunk": {
-        "0": 0.2623,
-        "1": 0.2714,
-        "2": 0.26,
-        "3": 0.1037,
-        "4": 0.1026
-      },
-      "action": {
-        "0": 0.0749,
-        "1": 0.0756,
-        "2": 0.1562,
-        "3": 0.3461,
-        "4": 0.3472
-      },
-      "slice_of_life": {
-        "0": 0.5809,
-        "1": 0.3099,
-        "2": 0.0934,
-        "3": 0.008,
-        "4": 0.0078
-      },
-      "mystery": {
-        "0": 0.2754,
-        "1": 0.3419,
-        "2": 0.271,
-        "3": 0.0507,
-        "4": 0.061
-      },
-      "historical": {
-        "0": 0.7124,
-        "1": 0.2325,
-        "2": 0.0429,
-        "3": 0.0044,
-        "4": 0.0078
-      }
-    },
-    "usage": {
-      "input_tokens": 1263,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "IGN RSS",
-    "timestamp": "2026-12-09T07:24:22.494839+00:00"
-  },
-  "24b5dee6b89055abab5ef80673fd44d8a34380479d7b32a70e0130478e806b0d": {
-    "input": "The 2026 MacBook Air With New Apple M5 Chip Drops Below $1,000 for the Holidays\nApple's newest MacBook Air is on sale again during the holiday season. Save $200 off the new 2026 13\" base model, which includes an M5 chip, 16GB of RAM, and a 512GB SSD, now just $999 with free shipp",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 4,
-      "fantasy": 1,
-      "cyberpunk": 7,
-      "action": 2,
-      "slice_of_life": 17,
-      "mystery": 3,
-      "historical": 3
-    },
-    "raw_scores": {
-      "sf": 0.1696,
-      "fantasy": 0.0564,
-      "cyberpunk": 0.2841,
-      "action": 0.0674,
-      "slice_of_life": 0.6698,
-      "mystery": 0.1067,
-      "historical": 0.1079
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.9059,
-        "1": 0.0494,
-        "2": 0.0248,
-        "3": 0.0089,
-        "4": 0.011
-      },
-      "fantasy": {
-        "0": 0.9703,
-        "1": 0.0157,
-        "2": 0.0058,
-        "3": 0.0038,
-        "4": 0.0044
-      },
-      "cyberpunk": {
-        "0": 0.8346,
-        "1": 0.0904,
-        "2": 0.0469,
-        "3": 0.0125,
-        "4": 0.0156
-      },
-      "action": {
-        "0": 0.9554,
-        "1": 0.0314,
-        "2": 0.0068,
-        "3": 0.0031,
-        "4": 0.0033
-      },
-      "slice_of_life": {
-        "0": 0.5691,
-        "1": 0.283,
-        "2": 0.0875,
-        "3": 0.0297,
-        "4": 0.0307
-      },
-      "mystery": {
-        "0": 0.9258,
-        "1": 0.0561,
-        "2": 0.0088,
-        "3": 0.0042,
-        "4": 0.0051
-      },
-      "historical": {
-        "0": 0.9235,
-        "1": 0.0581,
-        "2": 0.0103,
-        "3": 0.0031,
-        "4": 0.005
-      }
-    },
-    "usage": {
-      "input_tokens": 1277,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "IGN RSS",
-    "timestamp": "2026-12-09T07:24:22.681841+00:00"
-  },
-  "f148a3f915c676416cac346c5b56b81af898ecfdef777d33684efaa53e36e4e0": {
-    "input": "P.A. Works' Shirobako Anime Gets Live-Action Film Next Spring",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 9,
-      "fantasy": 3,
-      "cyberpunk": 14,
-      "action": 10,
-      "slice_of_life": 70,
-      "mystery": 8,
-      "historical": 5
-    },
-    "raw_scores": {
-      "sf": 0.3748,
-      "fantasy": 0.1283,
-      "cyberpunk": 0.5637,
-      "action": 0.4023,
-      "slice_of_life": 2.8052,
-      "mystery": 0.3233,
-      "historical": 0.2018
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.7527,
-        "1": 0.157,
-        "2": 0.0659,
-        "3": 0.0117,
-        "4": 0.0127
-      },
-      "fantasy": {
-        "0": 0.9111,
-        "1": 0.0617,
-        "2": 0.0193,
-        "3": 0.0034,
-        "4": 0.0045
-      },
-      "cyberpunk": {
-        "0": 0.623,
-        "1": 0.2365,
-        "2": 0.1094,
-        "3": 0.0162,
-        "4": 0.0149
-      },
-      "action": {
-        "0": 0.6672,
-        "1": 0.2752,
-        "2": 0.0496,
-        "3": 0.0041,
-        "4": 0.0039
-      },
-      "slice_of_life": {
-        "0": 0.0873,
-        "1": 0.0813,
-        "2": 0.1311,
-        "3": 0.3395,
-        "4": 0.3608
-      },
-      "mystery": {
-        "0": 0.7291,
-        "1": 0.2332,
-        "2": 0.0283,
-        "3": 0.0041,
-        "4": 0.0053
-      },
-      "historical": {
-        "0": 0.8378,
-        "1": 0.1363,
-        "2": 0.0176,
-        "3": 0.003,
-        "4": 0.0053
-      }
-    },
-    "usage": {
-      "input_tokens": 1201,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "Anime News Network",
-    "timestamp": "2026-12-09T07:24:22.915692+00:00"
-  },
-  "f47a63d214cdfc69d2e9e525f2ab65f31dd9c815a6b549a93035401590bf7405": {
-    "input": "Kono Manga ga Sugoi! Editors Unveil Top 2027 Manga",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 14,
-      "fantasy": 31,
-      "cyberpunk": 9,
-      "action": 40,
-      "slice_of_life": 40,
-      "mystery": 21,
-      "historical": 10
-    },
-    "raw_scores": {
-      "sf": 0.5613,
-      "fantasy": 1.2406,
-      "cyberpunk": 0.3648,
-      "action": 1.6182,
-      "slice_of_life": 1.5891,
-      "mystery": 0.8334,
-      "historical": 0.3821
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.6493,
-        "1": 0.2016,
-        "2": 0.1052,
-        "3": 0.0263,
-        "4": 0.0176
-      },
-      "fantasy": {
-        "0": 0.3201,
-        "1": 0.3037,
-        "2": 0.2496,
-        "3": 0.0686,
-        "4": 0.058
-      },
-      "cyberpunk": {
-        "0": 0.7577,
-        "1": 0.1507,
-        "2": 0.0706,
-        "3": 0.0111,
-        "4": 0.0099
-      },
-      "action": {
-        "0": 0.2173,
-        "1": 0.2712,
-        "2": 0.2938,
-        "3": 0.1112,
-        "4": 0.1065
-      },
-      "slice_of_life": {
-        "0": 0.218,
-        "1": 0.2953,
-        "2": 0.2764,
-        "3": 0.1003,
-        "4": 0.11
-      },
-      "mystery": {
-        "0": 0.4436,
-        "1": 0.3366,
-        "2": 0.1798,
-        "3": 0.0227,
-        "4": 0.0173
-      },
-      "historical": {
-        "0": 0.7208,
-        "1": 0.2039,
-        "2": 0.0566,
-        "3": 0.0098,
-        "4": 0.0089
-      }
-    },
-    "usage": {
-      "input_tokens": 1201,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "Anime News Network",
-    "timestamp": "2026-12-09T07:24:23.146358+00:00"
-  },
-  "8a8c433670819b3c166221b959412f02747900ae66d0ffa61ee115be222beebf": {
-    "input": "Shinovi Nexus: Senran Kagura Game Launches on December 1 After Delay",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 17,
-      "fantasy": 24,
-      "cyberpunk": 27,
-      "action": 67,
-      "slice_of_life": 15,
-      "mystery": 12,
-      "historical": 34
-    },
-    "raw_scores": {
-      "sf": 0.697,
-      "fantasy": 0.9736,
-      "cyberpunk": 1.0986,
-      "action": 2.6814,
-      "slice_of_life": 0.6102,
-      "mystery": 0.4933,
-      "historical": 1.3476
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.6005,
-        "1": 0.2007,
-        "2": 0.1343,
-        "3": 0.0303,
-        "4": 0.0342
-      },
-      "fantasy": {
-        "0": 0.4246,
-        "1": 0.2948,
-        "2": 0.1999,
-        "3": 0.0438,
-        "4": 0.0369
-      },
-      "cyberpunk": {
-        "0": 0.3932,
-        "1": 0.2892,
-        "2": 0.2033,
-        "3": 0.0542,
-        "4": 0.0601
-      },
-      "action": {
-        "0": 0.0939,
-        "1": 0.0882,
-        "2": 0.1719,
-        "3": 0.3347,
-        "4": 0.3113
-      },
-      "slice_of_life": {
-        "0": 0.563,
-        "1": 0.2977,
-        "2": 0.116,
-        "3": 0.0126,
-        "4": 0.0107
-      },
-      "mystery": {
-        "0": 0.6176,
-        "1": 0.2902,
-        "2": 0.0801,
-        "3": 0.0055,
-        "4": 0.0066
-      },
-      "historical": {
-        "0": 0.3134,
-        "1": 0.2784,
-        "2": 0.2458,
-        "3": 0.0722,
-        "4": 0.0902
-      }
-    },
-    "usage": {
-      "input_tokens": 1202,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "Anime News Network",
-    "timestamp": "2026-12-09T07:24:23.411350+00:00"
-  },
-  "f654566d79ed3c36cb277e1790e0de2bb9e2107f379d727d81d25508681b1a42": {
-    "input": "The Seven Deadly Sins: Four Knights of the Apocalypse Manga to Enter Final Arc",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 17,
-      "fantasy": 79,
-      "cyberpunk": 4,
-      "action": 66,
-      "slice_of_life": 9,
-      "mystery": 16,
-      "historical": 16
-    },
-    "raw_scores": {
-      "sf": 0.6733,
-      "fantasy": 3.1464,
-      "cyberpunk": 0.1472,
-      "action": 2.6463,
-      "slice_of_life": 0.3523,
-      "mystery": 0.6395,
-      "historical": 0.6537
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.5845,
-        "1": 0.2166,
-        "2": 0.1583,
-        "3": 0.0224,
-        "4": 0.0182
-      },
-      "fantasy": {
-        "0": 0.044,
-        "1": 0.0428,
-        "2": 0.074,
-        "3": 0.4011,
-        "4": 0.4381
-      },
-      "cyberpunk": {
-        "0": 0.8987,
-        "1": 0.0682,
-        "2": 0.0248,
-        "3": 0.0039,
-        "4": 0.0044
-      },
-      "action": {
-        "0": 0.0788,
-        "1": 0.0955,
-        "2": 0.2218,
-        "3": 0.3084,
-        "4": 0.2955
-      },
-      "slice_of_life": {
-        "0": 0.7148,
-        "1": 0.2283,
-        "2": 0.0501,
-        "3": 0.0033,
-        "4": 0.0035
-      },
-      "mystery": {
-        "0": 0.5315,
-        "1": 0.3192,
-        "2": 0.1344,
-        "3": 0.008,
-        "4": 0.0069
-      },
-      "historical": {
-        "0": 0.5717,
-        "1": 0.2536,
-        "2": 0.1406,
-        "3": 0.0175,
-        "4": 0.0166
-      }
-    },
-    "usage": {
-      "input_tokens": 1200,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "Anime News Network",
-    "timestamp": "2026-12-09T07:24:23.634155+00:00"
-  },
-  "9e1dd1833478398f1d1203d1b5191fcbf84294561f17baf06a19829a3ecdc761": {
-    "input": "Corpse Party II: Darkness Distortion Game Gets Delay to July 22, New Switch 2 Version",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 13,
-      "fantasy": 11,
-      "cyberpunk": 8,
-      "action": 15,
-      "slice_of_life": 15,
-      "mystery": 47,
-      "historical": 4
-    },
-    "raw_scores": {
-      "sf": 0.5011,
-      "fantasy": 0.4368,
-      "cyberpunk": 0.3311,
-      "action": 0.5917,
-      "slice_of_life": 0.6065,
-      "mystery": 1.895,
-      "historical": 0.159
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.6898,
-        "1": 0.1808,
-        "2": 0.0904,
-        "3": 0.0167,
-        "4": 0.0223
-      },
-      "fantasy": {
-        "0": 0.7251,
-        "1": 0.156,
-        "2": 0.0896,
-        "3": 0.0158,
-        "4": 0.0135
-      },
-      "cyberpunk": {
-        "0": 0.7768,
-        "1": 0.1429,
-        "2": 0.0611,
-        "3": 0.0108,
-        "4": 0.0084
-      },
-      "action": {
-        "0": 0.588,
-        "1": 0.2763,
-        "2": 0.106,
-        "3": 0.0154,
-        "4": 0.0143
-      },
-      "slice_of_life": {
-        "0": 0.5638,
-        "1": 0.307,
-        "2": 0.101,
-        "3": 0.0152,
-        "4": 0.013
-      },
-      "mystery": {
-        "0": 0.1873,
-        "1": 0.2128,
-        "2": 0.2768,
-        "3": 0.1638,
-        "4": 0.1593
-      },
-      "historical": {
-        "0": 0.8717,
-        "1": 0.1065,
-        "2": 0.0161,
-        "3": 0.0025,
-        "4": 0.0032
-      }
-    },
-    "usage": {
-      "input_tokens": 1206,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "Anime News Network",
-    "timestamp": "2026-12-09T07:24:23.820982+00:00"
-  },
-  "044ebdf445183f2c7876b9559b88d46812d372ab3d42b849207eb5780e85bb24": {
-    "input": "The Invisible Man and His Soon-to-Be Wife's Iwatobineko Launches New Manga",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 45,
-      "fantasy": 32,
-      "cyberpunk": 23,
-      "action": 31,
-      "slice_of_life": 41,
-      "mystery": 35,
-      "historical": 7
-    },
-    "raw_scores": {
-      "sf": 1.8153,
-      "fantasy": 1.2884,
-      "cyberpunk": 0.9134,
-      "action": 1.2293,
-      "slice_of_life": 1.6285,
-      "mystery": 1.4059,
-      "historical": 0.2915
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.1993,
-        "1": 0.235,
-        "2": 0.2658,
-        "3": 0.1509,
-        "4": 0.149
-      },
-      "fantasy": {
-        "0": 0.304,
-        "1": 0.3066,
-        "2": 0.2505,
-        "3": 0.0748,
-        "4": 0.0641
-      },
-      "cyberpunk": {
-        "0": 0.4577,
-        "1": 0.2943,
-        "2": 0.1675,
-        "3": 0.0379,
-        "4": 0.0426
-      },
-      "action": {
-        "0": 0.304,
-        "1": 0.3483,
-        "2": 0.2246,
-        "3": 0.0608,
-        "4": 0.0623
-      },
-      "slice_of_life": {
-        "0": 0.2347,
-        "1": 0.2763,
-        "2": 0.2418,
-        "3": 0.1201,
-        "4": 0.1271
-      },
-      "mystery": {
-        "0": 0.2538,
-        "1": 0.336,
-        "2": 0.2463,
-        "3": 0.0783,
-        "4": 0.0856
-      },
-      "historical": {
-        "0": 0.7708,
-        "1": 0.1843,
-        "2": 0.0341,
-        "3": 0.0042,
-        "4": 0.0066
-      }
-    },
-    "usage": {
-      "input_tokens": 1204,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "Anime News Network",
-    "timestamp": "2026-12-09T07:24:24.343899+00:00"
-  },
-  "000c28fd6953afd7be9a803dcc68d583389ecabf6f27a8938536ee3165ee17ea": {
-    "input": "Puzzle & Dragons Franchise Gets First PC Spinoff Game Task Bar & Dragons",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 10,
-      "fantasy": 47,
-      "cyberpunk": 9,
-      "action": 35,
-      "slice_of_life": 14,
-      "mystery": 12,
-      "historical": 16
-    },
-    "raw_scores": {
-      "sf": 0.4042,
-      "fantasy": 1.8927,
-      "cyberpunk": 0.3476,
-      "action": 1.388,
-      "slice_of_life": 0.5563,
-      "mystery": 0.4791,
-      "historical": 0.6567
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.7428,
-        "1": 0.1538,
-        "2": 0.0753,
-        "3": 0.0125,
-        "4": 0.0156
-      },
-      "fantasy": {
-        "0": 0.1803,
-        "1": 0.2354,
-        "2": 0.2561,
-        "3": 0.1678,
-        "4": 0.1604
-      },
-      "cyberpunk": {
-        "0": 0.7637,
-        "1": 0.1558,
-        "2": 0.0602,
-        "3": 0.01,
-        "4": 0.0103
-      },
-      "action": {
-        "0": 0.2597,
-        "1": 0.3141,
-        "2": 0.2738,
-        "3": 0.0832,
-        "4": 0.0692
-      },
-      "slice_of_life": {
-        "0": 0.5631,
-        "1": 0.34,
-        "2": 0.0814,
-        "3": 0.0085,
-        "4": 0.007
-      },
-      "mystery": {
-        "0": 0.6105,
-        "1": 0.3143,
-        "2": 0.0656,
-        "3": 0.0048,
-        "4": 0.0048
-      },
-      "historical": {
-        "0": 0.5321,
-        "1": 0.3198,
-        "2": 0.1208,
-        "3": 0.0138,
-        "4": 0.0135
-      }
-    },
-    "usage": {
-      "input_tokens": 1200,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "Anime News Network",
-    "timestamp": "2026-12-09T07:24:24.672848+00:00"
-  },
-  "5f14f0107cebe771a53e1ddcd10cfeae59902eb611c1d1fe494822ab10cbcc62": {
-    "input": "Voice Actor Jun Hazumi Dies at 92",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 8,
-      "fantasy": 5,
-      "cyberpunk": 5,
-      "action": 7,
-      "slice_of_life": 20,
-      "mystery": 8,
-      "historical": 19
-    },
-    "raw_scores": {
-      "sf": 0.3366,
-      "fantasy": 0.1862,
-      "cyberpunk": 0.1824,
-      "action": 0.2884,
-      "slice_of_life": 0.8128,
-      "mystery": 0.331,
-      "historical": 0.7664
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.7985,
-        "1": 0.1237,
-        "2": 0.0406,
-        "3": 0.0171,
-        "4": 0.0201
-      },
-      "fantasy": {
-        "0": 0.8852,
-        "1": 0.072,
-        "2": 0.0239,
-        "3": 0.0092,
-        "4": 0.0097
-      },
-      "cyberpunk": {
-        "0": 0.8921,
-        "1": 0.0646,
-        "2": 0.0228,
-        "3": 0.0099,
-        "4": 0.0106
-      },
-      "action": {
-        "0": 0.805,
-        "1": 0.1331,
-        "2": 0.04,
-        "3": 0.0123,
-        "4": 0.0096
-      },
-      "slice_of_life": {
-        "0": 0.5275,
-        "1": 0.2771,
-        "2": 0.0975,
-        "3": 0.0508,
-        "4": 0.0471
-      },
-      "mystery": {
-        "0": 0.7652,
-        "1": 0.1712,
-        "2": 0.0423,
-        "3": 0.01,
-        "4": 0.0113
-      },
-      "historical": {
-        "0": 0.5957,
-        "1": 0.2012,
-        "2": 0.1004,
-        "3": 0.0464,
-        "4": 0.0563
-      }
-    },
-    "usage": {
-      "input_tokens": 1194,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "Anime News Network",
-    "timestamp": "2026-12-09T07:24:24.863747+00:00"
-  },
-  "fcb26fb78e0bd53e6bb42262af78b4a6bb0c0b5b2e717487ebef6a932c7c9ec1": {
-    "input": "Good Smile Company Partially Restores Account Logins Following Data Breach of Online Store",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 7,
-      "fantasy": 2,
-      "cyberpunk": 22,
-      "action": 4,
-      "slice_of_life": 15,
-      "mystery": 10,
-      "historical": 4
-    },
-    "raw_scores": {
-      "sf": 0.2708,
-      "fantasy": 0.061,
-      "cyberpunk": 0.89,
-      "action": 0.1762,
-      "slice_of_life": 0.5832,
-      "mystery": 0.3841,
-      "historical": 0.1445
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.8534,
-        "1": 0.0734,
-        "2": 0.0403,
-        "3": 0.0147,
-        "4": 0.0182
-      },
-      "fantasy": {
-        "0": 0.9628,
-        "1": 0.0236,
-        "2": 0.007,
-        "3": 0.0029,
-        "4": 0.0037
-      },
-      "cyberpunk": {
-        "0": 0.5107,
-        "1": 0.2381,
-        "2": 0.1542,
-        "3": 0.0445,
-        "4": 0.0525
-      },
-      "action": {
-        "0": 0.873,
-        "1": 0.0931,
-        "2": 0.0237,
-        "3": 0.0051,
-        "4": 0.0051
-      },
-      "slice_of_life": {
-        "0": 0.6066,
-        "1": 0.2774,
-        "2": 0.0671,
-        "3": 0.0241,
-        "4": 0.0248
-      },
-      "mystery": {
-        "0": 0.734,
-        "1": 0.1848,
-        "2": 0.057,
-        "3": 0.0114,
-        "4": 0.0128
-      },
-      "historical": {
-        "0": 0.889,
-        "1": 0.0908,
-        "2": 0.0118,
-        "3": 0.0034,
-        "4": 0.005
-      }
-    },
-    "usage": {
-      "input_tokens": 1201,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "Anime News Network",
-    "timestamp": "2026-12-09T07:24:25.137180+00:00"
-  },
-  "bef5d583d4c118a04a4d6133ac3671ea8fe7a06eba1eb1fa364248162c43754a": {
-    "input": "Ghost of Tsushima: Legends Anime Reveals Teaser Trailer, New Cast Member",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 13,
-      "fantasy": 41,
-      "cyberpunk": 5,
-      "action": 60,
-      "slice_of_life": 13,
-      "mystery": 17,
-      "historical": 66
-    },
-    "raw_scores": {
-      "sf": 0.5147,
-      "fantasy": 1.6512,
-      "cyberpunk": 0.1816,
-      "action": 2.3837,
-      "slice_of_life": 0.5159,
-      "mystery": 0.6619,
-      "historical": 2.6524
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.6569,
-        "1": 0.2195,
-        "2": 0.0925,
-        "3": 0.0143,
-        "4": 0.0168
-      },
-      "fantasy": {
-        "0": 0.2186,
-        "1": 0.2541,
-        "2": 0.3005,
-        "3": 0.111,
-        "4": 0.1158
-      },
-      "cyberpunk": {
-        "0": 0.8698,
-        "1": 0.0914,
-        "2": 0.0306,
-        "3": 0.0038,
-        "4": 0.0044
-      },
-      "action": {
-        "0": 0.1231,
-        "1": 0.1394,
-        "2": 0.217,
-        "3": 0.2717,
-        "4": 0.2488
-      },
-      "slice_of_life": {
-        "0": 0.5879,
-        "1": 0.3227,
-        "2": 0.0799,
-        "3": 0.0047,
-        "4": 0.0048
-      },
-      "mystery": {
-        "0": 0.5026,
-        "1": 0.3569,
-        "2": 0.1247,
-        "3": 0.0076,
-        "4": 0.0082
-      },
-      "historical": {
-        "0": 0.0936,
-        "1": 0.104,
-        "2": 0.1907,
-        "3": 0.2797,
-        "4": 0.332
-      }
-    },
-    "usage": {
-      "input_tokens": 1200,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "Anime News Network",
-    "timestamp": "2026-12-09T07:24:25.370072+00:00"
-  },
-  "9708f8c1e036626b4dbec59a12e4a7dd27b82b27d0fc87bed281a17399d5315e": {
-    "input": "Kanon, Air, Clannad, Heaven Burns Red's Jun Maeda Dies at 51\n      Maeda diagnosed with pharyngeal cancer, went on palliative care in October",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 7,
-      "fantasy": 18,
-      "cyberpunk": 14,
-      "action": 10,
-      "slice_of_life": 62,
-      "mystery": 12,
-      "historical": 6
-    },
-    "raw_scores": {
-      "sf": 0.2928,
-      "fantasy": 0.7014,
-      "cyberpunk": 0.5685,
-      "action": 0.386,
-      "slice_of_life": 2.4749,
-      "mystery": 0.4881,
-      "historical": 0.2371
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.8231,
-        "1": 0.1037,
-        "2": 0.0463,
-        "3": 0.0111,
-        "4": 0.0158
-      },
-      "fantasy": {
-        "0": 0.6056,
-        "1": 0.206,
-        "2": 0.1095,
-        "3": 0.0392,
-        "4": 0.0397
-      },
-      "cyberpunk": {
-        "0": 0.711,
-        "1": 0.1314,
-        "2": 0.0788,
-        "3": 0.036,
-        "4": 0.0428
-      },
-      "action": {
-        "0": 0.7398,
-        "1": 0.1679,
-        "2": 0.0705,
-        "3": 0.01,
-        "4": 0.0118
-      },
-      "slice_of_life": {
-        "0": 0.1364,
-        "1": 0.1243,
-        "2": 0.1628,
-        "3": 0.281,
-        "4": 0.2955
-      },
-      "mystery": {
-        "0": 0.6501,
-        "1": 0.2452,
-        "2": 0.0821,
-        "3": 0.0116,
-        "4": 0.011
-      },
-      "historical": {
-        "0": 0.8233,
-        "1": 0.135,
-        "2": 0.0301,
-        "3": 0.0045,
-        "4": 0.0071
-      }
-    },
-    "usage": {
-      "input_tokens": 1224,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "Anime News Network",
-    "timestamp": "2026-12-09T07:24:25.616595+00:00"
-  },
   "d2eff45b4d984d0c250f4be0e5ed6d2087fd7cf1196afc101847e8279635a308": {
     "input": "Nobody Tell Jensen Huang This Chinese Spy Unlocks The GTA 6 Jurassic Park Car\nWe face a lot of issues globally the more we become reliant on technology and interconnectivity. There are growing concerns on how we lose our data privacy and how our data gets sold to the highest bi",
     "genres": [
@@ -59246,5 +56606,2645 @@
     "model": "@cf/cloudflare/clef-flash",
     "source": "Anime News Network",
     "timestamp": "2026-12-15T16:21:31.146328+00:00"
+  },
+  "5570e0ed7073de8158c14543d6a2b6ca3409a67cfd97e70d7a52afb71c7130dc": {
+    "input": "Genshin Impact Dev Explains Why Snezhnaya’s Railway Isn’t Designed For Fast Travel\nGenshin Impact 's Snezhnaya introduces an extensive railway network connecting settlements across the frozen nation and gives players a new way to travel through Teyvat's seventh region. However, HoYo",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 24,
+      "fantasy": 79,
+      "cyberpunk": 6,
+      "action": 44,
+      "slice_of_life": 24,
+      "mystery": 18,
+      "historical": 20
+    },
+    "raw_scores": {
+      "sf": 0.9784,
+      "fantasy": 3.1705,
+      "cyberpunk": 0.2533,
+      "action": 1.7629,
+      "slice_of_life": 0.9747,
+      "mystery": 0.7073,
+      "historical": 0.7864
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.4056,
+        "1": 0.2905,
+        "2": 0.2509,
+        "3": 0.0258,
+        "4": 0.0272
+      },
+      "fantasy": {
+        "0": 0.0318,
+        "1": 0.0478,
+        "2": 0.0768,
+        "3": 0.4051,
+        "4": 0.4385
+      },
+      "cyberpunk": {
+        "0": 0.8158,
+        "1": 0.1314,
+        "2": 0.042,
+        "3": 0.0052,
+        "4": 0.0056
+      },
+      "action": {
+        "0": 0.1361,
+        "1": 0.2701,
+        "2": 0.3731,
+        "3": 0.1362,
+        "4": 0.0845
+      },
+      "slice_of_life": {
+        "0": 0.3384,
+        "1": 0.3925,
+        "2": 0.2385,
+        "3": 0.0173,
+        "4": 0.0133
+      },
+      "mystery": {
+        "0": 0.4915,
+        "1": 0.329,
+        "2": 0.1662,
+        "3": 0.0072,
+        "4": 0.0061
+      },
+      "historical": {
+        "0": 0.467,
+        "1": 0.3315,
+        "2": 0.1658,
+        "3": 0.0196,
+        "4": 0.0161
+      }
+    },
+    "usage": {
+      "input_tokens": 1246,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "GameSpot RSS",
+    "timestamp": "2026-12-16T10:02:10.880327+00:00"
+  },
+  "a44a87ac9fd6d01b0e4ecf99137281dde29a25e7581ffd27498999150bc62984": {
+    "input": "The Witcher 4 Ciri and Zayin Actors Talk Living Up To Expectations\nWe chat with Ciara Berkeley and Travis Fimmel who are playing Ciri and Zayin in The Witcher 4 coming in 2028. We learn more about each of their characters, Ciara taking on the role of Ciri and Travis ",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 29,
+      "fantasy": 84,
+      "cyberpunk": 5,
+      "action": 51,
+      "slice_of_life": 11,
+      "mystery": 24,
+      "historical": 26
+    },
+    "raw_scores": {
+      "sf": 1.1762,
+      "fantasy": 3.3765,
+      "cyberpunk": 0.2012,
+      "action": 2.0593,
+      "slice_of_life": 0.4355,
+      "mystery": 0.9696,
+      "historical": 1.0341
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.3437,
+        "1": 0.2965,
+        "2": 0.2555,
+        "3": 0.0484,
+        "4": 0.0559
+      },
+      "fantasy": {
+        "0": 0.022,
+        "1": 0.0222,
+        "2": 0.0326,
+        "3": 0.4036,
+        "4": 0.5196
+      },
+      "cyberpunk": {
+        "0": 0.8636,
+        "1": 0.0903,
+        "2": 0.0339,
+        "3": 0.0056,
+        "4": 0.0066
+      },
+      "action": {
+        "0": 0.1064,
+        "1": 0.1944,
+        "2": 0.3756,
+        "3": 0.1809,
+        "4": 0.1427
+      },
+      "slice_of_life": {
+        "0": 0.6336,
+        "1": 0.3084,
+        "2": 0.0509,
+        "3": 0.0032,
+        "4": 0.0039
+      },
+      "mystery": {
+        "0": 0.3507,
+        "1": 0.3814,
+        "2": 0.2316,
+        "3": 0.0203,
+        "4": 0.016
+      },
+      "historical": {
+        "0": 0.3719,
+        "1": 0.3327,
+        "2": 0.2209,
+        "3": 0.0384,
+        "4": 0.0361
+      }
+    },
+    "usage": {
+      "input_tokens": 1257,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "GameSpot RSS",
+    "timestamp": "2026-12-16T10:02:11.226453+00:00"
+  },
+  "115bedf0d5fd693d50f50f3113566d278a31e4ed0ec1c43842f30ae2b8831a39": {
+    "input": "GTA 6 Gets A $10 Discount On PS5\nRockstar's Grand Theft Auto 6 is the biggest game in the world right now, and it's also now on sale for the first time, at least on PlayStation 5. Amazon's Woot is currently selling the PS5 edition fo",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 12,
+      "fantasy": 6,
+      "cyberpunk": 38,
+      "action": 81,
+      "slice_of_life": 11,
+      "mystery": 13,
+      "historical": 9
+    },
+    "raw_scores": {
+      "sf": 0.484,
+      "fantasy": 0.2369,
+      "cyberpunk": 1.5027,
+      "action": 3.222,
+      "slice_of_life": 0.451,
+      "mystery": 0.5304,
+      "historical": 0.3441
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.752,
+        "1": 0.1262,
+        "2": 0.0509,
+        "3": 0.0274,
+        "4": 0.0435
+      },
+      "fantasy": {
+        "0": 0.8486,
+        "1": 0.0959,
+        "2": 0.036,
+        "3": 0.009,
+        "4": 0.0105
+      },
+      "cyberpunk": {
+        "0": 0.2189,
+        "1": 0.3003,
+        "2": 0.3229,
+        "3": 0.075,
+        "4": 0.0829
+      },
+      "action": {
+        "0": 0.0343,
+        "1": 0.0322,
+        "2": 0.0697,
+        "3": 0.4047,
+        "4": 0.4591
+      },
+      "slice_of_life": {
+        "0": 0.6677,
+        "1": 0.2345,
+        "2": 0.0842,
+        "3": 0.0063,
+        "4": 0.0073
+      },
+      "mystery": {
+        "0": 0.6092,
+        "1": 0.2688,
+        "2": 0.1101,
+        "3": 0.006,
+        "4": 0.0059
+      },
+      "historical": {
+        "0": 0.7488,
+        "1": 0.1743,
+        "2": 0.0671,
+        "3": 0.0037,
+        "4": 0.0061
+      }
+    },
+    "usage": {
+      "input_tokens": 1247,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "GameSpot RSS",
+    "timestamp": "2026-12-16T10:02:11.491244+00:00"
+  },
+  "49629b8c078d0bbb282b3831c6ed1cbaffd86dbca230005295bcf2eca4b81b39": {
+    "input": "Xbox Will Begin Spin-Off Process In 2027, Analyst Predicts\nMicrosoft will begin the process of spinning off Xbox in 2027, according to a prediction from Rhys Elliott of Alinea Analytics. He said he believes 2027 will be the year that \"Microsoft stops pretendi",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 13,
+      "fantasy": 2,
+      "cyberpunk": 8,
+      "action": 5,
+      "slice_of_life": 13,
+      "mystery": 4,
+      "historical": 5
+    },
+    "raw_scores": {
+      "sf": 0.5253,
+      "fantasy": 0.0611,
+      "cyberpunk": 0.3007,
+      "action": 0.1946,
+      "slice_of_life": 0.5252,
+      "mystery": 0.1792,
+      "historical": 0.1882
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.7025,
+        "1": 0.1606,
+        "2": 0.0758,
+        "3": 0.0313,
+        "4": 0.0298
+      },
+      "fantasy": {
+        "0": 0.9624,
+        "1": 0.0242,
+        "2": 0.0068,
+        "3": 0.0031,
+        "4": 0.0035
+      },
+      "cyberpunk": {
+        "0": 0.8191,
+        "1": 0.1031,
+        "2": 0.0494,
+        "3": 0.0149,
+        "4": 0.0135
+      },
+      "action": {
+        "0": 0.8665,
+        "1": 0.0922,
+        "2": 0.0277,
+        "3": 0.0073,
+        "4": 0.0063
+      },
+      "slice_of_life": {
+        "0": 0.6624,
+        "1": 0.2178,
+        "2": 0.0736,
+        "3": 0.0246,
+        "4": 0.0216
+      },
+      "mystery": {
+        "0": 0.8664,
+        "1": 0.1033,
+        "2": 0.0204,
+        "3": 0.0046,
+        "4": 0.0053
+      },
+      "historical": {
+        "0": 0.8656,
+        "1": 0.0956,
+        "2": 0.0295,
+        "3": 0.0038,
+        "4": 0.0055
+      }
+    },
+    "usage": {
+      "input_tokens": 1252,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "GameSpot RSS",
+    "timestamp": "2026-12-16T10:02:11.778506+00:00"
+  },
+  "08e98b0c702bfc2f1c2ac77f4627d347ba855a26bfb9cd8c1b9f786f6a5e6afc": {
+    "input": "World Of Warcraft Is Slowing Down Its Patch Cycles, As Blizzard Delays Major Update\nWorld of Warcraft: Midnight's next major update, titled Eclipse, will be coming several weeks later than originally expected, with Blizzard stating it's giving the patch \"more time to bake.\" Originall",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 21,
+      "fantasy": 80,
+      "cyberpunk": 4,
+      "action": 44,
+      "slice_of_life": 8,
+      "mystery": 12,
+      "historical": 22
+    },
+    "raw_scores": {
+      "sf": 0.8507,
+      "fantasy": 3.1934,
+      "cyberpunk": 0.1647,
+      "action": 1.7497,
+      "slice_of_life": 0.3128,
+      "mystery": 0.4646,
+      "historical": 0.8836
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.5342,
+        "1": 0.2243,
+        "2": 0.1526,
+        "3": 0.0345,
+        "4": 0.0544
+      },
+      "fantasy": {
+        "0": 0.0485,
+        "1": 0.0377,
+        "2": 0.0623,
+        "3": 0.375,
+        "4": 0.4765
+      },
+      "cyberpunk": {
+        "0": 0.8929,
+        "1": 0.0666,
+        "2": 0.0294,
+        "3": 0.0051,
+        "4": 0.006
+      },
+      "action": {
+        "0": 0.1684,
+        "1": 0.2578,
+        "2": 0.3369,
+        "3": 0.1295,
+        "4": 0.1074
+      },
+      "slice_of_life": {
+        "0": 0.7435,
+        "1": 0.2114,
+        "2": 0.0379,
+        "3": 0.0033,
+        "4": 0.0039
+      },
+      "mystery": {
+        "0": 0.641,
+        "1": 0.2676,
+        "2": 0.0821,
+        "3": 0.0043,
+        "4": 0.005
+      },
+      "historical": {
+        "0": 0.4941,
+        "1": 0.2514,
+        "2": 0.1718,
+        "3": 0.0423,
+        "4": 0.0404
+      }
+    },
+    "usage": {
+      "input_tokens": 1242,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "GameSpot RSS",
+    "timestamp": "2026-12-16T10:02:12.689399+00:00"
+  },
+  "3e0d2a4cb96e83a188531c777bbc96189e7225632394e0d9936929d7f963a747": {
+    "input": "A New Halo Movie Is On The Way, But It’s Not What You Think\nA new Halo movie has been announced, but it's not the kind of movie that Peter Jackson tried to make decades ago . Instead, Halo'd, is a satirical comedy about Bungie, the studio that created the Halo",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 14,
+      "fantasy": 3,
+      "cyberpunk": 19,
+      "action": 10,
+      "slice_of_life": 29,
+      "mystery": 8,
+      "historical": 9
+    },
+    "raw_scores": {
+      "sf": 0.5796,
+      "fantasy": 0.1394,
+      "cyberpunk": 0.7503,
+      "action": 0.3916,
+      "slice_of_life": 1.1453,
+      "mystery": 0.3256,
+      "historical": 0.3568
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.6105,
+        "1": 0.2271,
+        "2": 0.1431,
+        "3": 0.0111,
+        "4": 0.0082
+      },
+      "fantasy": {
+        "0": 0.8967,
+        "1": 0.0766,
+        "2": 0.0207,
+        "3": 0.0027,
+        "4": 0.0033
+      },
+      "cyberpunk": {
+        "0": 0.5118,
+        "1": 0.2858,
+        "2": 0.1617,
+        "3": 0.0215,
+        "4": 0.0192
+      },
+      "action": {
+        "0": 0.6998,
+        "1": 0.2224,
+        "2": 0.0689,
+        "3": 0.0042,
+        "4": 0.0047
+      },
+      "slice_of_life": {
+        "0": 0.3067,
+        "1": 0.3638,
+        "2": 0.2442,
+        "3": 0.0481,
+        "4": 0.0372
+      },
+      "mystery": {
+        "0": 0.7238,
+        "1": 0.2391,
+        "2": 0.029,
+        "3": 0.0037,
+        "4": 0.0044
+      },
+      "historical": {
+        "0": 0.7415,
+        "1": 0.1755,
+        "2": 0.0735,
+        "3": 0.0037,
+        "4": 0.0058
+      }
+    },
+    "usage": {
+      "input_tokens": 1246,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "GameSpot RSS",
+    "timestamp": "2026-12-16T10:02:12.892896+00:00"
+  },
+  "3564096e2e5e6b2728acaf956650992243dca909d30da99c234714217bc5d6da": {
+    "input": "The Best PC Games To Play In 2026\nThese are our selections for the very best PC games. Without a generational divide, the PC gaming library just keeps growing, so we focused on the best PC games to play right now. Some of these games ",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 46,
+      "fantasy": 52,
+      "cyberpunk": 55,
+      "action": 63,
+      "slice_of_life": 30,
+      "mystery": 37,
+      "historical": 30
+    },
+    "raw_scores": {
+      "sf": 1.839,
+      "fantasy": 2.0639,
+      "cyberpunk": 2.1826,
+      "action": 2.5167,
+      "slice_of_life": 1.1863,
+      "mystery": 1.4922,
+      "historical": 1.1889
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.2332,
+        "1": 0.1828,
+        "2": 0.2733,
+        "3": 0.133,
+        "4": 0.1777
+      },
+      "fantasy": {
+        "0": 0.1631,
+        "1": 0.1854,
+        "2": 0.262,
+        "3": 0.2037,
+        "4": 0.1858
+      },
+      "cyberpunk": {
+        "0": 0.1714,
+        "1": 0.1603,
+        "2": 0.2478,
+        "3": 0.1553,
+        "4": 0.2652
+      },
+      "action": {
+        "0": 0.1042,
+        "1": 0.1071,
+        "2": 0.2117,
+        "3": 0.3218,
+        "4": 0.2552
+      },
+      "slice_of_life": {
+        "0": 0.3194,
+        "1": 0.3502,
+        "2": 0.2174,
+        "3": 0.0507,
+        "4": 0.0623
+      },
+      "mystery": {
+        "0": 0.2391,
+        "1": 0.3098,
+        "2": 0.2676,
+        "3": 0.0868,
+        "4": 0.0967
+      },
+      "historical": {
+        "0": 0.359,
+        "1": 0.299,
+        "2": 0.2086,
+        "3": 0.0608,
+        "4": 0.0726
+      }
+    },
+    "usage": {
+      "input_tokens": 1240,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "GameSpot RSS",
+    "timestamp": "2026-12-16T10:02:13.375553+00:00"
+  },
+  "68ba06c6ab34dd7c83c774f1d35658f5ca76de0998c178a496a49d0e5396b4b0": {
+    "input": "The Best Xbox Games Of 2026 According To Metacritic\nAs the Xbox Series X|S era continued, 2026 was something of a mixed year for Microsoft’s gaming brand. The company saw new leadership step in and start making some drastic changes to the business of X",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 19,
+      "fantasy": 20,
+      "cyberpunk": 36,
+      "action": 59,
+      "slice_of_life": 23,
+      "mystery": 25,
+      "historical": 16
+    },
+    "raw_scores": {
+      "sf": 0.7469,
+      "fantasy": 0.7867,
+      "cyberpunk": 1.4555,
+      "action": 2.368,
+      "slice_of_life": 0.9156,
+      "mystery": 1.0194,
+      "historical": 0.6402
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.5756,
+        "1": 0.2306,
+        "2": 0.1101,
+        "3": 0.0388,
+        "4": 0.0449
+      },
+      "fantasy": {
+        "0": 0.5886,
+        "1": 0.1849,
+        "2": 0.1248,
+        "3": 0.0546,
+        "4": 0.0471
+      },
+      "cyberpunk": {
+        "0": 0.296,
+        "1": 0.2644,
+        "2": 0.2383,
+        "3": 0.0908,
+        "4": 0.1105
+      },
+      "action": {
+        "0": 0.1325,
+        "1": 0.1287,
+        "2": 0.2131,
+        "3": 0.2897,
+        "4": 0.236
+      },
+      "slice_of_life": {
+        "0": 0.4221,
+        "1": 0.351,
+        "2": 0.1549,
+        "3": 0.0331,
+        "4": 0.0389
+      },
+      "mystery": {
+        "0": 0.398,
+        "1": 0.3176,
+        "2": 0.1967,
+        "3": 0.0424,
+        "4": 0.0453
+      },
+      "historical": {
+        "0": 0.5952,
+        "1": 0.2486,
+        "2": 0.1049,
+        "3": 0.0233,
+        "4": 0.028
+      }
+    },
+    "usage": {
+      "input_tokens": 1245,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "GameSpot RSS",
+    "timestamp": "2026-12-16T10:02:13.673614+00:00"
+  },
+  "40bc0ae6383d01f1892efdb41c8e21d9bccea7a49f60d9205670c7ede17da51f": {
+    "input": "The Witcher 4’s Matthew Lewis Discusses His First Gaming Role And If He’s Team Triss Or Yennefer\nThe Witcher 4 features a celebrity cast, including Harry Potter actor Matthew Lewis in his first video game role. Lewis plays King Tankred, and he voices the character and provided the motion-capture.",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 20,
+      "fantasy": 85,
+      "cyberpunk": 3,
+      "action": 54,
+      "slice_of_life": 9,
+      "mystery": 32,
+      "historical": 30
+    },
+    "raw_scores": {
+      "sf": 0.8149,
+      "fantasy": 3.399,
+      "cyberpunk": 0.139,
+      "action": 2.1465,
+      "slice_of_life": 0.361,
+      "mystery": 1.2629,
+      "historical": 1.2119
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.5251,
+        "1": 0.2505,
+        "2": 0.1515,
+        "3": 0.0301,
+        "4": 0.0428
+      },
+      "fantasy": {
+        "0": 0.023,
+        "1": 0.0198,
+        "2": 0.0343,
+        "3": 0.3809,
+        "4": 0.542
+      },
+      "cyberpunk": {
+        "0": 0.9112,
+        "1": 0.0572,
+        "2": 0.0196,
+        "3": 0.0054,
+        "4": 0.0066
+      },
+      "action": {
+        "0": 0.104,
+        "1": 0.1771,
+        "2": 0.3561,
+        "3": 0.1942,
+        "4": 0.1686
+      },
+      "slice_of_life": {
+        "0": 0.698,
+        "1": 0.2544,
+        "2": 0.0403,
+        "3": 0.0032,
+        "4": 0.0041
+      },
+      "mystery": {
+        "0": 0.2689,
+        "1": 0.3449,
+        "2": 0.2895,
+        "3": 0.0476,
+        "4": 0.0491
+      },
+      "historical": {
+        "0": 0.3171,
+        "1": 0.3289,
+        "2": 0.2398,
+        "3": 0.0532,
+        "4": 0.061
+      }
+    },
+    "usage": {
+      "input_tokens": 1251,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "GameSpot RSS",
+    "timestamp": "2026-12-16T10:02:14.533459+00:00"
+  },
+  "7da84bbfb802d52a5f09e8bd70f1c4de115d99c2aa3596e975e451b7fb600a42": {
+    "input": "Audible's Holiday Deal Is the Best Way to Prepare For the Dungeon Crawler Carl TV Series\nAudible is running a great deal through the month of December for new and existing susbcribers that honestly might be its best offer yet. The deal includes four months of Audible Standard for $0.99 pe",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 33,
+      "fantasy": 28,
+      "cyberpunk": 16,
+      "action": 28,
+      "slice_of_life": 36,
+      "mystery": 29,
+      "historical": 10
+    },
+    "raw_scores": {
+      "sf": 1.3271,
+      "fantasy": 1.1251,
+      "cyberpunk": 0.6314,
+      "action": 1.1109,
+      "slice_of_life": 1.4583,
+      "mystery": 1.1759,
+      "historical": 0.3808
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.3096,
+        "1": 0.2938,
+        "2": 0.2427,
+        "3": 0.0677,
+        "4": 0.0862
+      },
+      "fantasy": {
+        "0": 0.3943,
+        "1": 0.2864,
+        "2": 0.1827,
+        "3": 0.073,
+        "4": 0.0636
+      },
+      "cyberpunk": {
+        "0": 0.6211,
+        "1": 0.217,
+        "2": 0.1032,
+        "3": 0.0269,
+        "4": 0.0318
+      },
+      "action": {
+        "0": 0.357,
+        "1": 0.3286,
+        "2": 0.2091,
+        "3": 0.0571,
+        "4": 0.0482
+      },
+      "slice_of_life": {
+        "0": 0.2656,
+        "1": 0.3124,
+        "2": 0.2213,
+        "3": 0.0995,
+        "4": 0.1012
+      },
+      "mystery": {
+        "0": 0.3233,
+        "1": 0.3544,
+        "2": 0.2051,
+        "3": 0.0575,
+        "4": 0.0597
+      },
+      "historical": {
+        "0": 0.6915,
+        "1": 0.2541,
+        "2": 0.0431,
+        "3": 0.0048,
+        "4": 0.0065
+      }
+    },
+    "usage": {
+      "input_tokens": 1249,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "IGN RSS",
+    "timestamp": "2026-12-16T10:02:14.817204+00:00"
+  },
+  "7aa19b80bbef4cc656a10e14bd09de27b23448cf8ad25109f5193297bba078e5": {
+    "input": "Avengers: Doomsday Post-Credits Scene Limited to Infinity Vision Screenings Only\nDisney has confirmed to IGN that Avengers: Doomsday ’s post-credits scene is limited to Infinity Vision screenings of the film. A Disney representative verified that this information is true to IGN on",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 69,
+      "fantasy": 16,
+      "cyberpunk": 5,
+      "action": 83,
+      "slice_of_life": 4,
+      "mystery": 10,
+      "historical": 5
+    },
+    "raw_scores": {
+      "sf": 2.7781,
+      "fantasy": 0.6394,
+      "cyberpunk": 0.2145,
+      "action": 3.3186,
+      "slice_of_life": 0.1702,
+      "mystery": 0.382,
+      "historical": 0.184
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.0848,
+        "1": 0.0887,
+        "2": 0.1578,
+        "3": 0.3009,
+        "4": 0.3678
+      },
+      "fantasy": {
+        "0": 0.6122,
+        "1": 0.186,
+        "2": 0.1685,
+        "3": 0.0169,
+        "4": 0.0164
+      },
+      "cyberpunk": {
+        "0": 0.8532,
+        "1": 0.0934,
+        "2": 0.0434,
+        "3": 0.0056,
+        "4": 0.0044
+      },
+      "action": {
+        "0": 0.0179,
+        "1": 0.0265,
+        "2": 0.0605,
+        "3": 0.4092,
+        "4": 0.4859
+      },
+      "slice_of_life": {
+        "0": 0.8656,
+        "1": 0.1102,
+        "2": 0.0168,
+        "3": 0.003,
+        "4": 0.0044
+      },
+      "mystery": {
+        "0": 0.7036,
+        "1": 0.2266,
+        "2": 0.0596,
+        "3": 0.0047,
+        "4": 0.0055
+      },
+      "historical": {
+        "0": 0.8628,
+        "1": 0.1032,
+        "2": 0.0259,
+        "3": 0.0033,
+        "4": 0.0048
+      }
+    },
+    "usage": {
+      "input_tokens": 1241,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "IGN RSS",
+    "timestamp": "2026-12-16T10:02:15.055704+00:00"
+  },
+  "6be2ba047313c19822106c4335511109cd6989a5c31215f4563d77686d4588b5": {
+    "input": "New York Game Awards 2027 Nominees Revealed Alongside Three New Categories\nThe New York Game Awards Critics Circle has officially revealed the nominees for the 16th annual New York Game Awards. The nominees were revealed today in a livestream led by Kinda Funny Games co-host",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 38,
+      "fantasy": 22,
+      "cyberpunk": 36,
+      "action": 46,
+      "slice_of_life": 33,
+      "mystery": 31,
+      "historical": 15
+    },
+    "raw_scores": {
+      "sf": 1.5274,
+      "fantasy": 0.8685,
+      "cyberpunk": 1.4592,
+      "action": 1.8535,
+      "slice_of_life": 1.3313,
+      "mystery": 1.2361,
+      "historical": 0.604
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.2835,
+        "1": 0.2677,
+        "2": 0.2233,
+        "3": 0.089,
+        "4": 0.1365
+      },
+      "fantasy": {
+        "0": 0.5448,
+        "1": 0.2095,
+        "2": 0.1327,
+        "3": 0.0585,
+        "4": 0.0545
+      },
+      "cyberpunk": {
+        "0": 0.3057,
+        "1": 0.257,
+        "2": 0.2262,
+        "3": 0.0947,
+        "4": 0.1164
+      },
+      "action": {
+        "0": 0.1989,
+        "1": 0.2371,
+        "2": 0.2309,
+        "3": 0.1778,
+        "4": 0.1553
+      },
+      "slice_of_life": {
+        "0": 0.3116,
+        "1": 0.3003,
+        "2": 0.2203,
+        "3": 0.0807,
+        "4": 0.0871
+      },
+      "mystery": {
+        "0": 0.319,
+        "1": 0.3261,
+        "2": 0.2213,
+        "3": 0.067,
+        "4": 0.0666
+      },
+      "historical": {
+        "0": 0.622,
+        "1": 0.2306,
+        "2": 0.096,
+        "3": 0.0241,
+        "4": 0.0273
+      }
+    },
+    "usage": {
+      "input_tokens": 1245,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "IGN RSS",
+    "timestamp": "2026-12-16T10:02:15.400005+00:00"
+  },
+  "6231d7f3e69d6e73c3bb9db8f1121c52aead5b50d0fc9c115addd47b36ff8d69": {
+    "input": "Save 27% Off SCUF's Valor Pro Wireless TMR Pro-Grade Gaming Controller for PC and Xbox\nFew gifts will make the hardcore gamer in your life squeal with joy more than a customized endgame controller. If you're deep into the esports scene, you're likely already familiar with SCUF Gaming. J",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 7,
+      "fantasy": 3,
+      "cyberpunk": 14,
+      "action": 22,
+      "slice_of_life": 16,
+      "mystery": 5,
+      "historical": 4
+    },
+    "raw_scores": {
+      "sf": 0.2737,
+      "fantasy": 0.1103,
+      "cyberpunk": 0.5739,
+      "action": 0.8767,
+      "slice_of_life": 0.6547,
+      "mystery": 0.1857,
+      "historical": 0.1405
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.8368,
+        "1": 0.0921,
+        "2": 0.046,
+        "3": 0.0108,
+        "4": 0.0143
+      },
+      "fantasy": {
+        "0": 0.9279,
+        "1": 0.0477,
+        "2": 0.0152,
+        "3": 0.0044,
+        "4": 0.0048
+      },
+      "cyberpunk": {
+        "0": 0.6617,
+        "1": 0.1804,
+        "2": 0.1072,
+        "3": 0.0238,
+        "4": 0.0269
+      },
+      "action": {
+        "0": 0.4902,
+        "1": 0.2669,
+        "2": 0.1593,
+        "3": 0.0431,
+        "4": 0.0405
+      },
+      "slice_of_life": {
+        "0": 0.6027,
+        "1": 0.244,
+        "2": 0.0846,
+        "3": 0.0334,
+        "4": 0.0353
+      },
+      "mystery": {
+        "0": 0.8529,
+        "1": 0.123,
+        "2": 0.0148,
+        "3": 0.0042,
+        "4": 0.0051
+      },
+      "historical": {
+        "0": 0.8943,
+        "1": 0.0854,
+        "2": 0.0111,
+        "3": 0.0041,
+        "4": 0.0051
+      }
+    },
+    "usage": {
+      "input_tokens": 1250,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "IGN RSS",
+    "timestamp": "2026-12-16T10:02:15.684793+00:00"
+  },
+  "6b556918bed4b15a708e34f4cbac44ecb497155014958a944626c393f105d5fc": {
+    "input": "Snap’s SPECS AR Glasses Have Landed: Here’s What You Should Know\nEditor's Note: This article is sponsored by Snap. The present looks ever more like the future, especially if you’re looking through augmented reality (AR) glasses. That’s just what Snap Inc. is bringi",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 20,
+      "fantasy": 3,
+      "cyberpunk": 32,
+      "action": 6,
+      "slice_of_life": 20,
+      "mystery": 6,
+      "historical": 5
+    },
+    "raw_scores": {
+      "sf": 0.8181,
+      "fantasy": 0.1238,
+      "cyberpunk": 1.2646,
+      "action": 0.2304,
+      "slice_of_life": 0.8032,
+      "mystery": 0.2505,
+      "historical": 0.2128
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.4889,
+        "1": 0.2817,
+        "2": 0.1805,
+        "3": 0.0201,
+        "4": 0.0288
+      },
+      "fantasy": {
+        "0": 0.9119,
+        "1": 0.0626,
+        "2": 0.0187,
+        "3": 0.0032,
+        "4": 0.0036
+      },
+      "cyberpunk": {
+        "0": 0.2846,
+        "1": 0.3212,
+        "2": 0.295,
+        "3": 0.0435,
+        "4": 0.0557
+      },
+      "action": {
+        "0": 0.8073,
+        "1": 0.1644,
+        "2": 0.0223,
+        "3": 0.0028,
+        "4": 0.0032
+      },
+      "slice_of_life": {
+        "0": 0.459,
+        "1": 0.3573,
+        "2": 0.133,
+        "3": 0.023,
+        "4": 0.0277
+      },
+      "mystery": {
+        "0": 0.7873,
+        "1": 0.1868,
+        "2": 0.0181,
+        "3": 0.0038,
+        "4": 0.004
+      },
+      "historical": {
+        "0": 0.8267,
+        "1": 0.1445,
+        "2": 0.0219,
+        "3": 0.003,
+        "4": 0.0039
+      }
+    },
+    "usage": {
+      "input_tokens": 1244,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "IGN RSS",
+    "timestamp": "2026-12-16T10:02:16.039649+00:00"
+  },
+  "c70bae85e1cd9297d9a01846c0cd66680131bb47a0b3416c9665b3a8b6720343": {
+    "input": "MCU Fans Have Streamed More Than 1 Billion Hours of Marvel Movies in the Run Up to Avengers: Doomsday\nMarvel fans have streamed over a billion hours of MCU movies ahead of Avengers: Doomsday's release. According to new data from Nielsen and shared by Disney, fans have racked up over a billion streamed",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 40,
+      "fantasy": 20,
+      "cyberpunk": 7,
+      "action": 74,
+      "slice_of_life": 8,
+      "mystery": 11,
+      "historical": 7
+    },
+    "raw_scores": {
+      "sf": 1.615,
+      "fantasy": 0.8132,
+      "cyberpunk": 0.2622,
+      "action": 2.9721,
+      "slice_of_life": 0.3379,
+      "mystery": 0.4473,
+      "historical": 0.2878
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.2442,
+        "1": 0.247,
+        "2": 0.2815,
+        "3": 0.1042,
+        "4": 0.1231
+      },
+      "fantasy": {
+        "0": 0.495,
+        "1": 0.2612,
+        "2": 0.1999,
+        "3": 0.0232,
+        "4": 0.0207
+      },
+      "cyberpunk": {
+        "0": 0.8183,
+        "1": 0.1152,
+        "2": 0.0572,
+        "3": 0.0045,
+        "4": 0.0048
+      },
+      "action": {
+        "0": 0.0521,
+        "1": 0.0618,
+        "2": 0.134,
+        "3": 0.366,
+        "4": 0.3861
+      },
+      "slice_of_life": {
+        "0": 0.7272,
+        "1": 0.2195,
+        "2": 0.0461,
+        "3": 0.0027,
+        "4": 0.0045
+      },
+      "mystery": {
+        "0": 0.6483,
+        "1": 0.2693,
+        "2": 0.074,
+        "3": 0.0036,
+        "4": 0.0048
+      },
+      "historical": {
+        "0": 0.7767,
+        "1": 0.1703,
+        "2": 0.046,
+        "3": 0.0026,
+        "4": 0.0044
+      }
+    },
+    "usage": {
+      "input_tokens": 1250,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "IGN RSS",
+    "timestamp": "2026-12-16T10:02:16.643098+00:00"
+  },
+  "5f33bd428a0ec2c33e409e38017326c12a7e5a79f2ee572d1e73cefb083afc23": {
+    "input": "Avengers: Doomsday Review\nAvengers: Doomsday is in theaters on Dec. 16 in the UK and Dec. 18 in the US. In Avengers: Doomsday, the stakes are higher than ever for the Marvel Cinematic Universe: Thanos had an eye towards wiping",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 45,
+      "fantasy": 9,
+      "cyberpunk": 4,
+      "action": 82,
+      "slice_of_life": 5,
+      "mystery": 10,
+      "historical": 6
+    },
+    "raw_scores": {
+      "sf": 1.8171,
+      "fantasy": 0.3736,
+      "cyberpunk": 0.1731,
+      "action": 3.2672,
+      "slice_of_life": 0.1892,
+      "mystery": 0.4184,
+      "historical": 0.2267
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.1768,
+        "1": 0.2484,
+        "2": 0.3013,
+        "3": 0.1277,
+        "4": 0.1458
+      },
+      "fantasy": {
+        "0": 0.7511,
+        "1": 0.1497,
+        "2": 0.0823,
+        "3": 0.0083,
+        "4": 0.0086
+      },
+      "cyberpunk": {
+        "0": 0.8743,
+        "1": 0.0886,
+        "2": 0.0306,
+        "3": 0.0028,
+        "4": 0.0037
+      },
+      "action": {
+        "0": 0.0208,
+        "1": 0.0289,
+        "2": 0.068,
+        "3": 0.4267,
+        "4": 0.4556
+      },
+      "slice_of_life": {
+        "0": 0.8446,
+        "1": 0.1336,
+        "2": 0.0142,
+        "3": 0.0031,
+        "4": 0.0045
+      },
+      "mystery": {
+        "0": 0.6583,
+        "1": 0.2779,
+        "2": 0.0553,
+        "3": 0.004,
+        "4": 0.0045
+      },
+      "historical": {
+        "0": 0.8214,
+        "1": 0.1428,
+        "2": 0.0282,
+        "3": 0.003,
+        "4": 0.0046
+      }
+    },
+    "usage": {
+      "input_tokens": 1247,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "IGN RSS",
+    "timestamp": "2026-12-16T10:02:17.090807+00:00"
+  },
+  "664f39a74da921132cc98489096f7b1876aba62a96f28ad9a9c2bc2883212e1a": {
+    "input": "Channing Tatum Says Marvel Turned Down Gambit's Black and Red Eyes Because They Were 'Not Relatable' Enough for Audiences\nChanning Tatum has revealed why Gambit doesn’t have his signature black and red eyes in Avengers: Doomsday and Deadpool & Wolverine, despite doing his best to advocate for this particular aspect of th",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 51,
+      "fantasy": 20,
+      "cyberpunk": 6,
+      "action": 69,
+      "slice_of_life": 7,
+      "mystery": 11,
+      "historical": 5
+    },
+    "raw_scores": {
+      "sf": 2.0491,
+      "fantasy": 0.7947,
+      "cyberpunk": 0.2343,
+      "action": 2.7698,
+      "slice_of_life": 0.297,
+      "mystery": 0.4502,
+      "historical": 0.1911
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.1479,
+        "1": 0.196,
+        "2": 0.3013,
+        "3": 0.1687,
+        "4": 0.1861
+      },
+      "fantasy": {
+        "0": 0.5152,
+        "1": 0.2358,
+        "2": 0.2088,
+        "3": 0.0194,
+        "4": 0.0208
+      },
+      "cyberpunk": {
+        "0": 0.8391,
+        "1": 0.1018,
+        "2": 0.0496,
+        "3": 0.0046,
+        "4": 0.0049
+      },
+      "action": {
+        "0": 0.0676,
+        "1": 0.0841,
+        "2": 0.188,
+        "3": 0.3314,
+        "4": 0.3289
+      },
+      "slice_of_life": {
+        "0": 0.7599,
+        "1": 0.195,
+        "2": 0.0375,
+        "3": 0.0035,
+        "4": 0.0041
+      },
+      "mystery": {
+        "0": 0.6566,
+        "1": 0.2542,
+        "2": 0.0779,
+        "3": 0.005,
+        "4": 0.0063
+      },
+      "historical": {
+        "0": 0.8544,
+        "1": 0.1138,
+        "2": 0.0232,
+        "3": 0.0036,
+        "4": 0.005
+      }
+    },
+    "usage": {
+      "input_tokens": 1254,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "IGN RSS",
+    "timestamp": "2026-12-16T10:02:17.845854+00:00"
+  },
+  "15dcde5345b6067971f697c887321c4a5424df39ae732e07322b3c33090aed81": {
+    "input": "Save Over 50% Off the SteelSeries Arctis Nova Pro PS5 Wireless Gaming Headset\nOne of the best wireless gaming headsets just dropped to its lowest price ever ahead of Christmas. Woot, which is owned by Amazon, is offering a new SteelSeries Arctis Nova Pro wireless gaming headset",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 6,
+      "fantasy": 2,
+      "cyberpunk": 14,
+      "action": 7,
+      "slice_of_life": 16,
+      "mystery": 3,
+      "historical": 3
+    },
+    "raw_scores": {
+      "sf": 0.2534,
+      "fantasy": 0.0684,
+      "cyberpunk": 0.5652,
+      "action": 0.2655,
+      "slice_of_life": 0.6249,
+      "mystery": 0.128,
+      "historical": 0.119
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.8525,
+        "1": 0.084,
+        "2": 0.0362,
+        "3": 0.0124,
+        "4": 0.0149
+      },
+      "fantasy": {
+        "0": 0.9584,
+        "1": 0.0264,
+        "2": 0.0076,
+        "3": 0.0035,
+        "4": 0.0041
+      },
+      "cyberpunk": {
+        "0": 0.6811,
+        "1": 0.1616,
+        "2": 0.0995,
+        "3": 0.0267,
+        "4": 0.0311
+      },
+      "action": {
+        "0": 0.8271,
+        "1": 0.1084,
+        "2": 0.0453,
+        "3": 0.0102,
+        "4": 0.009
+      },
+      "slice_of_life": {
+        "0": 0.6303,
+        "1": 0.2151,
+        "2": 0.0877,
+        "3": 0.0333,
+        "4": 0.0336
+      },
+      "mystery": {
+        "0": 0.9072,
+        "1": 0.0721,
+        "2": 0.0113,
+        "3": 0.0044,
+        "4": 0.005
+      },
+      "historical": {
+        "0": 0.9162,
+        "1": 0.0629,
+        "2": 0.0118,
+        "3": 0.0039,
+        "4": 0.0052
+      }
+    },
+    "usage": {
+      "input_tokens": 1248,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "IGN RSS",
+    "timestamp": "2026-12-16T10:02:18.588348+00:00"
+  },
+  "6c4775cc9f10c47274fe9021210898983ecce9639699e743dd3faff5dfb146fe": {
+    "input": "HBO's Harry Potter Series Could Repeat One of the Films' Most Controversial Gimmicks\nHBO's Harry Potter series isn't ruling out a multi-season adaptation of The Deathly Hallows, if the writers feel it's necessary. In the early 2010s, Warner Bros. ruffled some feathers when it announce",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 13,
+      "fantasy": 84,
+      "cyberpunk": 2,
+      "action": 23,
+      "slice_of_life": 22,
+      "mystery": 25,
+      "historical": 9
+    },
+    "raw_scores": {
+      "sf": 0.5126,
+      "fantasy": 3.3704,
+      "cyberpunk": 0.0697,
+      "action": 0.9177,
+      "slice_of_life": 0.886,
+      "mystery": 1.0155,
+      "historical": 0.3592
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.7099,
+        "1": 0.1501,
+        "2": 0.086,
+        "3": 0.0257,
+        "4": 0.0283
+      },
+      "fantasy": {
+        "0": 0.0265,
+        "1": 0.0236,
+        "2": 0.0367,
+        "3": 0.3794,
+        "4": 0.5338
+      },
+      "cyberpunk": {
+        "0": 0.9545,
+        "1": 0.0307,
+        "2": 0.0086,
+        "3": 0.0028,
+        "4": 0.0034
+      },
+      "action": {
+        "0": 0.3861,
+        "1": 0.3534,
+        "2": 0.2316,
+        "3": 0.0146,
+        "4": 0.0143
+      },
+      "slice_of_life": {
+        "0": 0.4207,
+        "1": 0.3305,
+        "2": 0.21,
+        "3": 0.0196,
+        "4": 0.0192
+      },
+      "mystery": {
+        "0": 0.338,
+        "1": 0.3736,
+        "2": 0.2448,
+        "3": 0.022,
+        "4": 0.0216
+      },
+      "historical": {
+        "0": 0.7379,
+        "1": 0.1853,
+        "2": 0.0638,
+        "3": 0.0059,
+        "4": 0.0071
+      }
+    },
+    "usage": {
+      "input_tokens": 1254,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "IGN RSS",
+    "timestamp": "2026-12-16T10:02:19.262078+00:00"
+  },
+  "3ab374723eab6c20be7bfce7ba267adf814e0e3c4ec2bbb60991c2c38d92dfbb": {
+    "input": "New Code Geass Star Chaser Aspal Anime Reveals Teaser Trailer, More Cast, Premiere Dates",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 39,
+      "fantasy": 16,
+      "cyberpunk": 32,
+      "action": 67,
+      "slice_of_life": 13,
+      "mystery": 20,
+      "historical": 14
+    },
+    "raw_scores": {
+      "sf": 1.5679,
+      "fantasy": 0.6318,
+      "cyberpunk": 1.2632,
+      "action": 2.6743,
+      "slice_of_life": 0.5253,
+      "mystery": 0.8195,
+      "historical": 0.56
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.2199,
+        "1": 0.2605,
+        "2": 0.3343,
+        "3": 0.1025,
+        "4": 0.0828
+      },
+      "fantasy": {
+        "0": 0.5744,
+        "1": 0.2635,
+        "2": 0.1321,
+        "3": 0.016,
+        "4": 0.014
+      },
+      "cyberpunk": {
+        "0": 0.2839,
+        "1": 0.3245,
+        "2": 0.2877,
+        "3": 0.0523,
+        "4": 0.0516
+      },
+      "action": {
+        "0": 0.0779,
+        "1": 0.0869,
+        "2": 0.2139,
+        "3": 0.3254,
+        "4": 0.2959
+      },
+      "slice_of_life": {
+        "0": 0.5953,
+        "1": 0.3012,
+        "2": 0.0918,
+        "3": 0.0062,
+        "4": 0.0055
+      },
+      "mystery": {
+        "0": 0.4329,
+        "1": 0.3543,
+        "2": 0.1853,
+        "3": 0.0154,
+        "4": 0.0121
+      },
+      "historical": {
+        "0": 0.6047,
+        "1": 0.2611,
+        "2": 0.1142,
+        "3": 0.0095,
+        "4": 0.0105
+      }
+    },
+    "usage": {
+      "input_tokens": 1205,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "Anime News Network",
+    "timestamp": "2026-12-16T10:02:19.606600+00:00"
+  },
+  "1581e5b40bfcff15d7479dea5ee6485dee4cb3fc0dd942990c6c54bd3a9fb8e1": {
+    "input": "Digimon Story Time Stranger Game Posts Story Trailer for 'A Hero's Eternal Legacy' DLC Expansion",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 21,
+      "fantasy": 34,
+      "cyberpunk": 18,
+      "action": 49,
+      "slice_of_life": 17,
+      "mystery": 14,
+      "historical": 7
+    },
+    "raw_scores": {
+      "sf": 0.8292,
+      "fantasy": 1.3401,
+      "cyberpunk": 0.7329,
+      "action": 1.9664,
+      "slice_of_life": 0.6822,
+      "mystery": 0.5688,
+      "historical": 0.2844
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.5002,
+        "1": 0.2814,
+        "2": 0.1431,
+        "3": 0.0398,
+        "4": 0.0355
+      },
+      "fantasy": {
+        "0": 0.2888,
+        "1": 0.3049,
+        "2": 0.2544,
+        "3": 0.0814,
+        "4": 0.0705
+      },
+      "cyberpunk": {
+        "0": 0.5555,
+        "1": 0.2431,
+        "2": 0.1427,
+        "3": 0.0305,
+        "4": 0.0282
+      },
+      "action": {
+        "0": 0.1568,
+        "1": 0.2018,
+        "2": 0.3045,
+        "3": 0.192,
+        "4": 0.1449
+      },
+      "slice_of_life": {
+        "0": 0.5143,
+        "1": 0.3275,
+        "2": 0.1317,
+        "3": 0.0147,
+        "4": 0.0118
+      },
+      "mystery": {
+        "0": 0.5642,
+        "1": 0.3221,
+        "2": 0.1013,
+        "3": 0.0057,
+        "4": 0.0067
+      },
+      "historical": {
+        "0": 0.769,
+        "1": 0.1871,
+        "2": 0.0378,
+        "3": 0.0027,
+        "4": 0.0034
+      }
+    },
+    "usage": {
+      "input_tokens": 1203,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "Anime News Network",
+    "timestamp": "2026-12-16T10:02:20.442367+00:00"
+  },
+  "bc30f019f5cd9a1161aab95f97d981bf83acb7d42ee73423dc5051475ad97cf5": {
+    "input": "FUNA's I Shall Survive Using Potions! Light Novels to End in 14th Volume",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 24,
+      "fantasy": 82,
+      "cyberpunk": 4,
+      "action": 40,
+      "slice_of_life": 28,
+      "mystery": 14,
+      "historical": 13
+    },
+    "raw_scores": {
+      "sf": 0.9673,
+      "fantasy": 3.2746,
+      "cyberpunk": 0.1494,
+      "action": 1.5917,
+      "slice_of_life": 1.1039,
+      "mystery": 0.5581,
+      "historical": 0.5208
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.4407,
+        "1": 0.2647,
+        "2": 0.219,
+        "3": 0.0379,
+        "4": 0.0377
+      },
+      "fantasy": {
+        "0": 0.0287,
+        "1": 0.0322,
+        "2": 0.0504,
+        "3": 0.4132,
+        "4": 0.4755
+      },
+      "cyberpunk": {
+        "0": 0.8969,
+        "1": 0.0697,
+        "2": 0.0251,
+        "3": 0.0038,
+        "4": 0.0045
+      },
+      "action": {
+        "0": 0.1734,
+        "1": 0.3156,
+        "2": 0.3377,
+        "3": 0.0924,
+        "4": 0.0809
+      },
+      "slice_of_life": {
+        "0": 0.3047,
+        "1": 0.381,
+        "2": 0.2506,
+        "3": 0.0331,
+        "4": 0.0306
+      },
+      "mystery": {
+        "0": 0.5752,
+        "1": 0.3077,
+        "2": 0.1064,
+        "3": 0.0052,
+        "4": 0.0055
+      },
+      "historical": {
+        "0": 0.6375,
+        "1": 0.2398,
+        "2": 0.0996,
+        "3": 0.0106,
+        "4": 0.0125
+      }
+    },
+    "usage": {
+      "input_tokens": 1206,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "Anime News Network",
+    "timestamp": "2026-12-16T10:02:20.879457+00:00"
+  },
+  "cd0b87aefbd1314e0f5256a8c6a5dece027cc069c98b09e4876e3e7198965c9b": {
+    "input": "Make a Girl Manga Ends, With Final Volume Offered Digital-Only",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 12,
+      "fantasy": 22,
+      "cyberpunk": 8,
+      "action": 29,
+      "slice_of_life": 60,
+      "mystery": 23,
+      "historical": 10
+    },
+    "raw_scores": {
+      "sf": 0.4722,
+      "fantasy": 0.8663,
+      "cyberpunk": 0.3383,
+      "action": 1.1719,
+      "slice_of_life": 2.3879,
+      "mystery": 0.9335,
+      "historical": 0.3858
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.7306,
+        "1": 0.1401,
+        "2": 0.0818,
+        "3": 0.0214,
+        "4": 0.0261
+      },
+      "fantasy": {
+        "0": 0.4907,
+        "1": 0.2748,
+        "2": 0.1497,
+        "3": 0.0469,
+        "4": 0.0379
+      },
+      "cyberpunk": {
+        "0": 0.7725,
+        "1": 0.1477,
+        "2": 0.0587,
+        "3": 0.0111,
+        "4": 0.01
+      },
+      "action": {
+        "0": 0.337,
+        "1": 0.3337,
+        "2": 0.2079,
+        "3": 0.0633,
+        "4": 0.0581
+      },
+      "slice_of_life": {
+        "0": 0.1501,
+        "1": 0.1385,
+        "2": 0.1747,
+        "3": 0.2468,
+        "4": 0.2899
+      },
+      "mystery": {
+        "0": 0.4067,
+        "1": 0.3546,
+        "2": 0.1704,
+        "3": 0.0351,
+        "4": 0.0332
+      },
+      "historical": {
+        "0": 0.6954,
+        "1": 0.2439,
+        "2": 0.0477,
+        "3": 0.0056,
+        "4": 0.0074
+      }
+    },
+    "usage": {
+      "input_tokens": 1198,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "Anime News Network",
+    "timestamp": "2026-12-16T10:02:21.523994+00:00"
+  },
+  "27d49f50f51463d8fa10931d50d11cf5e056305e0e38f5f8a179ab11e9d7154f": {
+    "input": "Not a Serious Relationship Live-Action Series Reveals Main Visual, Additional Cast",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 5,
+      "fantasy": 6,
+      "cyberpunk": 4,
+      "action": 21,
+      "slice_of_life": 68,
+      "mystery": 16,
+      "historical": 7
+    },
+    "raw_scores": {
+      "sf": 0.2121,
+      "fantasy": 0.2488,
+      "cyberpunk": 0.1664,
+      "action": 0.8539,
+      "slice_of_life": 2.7239,
+      "mystery": 0.6249,
+      "historical": 0.2731
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.8566,
+        "1": 0.1006,
+        "2": 0.025,
+        "3": 0.0096,
+        "4": 0.0082
+      },
+      "fantasy": {
+        "0": 0.8296,
+        "1": 0.1182,
+        "2": 0.0353,
+        "3": 0.0075,
+        "4": 0.0094
+      },
+      "cyberpunk": {
+        "0": 0.8754,
+        "1": 0.0984,
+        "2": 0.0162,
+        "3": 0.0045,
+        "4": 0.0055
+      },
+      "action": {
+        "0": 0.4297,
+        "1": 0.374,
+        "2": 0.1372,
+        "3": 0.0309,
+        "4": 0.0282
+      },
+      "slice_of_life": {
+        "0": 0.1072,
+        "1": 0.087,
+        "2": 0.1326,
+        "3": 0.321,
+        "4": 0.3522
+      },
+      "mystery": {
+        "0": 0.5338,
+        "1": 0.3543,
+        "2": 0.0816,
+        "3": 0.0137,
+        "4": 0.0166
+      },
+      "historical": {
+        "0": 0.77,
+        "1": 0.2024,
+        "2": 0.018,
+        "3": 0.0037,
+        "4": 0.0059
+      }
+    },
+    "usage": {
+      "input_tokens": 1199,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "Anime News Network",
+    "timestamp": "2026-12-16T10:02:22.523666+00:00"
+  },
+  "abd46f83042d52e806fae2d34da163d8fb4d837698ad333ca20811a0e90f742d": {
+    "input": "Nippon Sangoku Manga Resumes After 6-Month Hiatus",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 21,
+      "fantasy": 33,
+      "cyberpunk": 19,
+      "action": 47,
+      "slice_of_life": 40,
+      "mystery": 28,
+      "historical": 24
+    },
+    "raw_scores": {
+      "sf": 0.8415,
+      "fantasy": 1.3108,
+      "cyberpunk": 0.7618,
+      "action": 1.8795,
+      "slice_of_life": 1.5964,
+      "mystery": 1.1383,
+      "historical": 0.9476
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.5631,
+        "1": 0.1833,
+        "2": 0.1514,
+        "3": 0.0534,
+        "4": 0.0488
+      },
+      "fantasy": {
+        "0": 0.3365,
+        "1": 0.2765,
+        "2": 0.2115,
+        "3": 0.0907,
+        "4": 0.0848
+      },
+      "cyberpunk": {
+        "0": 0.5554,
+        "1": 0.2391,
+        "2": 0.1306,
+        "3": 0.038,
+        "4": 0.0369
+      },
+      "action": {
+        "0": 0.1984,
+        "1": 0.2195,
+        "2": 0.2482,
+        "3": 0.1721,
+        "4": 0.1618
+      },
+      "slice_of_life": {
+        "0": 0.2444,
+        "1": 0.2776,
+        "2": 0.2362,
+        "3": 0.1209,
+        "4": 0.1209
+      },
+      "mystery": {
+        "0": 0.3377,
+        "1": 0.3469,
+        "2": 0.2086,
+        "3": 0.053,
+        "4": 0.0538
+      },
+      "historical": {
+        "0": 0.4514,
+        "1": 0.3063,
+        "2": 0.1399,
+        "3": 0.048,
+        "4": 0.0544
+      }
+    },
+    "usage": {
+      "input_tokens": 1199,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "Anime News Network",
+    "timestamp": "2026-12-16T10:02:22.943173+00:00"
+  },
+  "d745e4ba65c8bfe8a7585e701df8a0e590dda77f2cc58de6e3dbb944697509bf": {
+    "input": "Crow Hill: Don't Be Shy BL Manga Gets Live-Action Series in February",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 6,
+      "fantasy": 12,
+      "cyberpunk": 3,
+      "action": 16,
+      "slice_of_life": 69,
+      "mystery": 15,
+      "historical": 7
+    },
+    "raw_scores": {
+      "sf": 0.2414,
+      "fantasy": 0.4665,
+      "cyberpunk": 0.1149,
+      "action": 0.639,
+      "slice_of_life": 2.7743,
+      "mystery": 0.5907,
+      "historical": 0.281
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.8368,
+        "1": 0.1132,
+        "2": 0.0313,
+        "3": 0.0093,
+        "4": 0.0094
+      },
+      "fantasy": {
+        "0": 0.6681,
+        "1": 0.2356,
+        "2": 0.07,
+        "3": 0.0143,
+        "4": 0.012
+      },
+      "cyberpunk": {
+        "0": 0.9133,
+        "1": 0.0686,
+        "2": 0.0116,
+        "3": 0.003,
+        "4": 0.0035
+      },
+      "action": {
+        "0": 0.5131,
+        "1": 0.3683,
+        "2": 0.0959,
+        "3": 0.012,
+        "4": 0.0107
+      },
+      "slice_of_life": {
+        "0": 0.0884,
+        "1": 0.0838,
+        "2": 0.1439,
+        "3": 0.3329,
+        "4": 0.351
+      },
+      "mystery": {
+        "0": 0.5497,
+        "1": 0.3421,
+        "2": 0.087,
+        "3": 0.0101,
+        "4": 0.0111
+      },
+      "historical": {
+        "0": 0.7678,
+        "1": 0.1975,
+        "2": 0.0261,
+        "3": 0.0033,
+        "4": 0.0053
+      }
+    },
+    "usage": {
+      "input_tokens": 1201,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "Anime News Network",
+    "timestamp": "2026-12-16T10:02:23.308532+00:00"
+  },
+  "a837ea0f3e8d062f85bfa916f44bc5abb4b2d52032f3bab14431fbf2d696ea63": {
+    "input": "Viz Media Licenses Oreco Tachibana's The Warrior Maiden and the Thunder Emperor Manga",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 26,
+      "fantasy": 59,
+      "cyberpunk": 5,
+      "action": 63,
+      "slice_of_life": 16,
+      "mystery": 14,
+      "historical": 50
+    },
+    "raw_scores": {
+      "sf": 1.0518,
+      "fantasy": 2.3487,
+      "cyberpunk": 0.2047,
+      "action": 2.5345,
+      "slice_of_life": 0.6419,
+      "mystery": 0.564,
+      "historical": 1.9889
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.3899,
+        "1": 0.2802,
+        "2": 0.2542,
+        "3": 0.0397,
+        "4": 0.036
+      },
+      "fantasy": {
+        "0": 0.1411,
+        "1": 0.1431,
+        "2": 0.1976,
+        "3": 0.2624,
+        "4": 0.2558
+      },
+      "cyberpunk": {
+        "0": 0.855,
+        "1": 0.1011,
+        "2": 0.0335,
+        "3": 0.0048,
+        "4": 0.0056
+      },
+      "action": {
+        "0": 0.1025,
+        "1": 0.1091,
+        "2": 0.2147,
+        "3": 0.299,
+        "4": 0.2747
+      },
+      "slice_of_life": {
+        "0": 0.5242,
+        "1": 0.3372,
+        "2": 0.1197,
+        "3": 0.0103,
+        "4": 0.0086
+      },
+      "mystery": {
+        "0": 0.5729,
+        "1": 0.3095,
+        "2": 0.1044,
+        "3": 0.0072,
+        "4": 0.006
+      },
+      "historical": {
+        "0": 0.1843,
+        "1": 0.211,
+        "2": 0.2261,
+        "3": 0.1886,
+        "4": 0.19
+      }
+    },
+    "usage": {
+      "input_tokens": 1204,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "Anime News Network",
+    "timestamp": "2026-12-16T10:02:24.031426+00:00"
+  },
+  "07cc0b521651cb86b4037337e570757b0b5da02396c0662fe1cf3dce96fa4f95": {
+    "input": "OceanVeil Streams English Dub for My Girlfriend's Friend Anime",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 17,
+      "fantasy": 24,
+      "cyberpunk": 12,
+      "action": 26,
+      "slice_of_life": 63,
+      "mystery": 27,
+      "historical": 6
+    },
+    "raw_scores": {
+      "sf": 0.6885,
+      "fantasy": 0.9563,
+      "cyberpunk": 0.4948,
+      "action": 1.0522,
+      "slice_of_life": 2.5195,
+      "mystery": 1.0612,
+      "historical": 0.252
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.5662,
+        "1": 0.2455,
+        "2": 0.1416,
+        "3": 0.0269,
+        "4": 0.0198
+      },
+      "fantasy": {
+        "0": 0.4352,
+        "1": 0.3084,
+        "2": 0.1663,
+        "3": 0.045,
+        "4": 0.0451
+      },
+      "cyberpunk": {
+        "0": 0.6829,
+        "1": 0.1938,
+        "2": 0.0872,
+        "3": 0.0176,
+        "4": 0.0185
+      },
+      "action": {
+        "0": 0.3492,
+        "1": 0.3668,
+        "2": 0.204,
+        "3": 0.0427,
+        "4": 0.0373
+      },
+      "slice_of_life": {
+        "0": 0.1177,
+        "1": 0.1217,
+        "2": 0.178,
+        "3": 0.2886,
+        "4": 0.294
+      },
+      "mystery": {
+        "0": 0.3675,
+        "1": 0.3495,
+        "2": 0.1859,
+        "3": 0.0487,
+        "4": 0.0484
+      },
+      "historical": {
+        "0": 0.8059,
+        "1": 0.1524,
+        "2": 0.0316,
+        "3": 0.0039,
+        "4": 0.0062
+      }
+    },
+    "usage": {
+      "input_tokens": 1196,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "Anime News Network",
+    "timestamp": "2026-12-16T10:02:24.559486+00:00"
+  },
+  "e743b0fb2a03354cdd7ac49cad9f54096a277ed41f3e49c292a7214d3ee8859c": {
+    "input": "Jump Super Battle Manga Award Launches with Sakamoto Days, Bleach, My Hero Academia, Black Clover, Jujutsu Kaisen Creators",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 14,
+      "fantasy": 41,
+      "cyberpunk": 6,
+      "action": 77,
+      "slice_of_life": 14,
+      "mystery": 13,
+      "historical": 8
+    },
+    "raw_scores": {
+      "sf": 0.5681,
+      "fantasy": 1.6365,
+      "cyberpunk": 0.243,
+      "action": 3.0888,
+      "slice_of_life": 0.5417,
+      "mystery": 0.5335,
+      "historical": 0.3015
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.6506,
+        "1": 0.1997,
+        "2": 0.1023,
+        "3": 0.026,
+        "4": 0.0214
+      },
+      "fantasy": {
+        "0": 0.2097,
+        "1": 0.2726,
+        "2": 0.2988,
+        "3": 0.1092,
+        "4": 0.1097
+      },
+      "cyberpunk": {
+        "0": 0.8339,
+        "1": 0.1076,
+        "2": 0.0467,
+        "3": 0.0054,
+        "4": 0.0064
+      },
+      "action": {
+        "0": 0.0466,
+        "1": 0.0435,
+        "2": 0.0964,
+        "3": 0.4016,
+        "4": 0.4119
+      },
+      "slice_of_life": {
+        "0": 0.582,
+        "1": 0.3172,
+        "2": 0.0855,
+        "3": 0.0077,
+        "4": 0.0076
+      },
+      "mystery": {
+        "0": 0.5919,
+        "1": 0.305,
+        "2": 0.0886,
+        "3": 0.0068,
+        "4": 0.0077
+      },
+      "historical": {
+        "0": 0.7709,
+        "1": 0.176,
+        "2": 0.0409,
+        "3": 0.0051,
+        "4": 0.0071
+      }
+    },
+    "usage": {
+      "input_tokens": 1214,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "Anime News Network",
+    "timestamp": "2026-12-16T10:02:25.095776+00:00"
+  },
+  "142a81036d7ba3b7ce94a56ad1edd4e0966dd6e73c2f27c065ebd8b1b946cb57": {
+    "input": "The Walking Dead Franchise Orders 2-Season Anime Series\n      Anime to be set in Japan during zombie pandemic, produced in Japan",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 40,
+      "fantasy": 5,
+      "cyberpunk": 6,
+      "action": 51,
+      "slice_of_life": 13,
+      "mystery": 20,
+      "historical": 12
+    },
+    "raw_scores": {
+      "sf": 1.6054,
+      "fantasy": 0.2097,
+      "cyberpunk": 0.2432,
+      "action": 2.0272,
+      "slice_of_life": 0.5179,
+      "mystery": 0.8084,
+      "historical": 0.4801
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.2258,
+        "1": 0.2628,
+        "2": 0.2952,
+        "3": 0.1127,
+        "4": 0.1035
+      },
+      "fantasy": {
+        "0": 0.8572,
+        "1": 0.0932,
+        "2": 0.0382,
+        "3": 0.0055,
+        "4": 0.0059
+      },
+      "cyberpunk": {
+        "0": 0.8246,
+        "1": 0.1245,
+        "2": 0.0397,
+        "3": 0.0056,
+        "4": 0.0056
+      },
+      "action": {
+        "0": 0.1491,
+        "1": 0.187,
+        "2": 0.3123,
+        "3": 0.1907,
+        "4": 0.1609
+      },
+      "slice_of_life": {
+        "0": 0.5967,
+        "1": 0.3091,
+        "2": 0.0812,
+        "3": 0.0056,
+        "4": 0.0074
+      },
+      "mystery": {
+        "0": 0.4322,
+        "1": 0.3708,
+        "2": 0.1667,
+        "3": 0.0171,
+        "4": 0.0132
+      },
+      "historical": {
+        "0": 0.6632,
+        "1": 0.2333,
+        "2": 0.0777,
+        "3": 0.012,
+        "4": 0.0138
+      }
+    },
+    "usage": {
+      "input_tokens": 1211,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "Anime News Network",
+    "timestamp": "2026-12-16T10:02:25.854760+00:00"
   }
 }
