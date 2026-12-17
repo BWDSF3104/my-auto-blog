@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-12-17T11:57:00.514542+09:00",
+  "prompt_type": "kemono_story",
+  "data_file": "/home/runner/work/my-auto-blog/my-auto-blog/data/topics/latest.json",
+  "data_fetched_at": "2026-12-17T11:56:39.938376+09:00",
+  "global_ttl": {
+    "ttl_hours": 24,
+    "elapsed_hours": 0.01,
+    "expired": false
+  },
+  "per_source_ttl": {},
+  "auto_fetch": {
+    "triggered": false,
+    "success": true
+  },
+  "candidate_pool": {
+    "categories": [
+      "kemono"
+    ],
+    "total_raw": 36,
+    "after_score_filter": 36,
+    "after_rating_filter": 36,
+    "final_candidates": 2
+  },
+  "selected": [
+    {
+      "title": "Interview: All That's New with Muramasa: Revenant Blades",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/interview/2026-12-04/all-that-new-with-muramasa-revenant-blades/.244205",
+      "score": 0,
+      "category": "kemono",
+      "rating": "",
+      "description": ""
+    },
+    {
+      "title": "Searches for ‘Doomsday Refund’ Skyrocket on Google as Early Reviews Cause Fans to Lose Faith in Latest MCU Movie",
+      "source": "IGN RSS",
+      "url": "https://www.ign.com/articles/searches-for-doomsday-refund-skyrocket-on-google-as-early-reviews-cause-fans-to-lose-faith-in-latest-mcu-movie",
+      "score": 0,
+      "category": "kemono",
+      "rating": "",
+      "description": "Early reviews for Avengers: Doomsday have painted the latest Marvel movie in a less-than-flattering light, to the point where fans are flocking to Google for help refunding their tickets. At the time "
+    }
+  ],
+  "affiliate_keywords": [
+    "All That s New with Muramasa  ",
+    "Searches Refund  Skyrocket"
+  ],
+  "trend_source_urls": [
+    "https://www.animenewsnetwork.com/interview/2026-12-04/all-that-new-with-muramasa-revenant-blades/.244205",
+    "https://www.ign.com/articles/searches-for-doomsday-refund-skyrocket-on-google-as-early-reviews-cause-fans-to-lose-faith-in-latest-mcu-movie"
+  ]
+}
