@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-12-18T10:53:32.899041+09:00",
+  "prompt_type": "kemono_story",
+  "data_file": "/home/runner/work/my-auto-blog/my-auto-blog/data/topics/latest.json",
+  "data_fetched_at": "2026-12-18T10:53:10.670905+09:00",
+  "global_ttl": {
+    "ttl_hours": 24,
+    "elapsed_hours": 0.01,
+    "expired": false
+  },
+  "per_source_ttl": {},
+  "auto_fetch": {
+    "triggered": false,
+    "success": true
+  },
+  "candidate_pool": {
+    "categories": [
+      "kemono"
+    ],
+    "total_raw": 36,
+    "after_score_filter": 36,
+    "after_rating_filter": 36,
+    "final_candidates": 2
+  },
+  "selected": [
+    {
+      "title": "Attack on Titan Live-Action Movie in the Works for Warner Bros.",
+      "source": "IGN RSS",
+      "url": "https://www.ign.com/articles/attack-on-titan-live-action-movie-in-the-works-for-warner-bros",
+      "score": 0,
+      "category": "kemono",
+      "rating": "",
+      "description": "Attack on Titan is getting the Hollywood treatment in the acclaimed anime series’ first-ever live-action adaptation in the West. As reported by Deadline , Spanish filmmaker J.A. Bayona is set to direc"
+    },
+    {
+      "title": "'I Don't Pander to Them' — RGG Boss Masayoshi Yokoyama Sparks Backlash Over Comments About Female Yakuza Fans",
+      "source": "IGN RSS",
+      "url": "https://www.ign.com/articles/i-dont-pander-to-them-rgg-boss-masayoshi-yokoyama-sparks-backlash-over-comments-about-female-yakuza-fans",
+      "score": 0,
+      "category": "kemono",
+      "rating": "",
+      "description": "Masayoshi Yokoyama, the head of Ryu Ga Gotoku studios, says he refuses to “pander” to female fans of the Yakuza games despite them making up nearly 40% of the series’ playerbase. Yokoyama is at the ce"
+    }
+  ],
+  "affiliate_keywords": [
+    "Attack Titan Live Action",
+    "Don t Pander Them"
+  ],
+  "trend_source_urls": [
+    "https://www.ign.com/articles/attack-on-titan-live-action-movie-in-the-works-for-warner-bros",
+    "https://www.ign.com/articles/i-dont-pander-to-them-rgg-boss-masayoshi-yokoyama-sparks-backlash-over-comments-about-female-yakuza-fans"
+  ]
+}
