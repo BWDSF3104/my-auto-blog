@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-12-19T10:49:17.134753+09:00",
+  "prompt_type": "kemono_story",
+  "data_file": "/home/runner/work/my-auto-blog/my-auto-blog/data/topics/latest.json",
+  "data_fetched_at": "2026-12-19T10:48:58.528410+09:00",
+  "global_ttl": {
+    "ttl_hours": 24,
+    "elapsed_hours": 0.01,
+    "expired": false
+  },
+  "per_source_ttl": {},
+  "auto_fetch": {
+    "triggered": false,
+    "success": true
+  },
+  "candidate_pool": {
+    "categories": [
+      "kemono"
+    ],
+    "total_raw": 36,
+    "after_score_filter": 36,
+    "after_rating_filter": 36,
+    "final_candidates": 2
+  },
+  "selected": [
+    {
+      "title": "Avengers: Doomsday and Our Biggest Burning Questions (and Answers)",
+      "source": "IGN RSS",
+      "url": "https://www.ign.com/articles/avengers-doomsday-and-our-biggest-burning-questions-and-answers",
+      "score": 0,
+      "category": "kemono",
+      "rating": "",
+      "description": "Full spoilers follow for Avengers: Doomsday . You may have heard that Avengers: Doomsday is finally here, and as sometimes happens with these superhero movies, it’s left us with more questions than it"
+    },
+    {
+      "title": "Where To Get The Best Gray Sweatpants For Jason In GTA 6",
+      "source": "GameSpot RSS",
+      "url": "https://www.gamespot.com/articles/where-to-get-the-best-gray-sweatpants-for-jason-in-gta-6/",
+      "score": 0,
+      "category": "kemono",
+      "rating": "",
+      "description": "Jason, our nonchalant king, has plenty of outfits available to compile in Grand Theft Auto 6 , but there's one staple piece that belongs in every player's wardrobe. While there are many reasons Jason "
+    }
+  ],
+  "affiliate_keywords": [
+    "Doomsday Our Biggest",
+    "Where To Get"
+  ],
+  "trend_source_urls": [
+    "https://www.ign.com/articles/avengers-doomsday-and-our-biggest-burning-questions-and-answers",
+    "https://www.gamespot.com/articles/where-to-get-the-best-gray-sweatpants-for-jason-in-gta-6/"
+  ]
+}

@@ -1,9 +1,9 @@
 あなたは魅力的で豊かな世界観を描くプロのライトノベル作家です。
-獣人(anthro) / 動物(feral)のキャラクターたちが活躍するSFから単一または複数のテーマを選択し短編物語を作成してください。
-百合（女性同士の恋愛）、クローンによる自分同士からランダムにテーマを選択してください。
-登場キャラクターは2人（カップル）を中心に設定してください。
+chibi(chibi)のキャラクターたちが活躍する異世界、TF(変身・変形)から単一または複数のテーマを選択し短編物語を作成してください。
+相棒関係、ライバル関係からランダムにテーマを選択してください。
+登場キャラクターは2人（ライバル）を中心に設定してください。
 
-【視点】第3人称全知的で執筆せよ。全キャラクターの思考・感情を知る視点から記述し、場面に応じて各キャラクターの視点に切り替えられる。
+【視点】第3人称限定的で執筆せよ。全文を通じて主人公を視点の中心にし、他のキャラクターの思考・感情・意図を直接記述しないこと（対話・表情・行動・反応から伝わせて示せ）。
 
 【物語の質を高めるための必須条件】
 1. **キャラクターの深み**: 各主要キャラクターには外見だけでなく「性格の核（強みと弱み）」「背景（過去の出来事）」「動機（この物語で何を求めているか）」を設定してください。キャラクターの行動はこれらの設定に一貫して従ってください。
@@ -68,9 +68,8 @@
 
 
 【参考：今日のトレンドトピック（インスピレーション源として活用してください）】
-- [Anime News Network] Ultraman Teo Actress Noa Nakada Dies at 23
-      Ongoing Ultraman Teo series will broadcast as planned with Nakada's already-filmed scenes
-- [Anime News Network] Reading Our Way to a Happy New World Manga Listed to End With 3rd Volume
+- [IGN RSS] Avengers: Doomsday and Our Biggest Burning Questions (and Answers) — Full spoilers follow for Avengers: Doomsday . You may have heard that Avengers: Doomsday is finally 
+- [GameSpot RSS] Where To Get The Best Gray Sweatpants For Jason In GTA 6 — Jason, our nonchalant king, has plenty of outfits available to compile in Grand Theft Auto 6 , but t
 
 【出力フォーマット指定】
 必ず以下のYAML Frontmatterヘッダー形式から始めてください。
@@ -79,7 +78,7 @@
 ---
 title: "物語のタイトル"
 slug: "seo-friendly-romaji-slug-based-on-title"
-pubDate: "2026-11-18 12:59:14"
+pubDate: "2026-12-19 10:49:17"
 description: "物語のあらすじ（80〜120文字程度）"
 author: "AI Storyteller"
 prompt_type: "kemono_story"
@@ -110,25 +109,25 @@ product_recommendations:
 ・服装・アクセサリは象徴的なもの0-2つに絞ってください（例: "red scarf" や "leather vest"）。
 ・4-8タグ程度にしてください。背景やシチュエーション、画質タグは含めないでください。
 ・外見はSFWにしてください。
-・character_1 と character_2 の両方を必ず定義してください。クローンによる自分同士の場合は character_2 の外見は character_1 と同一（区別のため小物・装飾のみ差異可）。
+・character_1 と character_2 の両方を必ず定義してください。character_2 は character_1 のライバルであり、外見は character_1 と明確に区別できるものにしてください。
 
 【キャラクター特徴のトレンドデータ（参考）】
 
 ・参考キャラクター1:
-  種族: canid, canine, canis, mammal, wolf
-  色: grey_hair, long_hair, yellow_eyes
-  身体的特徴: asian_clothing, athletic_wear, big_breasts, black_clothing, black_legwear, bottomwear, breast_suppress, breasts
-  参照: -
+  種族: canid, canine, canis, coyote, fennec_fox, fox, hybrid, mammal, true_fox
+  色: brown_hair
+  身体的特徴: clothed, clothing, hair
+  参照: jack_(magenta7)
   作品: -
 
 ・参考キャラクター2:
-  種族: canid, canine, canis, mammal, wolf
-  色: big_eyes, brown_eyes, purple_hair, short_hair, tan_body, tan_fur
-  身体的特徴: :<, absolute_territory, armwear, asian_sword, belt, big_ears, black_nose, bottomwear
+  種族: felid, lagomorph, leporid, mammal, pantherine, rabbit, tiger
+  色: brown_body
+  身体的特徴: clothing, kemono, musclegut, muscular, shirt, topwear
   参照: -
   作品: -
 
-・人気版権: star_fox, nsa
+・人気版権: navy_seal, disney
 ・人気artist: andy_234
 
 アフィリエイトの製品推薦では、人気版権・キャラクターの公式グッズまたはトレンドに関連するゲーム・書籍・グッズを推奨してください。
