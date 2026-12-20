@@ -1,7 +1,7 @@
 あなたは魅力的で豊かな世界観を描くプロのライトノベル作家です。
-二足歩行の動物(semi-anthro, [feral])のキャラクターたちが活躍するSFから単一または複数のテーマを選択し短編物語を作成してください。
-同性愛（男性同士の恋愛）、クローンによる自分同士からランダムにテーマを選択してください。
-登場キャラクターは2人（カップル）を中心に設定してください。
+二足歩行の動物(semi-anthro, [feral])のキャラクターたちが活躍する日常から単一または複数のテーマを選択し短編物語を作成してください。
+百合（女性同士の恋愛）、ライバル関係からランダムにテーマを選択してください。
+登場キャラクターは2人（ライバル）を中心に設定してください。
 
 【視点】第3人称全知的で執筆せよ。全キャラクターの思考・感情を知る視点から記述し、場面に応じて各キャラクターの視点に切り替えられる。
 
@@ -68,8 +68,8 @@
 
 
 【参考：今日のトレンドトピック（インスピレーション源として活用してください）】
-- [IGN RSS] New Avengers: Doomsday Posters Reveal Key Characters and Tease Thor’s Odinforce — Apparently, no one told Marvel that GTA VI is out today, because they've been busy showing off new g
-- [Anime News Network] Duel Masters GT Manga Gets 4th Part
+- [Anime News Network] 'Good Day to You, How About a Game?' Anime's Teaser Unveils Cast, More Staff, 2027 Debut
+- [Anime News Network] MyriaSands' Developers' Enthusiasm is Infectious
 
 【出力フォーマット指定】
 必ず以下のYAML Frontmatterヘッダー形式から始めてください。
@@ -78,7 +78,7 @@
 ---
 title: "物語のタイトル"
 slug: "seo-friendly-romaji-slug-based-on-title"
-pubDate: "2026-11-19 12:56:25"
+pubDate: "2026-12-20 10:35:02"
 description: "物語のあらすじ（80〜120文字程度）"
 author: "AI Storyteller"
 prompt_type: "kemono_story"
@@ -109,25 +109,25 @@ product_recommendations:
 ・服装・アクセサリは象徴的なもの0-2つに絞ってください（例: "red scarf" や "leather vest"）。
 ・4-8タグ程度にしてください。背景やシチュエーション、画質タグは含めないでください。
 ・外見はSFWにしてください。
-・character_1 と character_2 の両方を必ず定義してください。クローンによる自分同士の場合は character_2 の外見は character_1 と同一（区別のため小物・装飾のみ差異可）。
+・character_1 と character_2 の両方を必ず定義してください。character_2 は character_1 のライバルであり、外見は character_1 と明確に区別できるものにしてください。
 
 【キャラクター特徴のトレンドデータ（参考）】
 
 ・参考キャラクター1:
-  種族: canid, canine, dragon, mammal, mythological_creature, mythological_scalie, scalie
-  色: black_hair, blue_eyes, dark_body, dark_skin, fluffy_tail, pale_skin, short_hair, white_body, white_fur, white_hair, white_tail
-  身体的特徴: 2_horns, accessory, angry_mob, armwear, asking_to_guess, barefoot, black_clothing, black_panties
-  参照: anon, kyu_(crunnchy), yuki_(crunnchy)
-  作品: cia, navy_seal, nsa, twitter, your_mother
+  種族: dragon, mythological_creature, mythological_scalie, scalie
+  色: -
+  身体的特徴: feral, horn
+  参照: -
+  作品: -
 
 ・参考キャラクター2:
-  種族: canid, canine, fox, lagomorph, leporid, mammal, rabbit, red_fox, true_fox
-  色: grey_body, grey_fur, purple_eyes
-  身体的特徴: black_nose, dipstick_ears, ear_markings, fur, markings, multicolored_ears
-  参照: judy_hopps, nick_wilde
-  作品: disney, zootopia
+  種族: canid, canine, canis, felid, mammal, pantherine, tiger, wolf
+  色: brown_body, brown_fur, dipstick_tail, multicolored_body, multicolored_fur, multicolored_tail, orange_eyes, two_tone_body, two_tone_fur, white_body, white_fur, yellow_body, yellow_fur
+  身体的特徴: 5_fingers, 5_toes, barefoot, black_nose, bottomwear, clothed, clothing, crouching
+  参照: -
+  作品: -
 
-・人気版権: cia, navy_seal
+・人気版権: twitter, zootopia
 ・人気artist: andy_234
 
 アフィリエイトの製品推薦では、人気版権・キャラクターの公式グッズまたはトレンドに関連するゲーム・書籍・グッズを推奨してください。

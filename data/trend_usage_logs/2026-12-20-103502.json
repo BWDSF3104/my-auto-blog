@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-12-20T10:35:02.680405+09:00",
+  "prompt_type": "kemono_story",
+  "data_file": "/home/runner/work/my-auto-blog/my-auto-blog/data/topics/latest.json",
+  "data_fetched_at": "2026-12-20T10:34:45.857397+09:00",
+  "global_ttl": {
+    "ttl_hours": 24,
+    "elapsed_hours": 0.0,
+    "expired": false
+  },
+  "per_source_ttl": {},
+  "auto_fetch": {
+    "triggered": false,
+    "success": true
+  },
+  "candidate_pool": {
+    "categories": [
+      "kemono"
+    ],
+    "total_raw": 36,
+    "after_score_filter": 36,
+    "after_rating_filter": 36,
+    "final_candidates": 2
+  },
+  "selected": [
+    {
+      "title": "'Good Day to You, How About a Game?' Anime's Teaser Unveils Cast, More Staff, 2027 Debut",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-12-19/good-day-to-you-how-about-a-game-anime-teaser-unveils-cast-more-staff-2027-debut/.245020",
+      "score": 0,
+      "category": "kemono",
+      "rating": "",
+      "description": ""
+    },
+    {
+      "title": "MyriaSands' Developers' Enthusiasm is Infectious",
+      "source": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/interview/2026-12-18/myriasands-developers-enthusiasm-is-infectious/.244986",
+      "score": 0,
+      "category": "kemono",
+      "rating": "",
+      "description": ""
+    }
+  ],
+  "affiliate_keywords": [
+    "Day You  How",
+    "MyriaSands  Developers  Enthus"
+  ],
+  "trend_source_urls": [
+    "https://www.animenewsnetwork.com/news/2026-12-19/good-day-to-you-how-about-a-game-anime-teaser-unveils-cast-more-staff-2027-debut/.245020",
+    "https://www.animenewsnetwork.com/interview/2026-12-18/myriasands-developers-enthusiasm-is-infectious/.244986"
+  ]
+}

@@ -1,5 +1,5 @@
 {
-  "scored_at": "2026-12-19T01:49:16.527271+00:00",
+  "scored_at": "2026-12-20T01:35:02.046888+00:00",
   "topics": [
     {
       "key": "https://github.com/LinKennt/LoFS-VN",
@@ -14,6 +14,81 @@
         "slice_of_life": 54,
         "mystery": 24,
         "historical": 10
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/pokemons-promise-of-lifelong-companions-faces-a-new-test/",
+      "title": "Pokemon’s Promise Of Lifelong Companions Faces A New Test",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 15,
+        "fantasy": 55,
+        "cyberpunk": 6,
+        "action": 37,
+        "slice_of_life": 30,
+        "mystery": 15,
+        "historical": 7
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
+      "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here’s The Next One",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 32,
+        "fantasy": 18,
+        "cyberpunk": 29,
+        "action": 45,
+        "slice_of_life": 26,
+        "mystery": 28,
+        "historical": 21
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/best-family-friendly-video-games/",
+      "title": "The 12 Best Family-Friendly Video Games Of 2026 To Play With Your Kids Or Siblings",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 9,
+        "fantasy": 13,
+        "cyberpunk": 9,
+        "action": 34,
+        "slice_of_life": 27,
+        "mystery": 20,
+        "historical": 16
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/top-10-new-board-games-of-2026/",
+      "title": "Top 10 New Board Games Of 2026",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 16,
+        "fantasy": 11,
+        "cyberpunk": 14,
+        "action": 25,
+        "slice_of_life": 29,
+        "mystery": 22,
+        "historical": 15
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/new-halo-movie-and-warcraft-tv-series-announced-by-skydance/",
+      "title": "New Halo Movie And Warcraft TV Series Announced By Skydance",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 34,
+        "fantasy": 40,
+        "cyberpunk": 20,
+        "action": 62,
+        "slice_of_life": 7,
+        "mystery": 10,
+        "historical": 31
       }
     },
     {
@@ -92,378 +167,318 @@
       }
     },
     {
-      "key": "https://www.gamespot.com/articles/the-best-co-op-games-of-2026-according-to-metacritic/",
-      "title": "The Best Co-Op Games Of 2026 According To Metacritic",
-      "source": "GameSpot RSS",
+      "key": "https://www.ign.com/articles/yakuza-studio-head-responds-after-stirring-controversy-by-saying-he-wouldnt-mind-if-female-rgg-fans-left",
+      "title": "Yakuza Studio Head Responds After Stirring Controversy by Saying He 'Wouldn't Mind' if Female RGG Fans Left",
+      "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 21,
-        "fantasy": 28,
-        "cyberpunk": 22,
-        "action": 61,
-        "slice_of_life": 26,
-        "mystery": 20,
-        "historical": 11
-      }
-    },
-    {
-      "key": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
-      "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here’s The Next One",
-      "source": "GameSpot RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 32,
-        "fantasy": 18,
-        "cyberpunk": 29,
-        "action": 45,
-        "slice_of_life": 26,
+        "sf": 15,
+        "fantasy": 6,
+        "cyberpunk": 32,
+        "action": 64,
+        "slice_of_life": 34,
         "mystery": 28,
-        "historical": 21
+        "historical": 29
       }
     },
     {
-      "key": "https://www.gamespot.com/articles/007-first-light-studio-embraces-ai-for-workflows-but-stresses-importance-of-humanity-in-making-games/",
-      "title": "007 First Light Studio Embraces AI For Workflows, But Stresses Importance Of “Humanity” In Making Games",
-      "source": "GameSpot RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 17,
-        "fantasy": 5,
-        "cyberpunk": 17,
-        "action": 16,
-        "slice_of_life": 16,
-        "mystery": 24,
-        "historical": 8
-      }
-    },
-    {
-      "key": "https://www.gamespot.com/articles/007-first-light-sequel-not-connected-at-all-to-new-robert-pattinson-james-bond-movie/",
-      "title": "007 First Light Sequel Not Connected At All To New Robert Pattinson James Bond Movie",
-      "source": "GameSpot RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 19,
-        "fantasy": 3,
-        "cyberpunk": 30,
-        "action": 56,
-        "slice_of_life": 8,
-        "mystery": 34,
-        "historical": 7
-      }
-    },
-    {
-      "key": "https://www.gamespot.com/articles/all-main-story-deaths-in-gta-6/",
-      "title": "All Main Story Deaths In GTA 6",
-      "source": "GameSpot RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 9,
-        "fantasy": 4,
-        "cyberpunk": 42,
-        "action": 78,
-        "slice_of_life": 16,
-        "mystery": 27,
-        "historical": 10
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/toshiba-g700-series-artvision-tvs-ready-to-remodel-your-living-room",
-      "title": "Toshiba’s G700 Series ArtVision TVs Are Ready to Remodel Your Living Room",
+      "key": "https://www.ign.com/articles/avengers-doomsday-stomps-spider-man-brand-new-days-record-for-biggest-opening-day-of-all-time-with-180-million",
+      "title": "Avengers: Doomsday Stomps Spider-Man: Brand New Day's Record for Biggest Opening Day of All Time With $180 Million",
       "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 4,
-        "fantasy": 2,
-        "cyberpunk": 7,
-        "action": 3,
-        "slice_of_life": 23,
-        "mystery": 3,
-        "historical": 3
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/endgame-how-the-fk-did-i-miss-that-samuel-l-jackson-doesnt-know-why-marvel-left-nick-fury-out-of-avengers-movies-like-doomsday-either",
-      "title": "'Endgame, How the F**k Did I Miss That?' — Samuel L. Jackson Doesn't Know Why Marvel Left Nick Fury Out of Avengers Movies Like Doomsday, Either",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 34,
-        "fantasy": 5,
-        "cyberpunk": 6,
-        "action": 36,
-        "slice_of_life": 8,
-        "mystery": 14,
-        "historical": 5
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/physical-media-sales-are-the-highest-theyve-been-in-years-amid-playstations-decision-to-kill-discs-in-2028",
-      "title": "Physical Media Sales Are the Highest They've Been in Years Amid PlayStation's Decision to Kill Discs in 2028",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 7,
-        "fantasy": 2,
-        "cyberpunk": 11,
-        "action": 7,
-        "slice_of_life": 17,
-        "mystery": 5,
-        "historical": 6
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/avengers-doomsday-and-our-biggest-burning-questions-and-answers",
-      "title": "Avengers: Doomsday and Our Biggest Burning Questions (and Answers)",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 37,
-        "fantasy": 14,
+        "sf": 44,
+        "fantasy": 15,
         "cyberpunk": 4,
-        "action": 72,
+        "action": 81,
         "slice_of_life": 6,
-        "mystery": 18,
+        "mystery": 9,
         "historical": 5
       }
     },
     {
-      "key": "https://www.ign.com/articles/china-reportedly-cancels-early-dune-part-3-showings-after-dalai-lama-mentioned-as-inspiration-by-costume-designer",
-      "title": "China Reportedly Cancels Early Dune: Part 3 Showings After Dalai Lama Mentioned as Inspiration by Costume Designer",
+      "key": "https://www.ign.com/articles/final-fantasys-matsuno-yoshida-cygames-okada-lost-order-interview",
+      "title": "'Think About It as a Season of TV,' Matsuno On Why Lost Order is a Live Service RPG | IGN Interview",
       "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 82,
-        "fantasy": 27,
-        "cyberpunk": 22,
-        "action": 29,
-        "slice_of_life": 6,
-        "mystery": 13,
-        "historical": 15
+        "sf": 36,
+        "fantasy": 42,
+        "cyberpunk": 28,
+        "action": 12,
+        "slice_of_life": 23,
+        "mystery": 32,
+        "historical": 24
       }
     },
     {
-      "key": "https://www.ign.com/articles/avengers-doomsday-post-credits-diy-theater-recreation",
-      "title": "Avengers: Doomsday Post-Credits Scene Hilariously Recreated by Theater Without Infinity Vision",
+      "key": "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
+      "title": "Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev",
       "source": "IGN RSS",
       "category": "kemono",
       "scores": {
         "sf": 18,
-        "fantasy": 9,
-        "cyberpunk": 5,
-        "action": 26,
-        "slice_of_life": 28,
-        "mystery": 7,
+        "fantasy": 28,
+        "cyberpunk": 12,
+        "action": 50,
+        "slice_of_life": 20,
+        "mystery": 13,
         "historical": 5
       }
     },
     {
-      "key": "https://www.ign.com/articles/score-this-hsa-eligible-osim-massage-chair-for-half-off",
-      "title": "Score This HSA-Eligible OSIM Massage Chair for Half Off",
+      "key": "https://www.ign.com/articles/resident-evil-veronica-is-capcoms-chance-to-turn-a-flawed-favorite-into-one-of-2027s-best-games",
+      "title": "Resident Evil Veronica Is Capcom’s Chance To Turn a Flawed Favorite Into One of 2027’s Best Games",
       "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 3,
-        "fantasy": 2,
-        "cyberpunk": 5,
-        "action": 3,
-        "slice_of_life": 29,
-        "mystery": 3,
-        "historical": 3
+        "sf": 8,
+        "fantasy": 7,
+        "cyberpunk": 16,
+        "action": 42,
+        "slice_of_life": 6,
+        "mystery": 49,
+        "historical": 8
       }
     },
     {
-      "key": "https://www.ign.com/articles/gta-games-in-order",
-      "title": "How to Play the Grand Theft Auto Games in Order",
+      "key": "https://www.ign.com/articles/naruto-creator-reveals-story-details-for-new-manga-promises-2027-release",
+      "title": "Naruto Creator Reveals Story Details for New Manga, Promises 2027 Release",
       "source": "IGN RSS",
       "category": "kemono",
       "scores": {
         "sf": 11,
-        "fantasy": 4,
-        "cyberpunk": 35,
-        "action": 70,
-        "slice_of_life": 11,
-        "mystery": 13,
-        "historical": 8
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/vampire-survivors-developer-poncle-suddenly-releases-vampire-party-for-free-on-steam",
-      "title": "Vampire Survivors Developer Poncle Suddenly Releases Vampire Party for Free on Steam",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 13,
-        "fantasy": 42,
-        "cyberpunk": 6,
-        "action": 54,
-        "slice_of_life": 9,
-        "mystery": 11,
-        "historical": 8
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/samsung-nintendo-switch-2-memory-card-deal-holiday-gift-idea-2026",
-      "title": "Not Sure What Game to Get For a Switch 2 Gamer? Gift a Memory Card Instead and Save 40% Off",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 19,
-        "fantasy": 62,
-        "cyberpunk": 11,
-        "action": 32,
-        "slice_of_life": 19,
-        "mystery": 16,
-        "historical": 16
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-18/north-american-anime-manga-releases-december-13-19/.244786",
-      "title": "North American Anime, Manga Releases, December 13-19",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 39,
-        "fantasy": 46,
-        "cyberpunk": 35,
-        "action": 52,
-        "slice_of_life": 41,
-        "mystery": 34,
-        "historical": 21
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-18/yen-press-licenses-the-heir-to-amagiri-exorcisms-the-level-999-villager-mr-mallow-blue-more-manga-/.244985",
-      "title": "Yen Press Licenses The Heir to Amagiri Exorcisms, The Level 999 Villager, Mr. Mallow Blue, More Manga/Novels",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 24,
-        "fantasy": 60,
-        "cyberpunk": 8,
-        "action": 43,
-        "slice_of_life": 30,
-        "mystery": 25,
-        "historical": 16
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-18/kocca-report-younger-korean-fans-most-wary-of-ai-in-animation/.244964",
-      "title": "KOCCA Report: Younger Korean Fans Most Wary of AI in Animation",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 25,
-        "fantasy": 12,
-        "cyberpunk": 22,
-        "action": 13,
-        "slice_of_life": 28,
-        "mystery": 12,
-        "historical": 8
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-18/welcome-to-demon-school-iruma-kun-irumafia-edition-tv-anime-promo-video-reveals-ending-theme-song/.244979",
-      "title": "Welcome to Demon School! Iruma-kun: IruMafia Edition TV Anime's Promo Video Reveals Ending Theme Song",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 14,
         "fantasy": 55,
         "cyberpunk": 4,
-        "action": 37,
-        "slice_of_life": 45,
-        "mystery": 18,
-        "historical": 6
+        "action": 67,
+        "slice_of_life": 17,
+        "mystery": 16,
+        "historical": 19
       }
     },
     {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-18/haruyoshi-aizawa-ushiyama-san-manga-ends-with-5th-volume-in-march-2027/.244960",
-      "title": "Haruyoshi Aizawa's Ushiyama-san Manga Ends With 5th Volume in March 2027",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 21,
-        "fantasy": 22,
-        "cyberpunk": 23,
-        "action": 33,
-        "slice_of_life": 64,
-        "mystery": 23,
-        "historical": 8
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-18/the-apothecary-diaries-season-3-anime-2nd-part-premieres-on-april-2/.244983",
-      "title": "The Apothecary Diaries Season 3 Anime's 2nd Part Premieres on April 2",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 6,
-        "fantasy": 21,
-        "cyberpunk": 1,
-        "action": 18,
-        "slice_of_life": 54,
-        "mystery": 42,
-        "historical": 85
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-18/its-just-business-webtoon-gets-live-action-tv-series/.244966",
-      "title": "It's Just Business Webtoon Gets Live-Action TV Series",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 10,
-        "fantasy": 9,
-        "cyberpunk": 15,
-        "action": 28,
-        "slice_of_life": 50,
-        "mystery": 26,
-        "historical": 10
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-18/tougen-anki-nikko-kegon-falls-arc-anime-2nd-part-premieres-in-april-2027/.244982",
-      "title": "Tougen Anki: Nikko Kegon Falls Arc Anime's 2nd Part Premieres in April 2027",
-      "source": "Anime News Network",
+      "key": "https://www.ign.com/articles/best-deals-for-december-19-2026",
+      "title": "The Best Deals Today: Modern Warfare 4, Ocarina of Time Remake, Silent Hill Townfall, and More",
+      "source": "IGN RSS",
       "category": "kemono",
       "scores": {
         "sf": 16,
-        "fantasy": 42,
-        "cyberpunk": 3,
-        "action": 39,
-        "slice_of_life": 33,
-        "mystery": 20,
+        "fantasy": 43,
+        "cyberpunk": 9,
+        "action": 72,
+        "slice_of_life": 11,
+        "mystery": 32,
+        "historical": 17
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/bioshock-creator-ken-levine-not-involved-with-remake-you-cant-really-be-involved-at-a-half-an-hour-level",
+      "title": "BioShock Creator Ken Levine Not Involved With Remake: \"You Can't Really Be Involved at [a] Half-an-Hour Level\"",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 41,
+        "fantasy": 5,
+        "cyberpunk": 46,
+        "action": 40,
+        "slice_of_life": 11,
+        "mystery": 34,
+        "historical": 8
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/until-dawn-2-first-impressions-of-sonys-choice-driven-horror-game-sequel-ign-preview",
+      "title": "Until Dawn 2: First Impressions of Sony's Choice-Driven Horror Game Sequel | IGN Preview",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 9,
+        "fantasy": 7,
+        "cyberpunk": 5,
+        "action": 17,
+        "slice_of_life": 11,
+        "mystery": 44,
+        "historical": 8
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/every-avengers-doomsday-character-ranked-by-usefulness",
+      "title": "Every Avengers: Doomsday Character Ranked By Usefulness",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 55,
+        "fantasy": 11,
+        "cyberpunk": 6,
+        "action": 67,
+        "slice_of_life": 6,
+        "mystery": 13,
+        "historical": 5
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-19/live-action-shirobako-film-casts-nogizaka46-idols/.245021",
+      "title": "Live-Action Shirobako Film Casts Nogizaka46 Idols",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 4,
+        "fantasy": 4,
+        "cyberpunk": 8,
+        "action": 15,
+        "slice_of_life": 63,
+        "mystery": 9,
+        "historical": 7
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-19/good-day-to-you-how-about-a-game-anime-teaser-unveils-cast-more-staff-2027-debut/.245020",
+      "title": "'Good Day to You, How About a Game?' Anime's Teaser Unveils Cast, More Staff, 2027 Debut",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 23,
+        "fantasy": 33,
+        "cyberpunk": 9,
+        "action": 41,
+        "slice_of_life": 53,
+        "mystery": 18,
+        "historical": 11
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-19/shueisha-games-streams-2nd-trailer-for-hoshin-engi-re-surrection-game/.245006",
+      "title": "Shueisha Games Streams 2nd Trailer for Hoshin Engi Re:surrection Game",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 36,
+        "fantasy": 48,
+        "cyberpunk": 19,
+        "action": 58,
+        "slice_of_life": 15,
+        "mystery": 19,
         "historical": 39
       }
     },
     {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-18/love-wifi-palace-webtoon-gets-live-action-film-adaptation/.244547",
-      "title": "Love WiFi-Palace Webtoon Gets Live-Action Film Adaptation",
+      "key": "https://www.animenewsnetwork.com/news/2026-12-19/rilakkuma-short-anime-gets-4th-season/.245002",
+      "title": "Rilakkuma Short Anime Gets 4th Season",
       "source": "Anime News Network",
       "category": "kemono",
       "scores": {
-        "sf": 22,
-        "fantasy": 38,
-        "cyberpunk": 32,
-        "action": 26,
-        "slice_of_life": 52,
-        "mystery": 25,
-        "historical": 8
+        "sf": 3,
+        "fantasy": 13,
+        "cyberpunk": 1,
+        "action": 5,
+        "slice_of_life": 76,
+        "mystery": 6,
+        "historical": 3
       }
     },
     {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-18/im-in-love-with-the-villainess-manga-ends-in-january/.244893",
-      "title": "I'm in Love with the Villainess Manga Ends in January",
+      "key": "https://www.animenewsnetwork.com/news/2026-12-19/masashi-kishimoto-naruto-shadow-rising-manga-debuts-in-2027-in-weekly-shonen-jump/.245003",
+      "title": "Masashi Kishimoto's Naruto Shadow Rising Manga Debuts in 2027 in Weekly Shonen Jump",
       "source": "Anime News Network",
       "category": "kemono",
       "scores": {
-        "sf": 8,
-        "fantasy": 46,
-        "cyberpunk": 2,
-        "action": 17,
-        "slice_of_life": 30,
+        "sf": 13,
+        "fantasy": 53,
+        "cyberpunk": 3,
+        "action": 75,
+        "slice_of_life": 14,
+        "mystery": 16,
+        "historical": 17
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-19/my-hero-academia-reveals-new-anime-film-with-original-story/.245005",
+      "title": "My Hero Academia Reveals New Anime Film With Original Story",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 12,
+        "fantasy": 33,
+        "cyberpunk": 5,
+        "action": 71,
+        "slice_of_life": 18,
+        "mystery": 13,
+        "historical": 5
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-19/sakamoto-days-season-2-anime-reveals-ending-song-in-new-trailer/.244999",
+      "title": "Sakamoto Days Season 2 Anime Reveals Ending Song in New Trailer",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 12,
+        "fantasy": 11,
+        "cyberpunk": 8,
+        "action": 81,
+        "slice_of_life": 26,
         "mystery": 18,
-        "historical": 24
+        "historical": 9
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-19/jujutsu-kaisen-rumble-survivaton-game-reveals-playable-characters-panda-aoi-todo/.244995",
+      "title": "Jujutsu Kaisen Rumble: Survivaton Game Reveals Playable Characters Panda, Aoi Todo",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 13,
+        "fantasy": 42,
+        "cyberpunk": 4,
+        "action": 68,
+        "slice_of_life": 10,
+        "mystery": 16,
+        "historical": 5
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-19/jujutsu-kaisen-season-4-the-culling-game-part-2-anime-reveals-more-cast-october-2027-debut-in-video/.245001",
+      "title": "Jujutsu Kaisen Season 4: The Culling Game Part 2 Anime Reveals More Cast, October 2027 Debut in Video",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 15,
+        "fantasy": 50,
+        "cyberpunk": 4,
+        "action": 76,
+        "slice_of_life": 9,
+        "mystery": 29,
+        "historical": 6
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-19/nue-exorcist-tv-anime-reveals-2-more-cast-members-in-teaser-trailer/.245000",
+      "title": "Nue's Exorcist TV Anime Reveals 2 More Cast Members in Teaser Trailer",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 16,
+        "fantasy": 32,
+        "cyberpunk": 8,
+        "action": 43,
+        "slice_of_life": 15,
+        "mystery": 32,
+        "historical": 11
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/interview/2026-12-18/myriasands-developers-enthusiasm-is-infectious/.244986",
+      "title": "MyriaSands' Developers' Enthusiasm is Infectious",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 40,
+        "fantasy": 26,
+        "cyberpunk": 31,
+        "action": 23,
+        "slice_of_life": 37,
+        "mystery": 17,
+        "historical": 11
       }
     },
     {
@@ -524,21 +539,6 @@
         "slice_of_life": 10,
         "mystery": 18,
         "historical": 53
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/interview/2026-11-27/pellek-from-posting-anime-covers-on-youtube-to-singing-skeleton-knight-openings/.244085",
-      "title": "PelleK: From Posting Anime Covers on YouTube, to Singing Skeleton Knight's Openings",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 8,
-        "fantasy": 18,
-        "cyberpunk": 3,
-        "action": 13,
-        "slice_of_life": 32,
-        "mystery": 6,
-        "historical": 5
       }
     },
     {
@@ -1366,6 +1366,6 @@
       }
     }
   ],
-  "api_calls": 30,
-  "cache_hits": 65
+  "api_calls": 26,
+  "cache_hits": 69
 }
