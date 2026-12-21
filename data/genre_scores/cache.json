@@ -38655,2294 +38655,6 @@
     "source": "e621",
     "timestamp": "2026-11-18T03:59:14.073533+00:00"
   },
-  "76c1cc217de193acf96740d0f01c59b77f8b5a7588552d102b421cf32660afd5": {
-    "input": "I Really Want To Like Stage Tour But…\nStage Tour is just an ok game that lacks the flair of its predecessor or the customization and community support of freeware games like Clone Hero.",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 6,
-      "fantasy": 3,
-      "cyberpunk": 7,
-      "action": 29,
-      "slice_of_life": 8,
-      "mystery": 6,
-      "historical": 5
-    },
-    "raw_scores": {
-      "sf": 0.2353,
-      "fantasy": 0.1299,
-      "cyberpunk": 0.2711,
-      "action": 1.1541,
-      "slice_of_life": 0.3352,
-      "mystery": 0.2461,
-      "historical": 0.2073
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.8658,
-        "1": 0.0821,
-        "2": 0.0225,
-        "3": 0.0103,
-        "4": 0.0193
-      },
-      "fantasy": {
-        "0": 0.9105,
-        "1": 0.0648,
-        "2": 0.0147,
-        "3": 0.0045,
-        "4": 0.0055
-      },
-      "cyberpunk": {
-        "0": 0.8208,
-        "1": 0.1133,
-        "2": 0.048,
-        "3": 0.0097,
-        "4": 0.0082
-      },
-      "action": {
-        "0": 0.3752,
-        "1": 0.2732,
-        "2": 0.2284,
-        "3": 0.0685,
-        "4": 0.0547
-      },
-      "slice_of_life": {
-        "0": 0.7224,
-        "1": 0.2311,
-        "2": 0.0389,
-        "3": 0.004,
-        "4": 0.0036
-      },
-      "mystery": {
-        "0": 0.7961,
-        "1": 0.1722,
-        "2": 0.0248,
-        "3": 0.0033,
-        "4": 0.0036
-      },
-      "historical": {
-        "0": 0.8314,
-        "1": 0.1397,
-        "2": 0.0225,
-        "3": 0.0029,
-        "4": 0.0035
-      }
-    },
-    "usage": {
-      "input_tokens": 1222,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "GameSpot RSS",
-    "timestamp": "2026-12-13T09:52:34.661949+00:00"
-  },
-  "7380d5b60d9ca2e9fdb7e3d8122b741ad52f98976272c4c1c963d490b87f4926": {
-    "input": "GTA 6 Is Just A Cozy Life Sim With Guns\nLike every previous entry in the franchise, Grand Theft Auto 6 has been marketed as a game that is largely about stealing cars, breaking the law, and outrunning the cops. So when I asked my boyfriend ",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 5,
-      "fantasy": 4,
-      "cyberpunk": 26,
-      "action": 72,
-      "slice_of_life": 28,
-      "mystery": 10,
-      "historical": 7
-    },
-    "raw_scores": {
-      "sf": 0.2164,
-      "fantasy": 0.1761,
-      "cyberpunk": 1.0569,
-      "action": 2.8786,
-      "slice_of_life": 1.1245,
-      "mystery": 0.4086,
-      "historical": 0.2718
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.8656,
-        "1": 0.0842,
-        "2": 0.0301,
-        "3": 0.0083,
-        "4": 0.0118
-      },
-      "fantasy": {
-        "0": 0.8742,
-        "1": 0.0904,
-        "2": 0.0264,
-        "3": 0.0032,
-        "4": 0.0058
-      },
-      "cyberpunk": {
-        "0": 0.3576,
-        "1": 0.3348,
-        "2": 0.2363,
-        "3": 0.0357,
-        "4": 0.0356
-      },
-      "action": {
-        "0": 0.0618,
-        "1": 0.0673,
-        "2": 0.1455,
-        "3": 0.3812,
-        "4": 0.3442
-      },
-      "slice_of_life": {
-        "0": 0.3556,
-        "1": 0.3008,
-        "2": 0.2522,
-        "3": 0.0465,
-        "4": 0.0449
-      },
-      "mystery": {
-        "0": 0.6724,
-        "1": 0.2573,
-        "2": 0.0632,
-        "3": 0.0034,
-        "4": 0.0037
-      },
-      "historical": {
-        "0": 0.7914,
-        "1": 0.157,
-        "2": 0.0446,
-        "3": 0.0025,
-        "4": 0.0045
-      }
-    },
-    "usage": {
-      "input_tokens": 1241,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "GameSpot RSS",
-    "timestamp": "2026-12-13T09:52:34.964357+00:00"
-  },
-  "f5a90f22325100568343d8731857c79c23fe030387631d876cb5071443bd81f7": {
-    "input": "The Chaotic Road Trip – Leonida Man: Chapter 2\nThe Leonida Man is back and he's taking a road trip. Join Jason as he makes his way across the state, and causes some chaos on the way.",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 18,
-      "fantasy": 15,
-      "cyberpunk": 5,
-      "action": 36,
-      "slice_of_life": 29,
-      "mystery": 13,
-      "historical": 5
-    },
-    "raw_scores": {
-      "sf": 0.7124,
-      "fantasy": 0.5823,
-      "cyberpunk": 0.2144,
-      "action": 1.4546,
-      "slice_of_life": 1.142,
-      "mystery": 0.5169,
-      "historical": 0.2172
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.5452,
-        "1": 0.2644,
-        "2": 0.1435,
-        "3": 0.0266,
-        "4": 0.0203
-      },
-      "fantasy": {
-        "0": 0.6406,
-        "1": 0.2038,
-        "2": 0.1095,
-        "3": 0.025,
-        "4": 0.0211
-      },
-      "cyberpunk": {
-        "0": 0.8428,
-        "1": 0.1179,
-        "2": 0.0277,
-        "3": 0.0053,
-        "4": 0.0063
-      },
-      "action": {
-        "0": 0.249,
-        "1": 0.303,
-        "2": 0.275,
-        "3": 0.0903,
-        "4": 0.0827
-      },
-      "slice_of_life": {
-        "0": 0.338,
-        "1": 0.3411,
-        "2": 0.2171,
-        "3": 0.0486,
-        "4": 0.0552
-      },
-      "mystery": {
-        "0": 0.5872,
-        "1": 0.3256,
-        "2": 0.0759,
-        "3": 0.0056,
-        "4": 0.0057
-      },
-      "historical": {
-        "0": 0.8175,
-        "1": 0.1609,
-        "2": 0.0132,
-        "3": 0.0037,
-        "4": 0.0047
-      }
-    },
-    "usage": {
-      "input_tokens": 1231,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "GameSpot RSS",
-    "timestamp": "2026-12-13T09:52:35.718121+00:00"
-  },
-  "f349ac0c9ebb6659e37e657513631ada1972779226548101f90c3d12bc1926cb": {
-    "input": "The Best PS5 Games Of 2026 According To Metacritic\nIt's the sixth year of the PS5 era, but 2026 was challenging for Sony. Amid global instability and rising component costs, the PS5 became more expensive than ever, but several big games helped the har",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 38,
-      "fantasy": 30,
-      "cyberpunk": 40,
-      "action": 64,
-      "slice_of_life": 29,
-      "mystery": 30,
-      "historical": 21
-    },
-    "raw_scores": {
-      "sf": 1.5367,
-      "fantasy": 1.2096,
-      "cyberpunk": 1.5849,
-      "action": 2.5599,
-      "slice_of_life": 1.1426,
-      "mystery": 1.1916,
-      "historical": 0.8568
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.284,
-        "1": 0.2528,
-        "2": 0.2395,
-        "3": 0.0899,
-        "4": 0.1338
-      },
-      "fantasy": {
-        "0": 0.4007,
-        "1": 0.2445,
-        "2": 0.1836,
-        "3": 0.0869,
-        "4": 0.0843
-      },
-      "cyberpunk": {
-        "0": 0.2735,
-        "1": 0.25,
-        "2": 0.233,
-        "3": 0.1053,
-        "4": 0.1382
-      },
-      "action": {
-        "0": 0.1082,
-        "1": 0.1037,
-        "2": 0.1924,
-        "3": 0.3115,
-        "4": 0.2842
-      },
-      "slice_of_life": {
-        "0": 0.3489,
-        "1": 0.3416,
-        "2": 0.1917,
-        "3": 0.0537,
-        "4": 0.0641
-      },
-      "mystery": {
-        "0": 0.3407,
-        "1": 0.3188,
-        "2": 0.2154,
-        "3": 0.0584,
-        "4": 0.0667
-      },
-      "historical": {
-        "0": 0.5057,
-        "1": 0.2717,
-        "2": 0.1335,
-        "3": 0.0384,
-        "4": 0.0507
-      }
-    },
-    "usage": {
-      "input_tokens": 1247,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "GameSpot RSS",
-    "timestamp": "2026-12-13T09:52:36.060333+00:00"
-  },
-  "bca5de6739845134db87899cef3e749fb74d4275ea7766ebad4915abd7c0ae88": {
-    "input": "Rock Band And Guitar Hero Successor Stage Tour Is Not The Smash-Hit We Were Hoping For\nAhead of its recent release, we got to go hands on with Stage Tour, the much-anticipated successor of sorts to the Guitar Hero and Rock Band franchises. Unfortunately, while there is a decent foundati",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 4,
-      "fantasy": 2,
-      "cyberpunk": 5,
-      "action": 18,
-      "slice_of_life": 7,
-      "mystery": 4,
-      "historical": 4
-    },
-    "raw_scores": {
-      "sf": 0.1759,
-      "fantasy": 0.0828,
-      "cyberpunk": 0.2111,
-      "action": 0.7344,
-      "slice_of_life": 0.2815,
-      "mystery": 0.1541,
-      "historical": 0.1625
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.9174,
-        "1": 0.0381,
-        "2": 0.0153,
-        "3": 0.0095,
-        "4": 0.0197
-      },
-      "fantasy": {
-        "0": 0.9504,
-        "1": 0.031,
-        "2": 0.0091,
-        "3": 0.0044,
-        "4": 0.0051
-      },
-      "cyberpunk": {
-        "0": 0.8726,
-        "1": 0.0725,
-        "2": 0.035,
-        "3": 0.0109,
-        "4": 0.009
-      },
-      "action": {
-        "0": 0.5574,
-        "1": 0.2446,
-        "2": 0.1334,
-        "3": 0.0355,
-        "4": 0.0291
-      },
-      "slice_of_life": {
-        "0": 0.788,
-        "1": 0.1605,
-        "2": 0.0391,
-        "3": 0.0068,
-        "4": 0.0056
-      },
-      "mystery": {
-        "0": 0.881,
-        "1": 0.0946,
-        "2": 0.0174,
-        "3": 0.0032,
-        "4": 0.0038
-      },
-      "historical": {
-        "0": 0.8734,
-        "1": 0.1002,
-        "2": 0.0203,
-        "3": 0.0026,
-        "4": 0.0035
-      }
-    },
-    "usage": {
-      "input_tokens": 1246,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "GameSpot RSS",
-    "timestamp": "2026-12-13T09:52:36.288158+00:00"
-  },
-  "d04e36922e569d67235c99400f7f33750b70ba802ba8574099a8a3cd69a9be45": {
-    "input": "All Hidden Bunker Locations In GTA 6\nThe state of Leonida, inspired by Florida in the United States, hides many secrets in Grand Theft Auto 6 . Some of these are located in long-forgotten facilities of a bygone era. Others are found in f",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 27,
-      "fantasy": 3,
-      "cyberpunk": 33,
-      "action": 71,
-      "slice_of_life": 13,
-      "mystery": 29,
-      "historical": 17
-    },
-    "raw_scores": {
-      "sf": 1.0801,
-      "fantasy": 0.1276,
-      "cyberpunk": 1.3175,
-      "action": 2.8328,
-      "slice_of_life": 0.5263,
-      "mystery": 1.1608,
-      "historical": 0.6784
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.4179,
-        "1": 0.258,
-        "2": 0.2137,
-        "3": 0.0468,
-        "4": 0.0636
-      },
-      "fantasy": {
-        "0": 0.9165,
-        "1": 0.0541,
-        "2": 0.0201,
-        "3": 0.0039,
-        "4": 0.0054
-      },
-      "cyberpunk": {
-        "0": 0.2914,
-        "1": 0.3096,
-        "2": 0.2627,
-        "3": 0.0627,
-        "4": 0.0736
-      },
-      "action": {
-        "0": 0.0721,
-        "1": 0.0719,
-        "2": 0.162,
-        "3": 0.3391,
-        "4": 0.3549
-      },
-      "slice_of_life": {
-        "0": 0.6153,
-        "1": 0.2691,
-        "2": 0.0985,
-        "3": 0.0083,
-        "4": 0.0088
-      },
-      "mystery": {
-        "0": 0.2785,
-        "1": 0.367,
-        "2": 0.298,
-        "3": 0.0282,
-        "4": 0.0283
-      },
-      "historical": {
-        "0": 0.5314,
-        "1": 0.2908,
-        "2": 0.1574,
-        "3": 0.0089,
-        "4": 0.0115
-      }
-    },
-    "usage": {
-      "input_tokens": 1240,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "GameSpot RSS",
-    "timestamp": "2026-12-13T09:52:36.512780+00:00"
-  },
-  "a4d654e476c2afcd7469d214a78a36f758d11b716435a1ec27f898984d0c027c": {
-    "input": "Where To Find All Space Debris For The GTA 6 Powdered Sugar Cheat\nThe world of Grand Theft Auto 6 is filled with dazzling lights, at least in major cities. Go out into the wilderness, and your environment might turn pitch black at night. That said, there’s something",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 36,
-      "fantasy": 6,
-      "cyberpunk": 43,
-      "action": 77,
-      "slice_of_life": 21,
-      "mystery": 20,
-      "historical": 7
-    },
-    "raw_scores": {
-      "sf": 1.4311,
-      "fantasy": 0.2277,
-      "cyberpunk": 1.7377,
-      "action": 3.062,
-      "slice_of_life": 0.851,
-      "mystery": 0.8165,
-      "historical": 0.2764
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.2491,
-        "1": 0.2743,
-        "2": 0.3386,
-        "3": 0.0723,
-        "4": 0.0657
-      },
-      "fantasy": {
-        "0": 0.8452,
-        "1": 0.0973,
-        "2": 0.0477,
-        "3": 0.004,
-        "4": 0.0058
-      },
-      "cyberpunk": {
-        "0": 0.1748,
-        "1": 0.2719,
-        "2": 0.3195,
-        "3": 0.1086,
-        "4": 0.1252
-      },
-      "action": {
-        "0": 0.0402,
-        "1": 0.0543,
-        "2": 0.1235,
-        "3": 0.367,
-        "4": 0.415
-      },
-      "slice_of_life": {
-        "0": 0.4435,
-        "1": 0.3317,
-        "2": 0.1782,
-        "3": 0.0235,
-        "4": 0.0231
-      },
-      "mystery": {
-        "0": 0.454,
-        "1": 0.3224,
-        "2": 0.1919,
-        "3": 0.0166,
-        "4": 0.0151
-      },
-      "historical": {
-        "0": 0.7982,
-        "1": 0.1428,
-        "2": 0.0495,
-        "3": 0.0033,
-        "4": 0.0062
-      }
-    },
-    "usage": {
-      "input_tokens": 1243,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "GameSpot RSS",
-    "timestamp": "2026-12-13T09:52:36.841898+00:00"
-  },
-  "24ff23b64ad43f0f3c1465fc1f75f0300ca672754d22ed0efa161fa606bf8d40": {
-    "input": "All Fences In GTA 6 And What To Sell Them\nAcross Leonida, certain NPCs will take whatever illegal goods you have, sell them, and immediately wire the cash from the sale into your BuckMe account. These NPCs are known as fences, and they're amo",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 24,
-      "fantasy": 4,
-      "cyberpunk": 42,
-      "action": 51,
-      "slice_of_life": 14,
-      "mystery": 13,
-      "historical": 8
-    },
-    "raw_scores": {
-      "sf": 0.9681,
-      "fantasy": 0.1667,
-      "cyberpunk": 1.6937,
-      "action": 2.031,
-      "slice_of_life": 0.5726,
-      "mystery": 0.5339,
-      "historical": 0.319
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.5196,
-        "1": 0.2102,
-        "2": 0.1298,
-        "3": 0.0633,
-        "4": 0.0771
-      },
-      "fantasy": {
-        "0": 0.8928,
-        "1": 0.0659,
-        "2": 0.0296,
-        "3": 0.0051,
-        "4": 0.0066
-      },
-      "cyberpunk": {
-        "0": 0.215,
-        "1": 0.2611,
-        "2": 0.2723,
-        "3": 0.1184,
-        "4": 0.1332
-      },
-      "action": {
-        "0": 0.1719,
-        "1": 0.2033,
-        "2": 0.2353,
-        "3": 0.2009,
-        "4": 0.1886
-      },
-      "slice_of_life": {
-        "0": 0.5914,
-        "1": 0.2768,
-        "2": 0.11,
-        "3": 0.0115,
-        "4": 0.0103
-      },
-      "mystery": {
-        "0": 0.6064,
-        "1": 0.2723,
-        "2": 0.1089,
-        "3": 0.0057,
-        "4": 0.0067
-      },
-      "historical": {
-        "0": 0.7677,
-        "1": 0.163,
-        "2": 0.0585,
-        "3": 0.0041,
-        "4": 0.0067
-      }
-    },
-    "usage": {
-      "input_tokens": 1239,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "GameSpot RSS",
-    "timestamp": "2026-12-13T09:52:37.081966+00:00"
-  },
-  "db3c833c40b011b97ab80b93690c1f8de0106cafd68cd0abc2c90e1bc84ebec6": {
-    "input": "Play It Now: Who Needs Bloodborne Remastered Now That There’s Bloodborne For Bisexuals\nI look around the cavernous prison cell with empty doll eyes, and I concede that I probably don't need a mythical 60fps Bloodborne patch anymore. The Prison of Husks demo that's now available ahead of",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 29,
-      "fantasy": 29,
-      "cyberpunk": 30,
-      "action": 55,
-      "slice_of_life": 9,
-      "mystery": 31,
-      "historical": 9
-    },
-    "raw_scores": {
-      "sf": 1.1604,
-      "fantasy": 1.171,
-      "cyberpunk": 1.1882,
-      "action": 2.2008,
-      "slice_of_life": 0.3482,
-      "mystery": 1.2257,
-      "historical": 0.3786
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.368,
-        "1": 0.2758,
-        "2": 0.2457,
-        "3": 0.0488,
-        "4": 0.0617
-      },
-      "fantasy": {
-        "0": 0.3503,
-        "1": 0.2917,
-        "2": 0.247,
-        "3": 0.0589,
-        "4": 0.0521
-      },
-      "cyberpunk": {
-        "0": 0.3452,
-        "1": 0.3063,
-        "2": 0.2278,
-        "3": 0.0564,
-        "4": 0.0643
-      },
-      "action": {
-        "0": 0.1547,
-        "1": 0.1568,
-        "2": 0.2425,
-        "3": 0.225,
-        "4": 0.221
-      },
-      "slice_of_life": {
-        "0": 0.7043,
-        "1": 0.2543,
-        "2": 0.0341,
-        "3": 0.0033,
-        "4": 0.004
-      },
-      "mystery": {
-        "0": 0.2875,
-        "1": 0.3342,
-        "2": 0.2881,
-        "3": 0.0457,
-        "4": 0.0445
-      },
-      "historical": {
-        "0": 0.7068,
-        "1": 0.2207,
-        "2": 0.0644,
-        "3": 0.0032,
-        "4": 0.0049
-      }
-    },
-    "usage": {
-      "input_tokens": 1250,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "GameSpot RSS",
-    "timestamp": "2026-12-13T09:52:37.350459+00:00"
-  },
-  "9e60f5e56a9eba5c1c676fb6344a0ab9ecac1dbe04c73bce3e66a9d940eaaf85": {
-    "input": "Joe Carnahan Says He Wrote a Version of Bad Boys 5 in Just 3.5 Weeks, Thanks to AI\nBad Boys for Life writer Joe Carnahan has said he wrote a version of Bad Boys 5 in just three and a half weeks – and he used AI as a \"research assistant\" to help him do it. The action movie screenwrit",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 14,
-      "fantasy": 2,
-      "cyberpunk": 13,
-      "action": 84,
-      "slice_of_life": 7,
-      "mystery": 15,
-      "historical": 5
-    },
-    "raw_scores": {
-      "sf": 0.5737,
-      "fantasy": 0.0965,
-      "cyberpunk": 0.501,
-      "action": 3.3709,
-      "slice_of_life": 0.2752,
-      "mystery": 0.6121,
-      "historical": 0.1943
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.639,
-        "1": 0.2176,
-        "2": 0.0959,
-        "3": 0.0258,
-        "4": 0.0217
-      },
-      "fantasy": {
-        "0": 0.9346,
-        "1": 0.0466,
-        "2": 0.0111,
-        "3": 0.0031,
-        "4": 0.0046
-      },
-      "cyberpunk": {
-        "0": 0.6622,
-        "1": 0.213,
-        "2": 0.0992,
-        "3": 0.0126,
-        "4": 0.013
-      },
-      "action": {
-        "0": 0.0211,
-        "1": 0.0223,
-        "2": 0.0352,
-        "3": 0.4076,
-        "4": 0.5138
-      },
-      "slice_of_life": {
-        "0": 0.766,
-        "1": 0.2036,
-        "2": 0.0235,
-        "3": 0.0031,
-        "4": 0.0038
-      },
-      "mystery": {
-        "0": 0.5339,
-        "1": 0.3447,
-        "2": 0.1056,
-        "3": 0.007,
-        "4": 0.0088
-      },
-      "historical": {
-        "0": 0.8352,
-        "1": 0.1435,
-        "2": 0.016,
-        "3": 0.0022,
-        "4": 0.0031
-      }
-    },
-    "usage": {
-      "input_tokens": 1259,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "IGN RSS",
-    "timestamp": "2026-12-13T09:52:37.638789+00:00"
-  },
-  "97709e06a4b4364711334b3aabe9cc882a805cd32006c4361bde9a105503fcba": {
-    "input": "James Cameron Fires Back Against Claims He Has 'Bad Blood' With Disney Following Skydance Deal\nJames Cameron has fired back against the claim that he has \"bad blood\" with Disney following the announcement of his new deal with Skydance. The Avatar franchise director took to X/Twitter to issue a ",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 65,
-      "fantasy": 12,
-      "cyberpunk": 23,
-      "action": 30,
-      "slice_of_life": 7,
-      "mystery": 6,
-      "historical": 20
-    },
-    "raw_scores": {
-      "sf": 2.5988,
-      "fantasy": 0.4644,
-      "cyberpunk": 0.9096,
-      "action": 1.2148,
-      "slice_of_life": 0.2958,
-      "mystery": 0.2246,
-      "historical": 0.7996
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.1406,
-        "1": 0.0909,
-        "2": 0.1338,
-        "3": 0.2984,
-        "4": 0.3363
-      },
-      "fantasy": {
-        "0": 0.7607,
-        "1": 0.096,
-        "2": 0.0896,
-        "3": 0.0256,
-        "4": 0.0281
-      },
-      "cyberpunk": {
-        "0": 0.5277,
-        "1": 0.1914,
-        "2": 0.1782,
-        "3": 0.0489,
-        "4": 0.0538
-      },
-      "action": {
-        "0": 0.3788,
-        "1": 0.2553,
-        "2": 0.2163,
-        "3": 0.0716,
-        "4": 0.078
-      },
-      "slice_of_life": {
-        "0": 0.7894,
-        "1": 0.1501,
-        "2": 0.045,
-        "3": 0.0063,
-        "4": 0.0092
-      },
-      "mystery": {
-        "0": 0.8258,
-        "1": 0.1381,
-        "2": 0.027,
-        "3": 0.0039,
-        "4": 0.0052
-      },
-      "historical": {
-        "0": 0.5679,
-        "1": 0.2104,
-        "2": 0.1241,
-        "3": 0.0494,
-        "4": 0.0482
-      }
-    },
-    "usage": {
-      "input_tokens": 1244,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "IGN RSS",
-    "timestamp": "2026-12-13T09:52:37.954856+00:00"
-  },
-  "f21ff2b7ed28dcd42eec61a1fa85a51865470fd2abda3e1afe6a4fb1f7b5e291": {
-    "input": "The Best Deals Today: Lego Batman: Legacy of the Dark Knight, Onimusha: Way of the Sword, and More\nA new weekend brings great new savings on games, anime, and more. Today, you can save big on Lego Batman: Legacy of the Dark Knight, AirPods Pro 3, Onimusha: Way of the Sword, Metaphor: ReFantazio, an",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 25,
-      "fantasy": 52,
-      "cyberpunk": 10,
-      "action": 59,
-      "slice_of_life": 14,
-      "mystery": 23,
-      "historical": 27
-    },
-    "raw_scores": {
-      "sf": 1.0052,
-      "fantasy": 2.0895,
-      "cyberpunk": 0.4111,
-      "action": 2.3473,
-      "slice_of_life": 0.5778,
-      "mystery": 0.9065,
-      "historical": 1.0971
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.4463,
-        "1": 0.2637,
-        "2": 0.1807,
-        "3": 0.057,
-        "4": 0.0523
-      },
-      "fantasy": {
-        "0": 0.1525,
-        "1": 0.1924,
-        "2": 0.2604,
-        "3": 0.2024,
-        "4": 0.1923
-      },
-      "cyberpunk": {
-        "0": 0.6968,
-        "1": 0.2185,
-        "2": 0.0695,
-        "3": 0.007,
-        "4": 0.0082
-      },
-      "action": {
-        "0": 0.1183,
-        "1": 0.1341,
-        "2": 0.2518,
-        "3": 0.2737,
-        "4": 0.2221
-      },
-      "slice_of_life": {
-        "0": 0.5478,
-        "1": 0.348,
-        "2": 0.0893,
-        "3": 0.0084,
-        "4": 0.0065
-      },
-      "mystery": {
-        "0": 0.3875,
-        "1": 0.3776,
-        "2": 0.1951,
-        "3": 0.0204,
-        "4": 0.0194
-      },
-      "historical": {
-        "0": 0.3661,
-        "1": 0.3308,
-        "2": 0.1972,
-        "3": 0.0515,
-        "4": 0.0544
-      }
-    },
-    "usage": {
-      "input_tokens": 1266,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "IGN RSS",
-    "timestamp": "2026-12-13T09:52:38.217763+00:00"
-  },
-  "87069ff81d0175be23e32f156b418007bd7856ae2d14f07524b2d0b6778cfed2": {
-    "input": "Charlie Cox Knows Marvel Could Recast Daredevil But Says 'It Doesn't Worry Me'\nCharlie Cox knows Marvel could recast Daredevil but said the idea of someone else playing the part \"doesn't worry me.\" The actor's future as Matt Murdock was (again) left a mystery when Disney announc",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 21,
-      "fantasy": 10,
-      "cyberpunk": 14,
-      "action": 50,
-      "slice_of_life": 17,
-      "mystery": 33,
-      "historical": 5
-    },
-    "raw_scores": {
-      "sf": 0.8408,
-      "fantasy": 0.4086,
-      "cyberpunk": 0.5677,
-      "action": 1.9846,
-      "slice_of_life": 0.6745,
-      "mystery": 1.3181,
-      "historical": 0.2041
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.4916,
-        "1": 0.2653,
-        "2": 0.1856,
-        "3": 0.0256,
-        "4": 0.0319
-      },
-      "fantasy": {
-        "0": 0.7492,
-        "1": 0.1322,
-        "2": 0.0934,
-        "3": 0.0112,
-        "4": 0.014
-      },
-      "cyberpunk": {
-        "0": 0.6625,
-        "1": 0.1734,
-        "2": 0.12,
-        "3": 0.022,
-        "4": 0.0221
-      },
-      "action": {
-        "0": 0.1882,
-        "1": 0.1958,
-        "2": 0.2364,
-        "3": 0.2024,
-        "4": 0.1772
-      },
-      "slice_of_life": {
-        "0": 0.5445,
-        "1": 0.2854,
-        "2": 0.1375,
-        "3": 0.0161,
-        "4": 0.0165
-      },
-      "mystery": {
-        "0": 0.2723,
-        "1": 0.3329,
-        "2": 0.2673,
-        "3": 0.0595,
-        "4": 0.068
-      },
-      "historical": {
-        "0": 0.8409,
-        "1": 0.1258,
-        "2": 0.026,
-        "3": 0.0029,
-        "4": 0.0044
-      }
-    },
-    "usage": {
-      "input_tokens": 1248,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "IGN RSS",
-    "timestamp": "2026-12-13T09:52:38.425996+00:00"
-  },
-  "1e4e744fabc580dd83ff234f263766f35d2a7d0916fc47d8fb88e08da7cef6c7": {
-    "input": "Al Leong, Martial Arts Movie Star From Die Hard and Lethal Weapon, Dead at 74\nMartial arts movie star Al Leong, known for appearances in classic '80s action movies like Die Hard and Lethal Weapon, has died at 74. The stuntman passed away in Burbank, California, due to complicat",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 6,
-      "fantasy": 2,
-      "cyberpunk": 5,
-      "action": 42,
-      "slice_of_life": 7,
-      "mystery": 7,
-      "historical": 6
-    },
-    "raw_scores": {
-      "sf": 0.2451,
-      "fantasy": 0.0963,
-      "cyberpunk": 0.181,
-      "action": 1.6941,
-      "slice_of_life": 0.2892,
-      "mystery": 0.2635,
-      "historical": 0.2394
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.86,
-        "1": 0.0791,
-        "2": 0.0336,
-        "3": 0.0104,
-        "4": 0.0169
-      },
-      "fantasy": {
-        "0": 0.9371,
-        "1": 0.0433,
-        "2": 0.0108,
-        "3": 0.0039,
-        "4": 0.0049
-      },
-      "cyberpunk": {
-        "0": 0.8809,
-        "1": 0.0775,
-        "2": 0.0283,
-        "3": 0.0065,
-        "4": 0.0068
-      },
-      "action": {
-        "0": 0.2598,
-        "1": 0.2464,
-        "2": 0.2137,
-        "3": 0.1002,
-        "4": 0.1799
-      },
-      "slice_of_life": {
-        "0": 0.7725,
-        "1": 0.183,
-        "2": 0.0331,
-        "3": 0.0055,
-        "4": 0.0059
-      },
-      "mystery": {
-        "0": 0.7993,
-        "1": 0.1538,
-        "2": 0.037,
-        "3": 0.004,
-        "4": 0.0059
-      },
-      "historical": {
-        "0": 0.8084,
-        "1": 0.1565,
-        "2": 0.0272,
-        "3": 0.0032,
-        "4": 0.0047
-      }
-    },
-    "usage": {
-      "input_tokens": 1258,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "IGN RSS",
-    "timestamp": "2026-12-13T09:52:38.680887+00:00"
-  },
-  "3049ef39a927b5bc4e058ec2016c4521b8f3343e8441765170f77d49feb9bc57": {
-    "input": "The Cosmere RPG: Mistborn Expansion Review\nThe world of Scadrial, home of Brandon Sanderson’s Mistborn series, holds an especially special place in my heart among all that takes place in the expanse known as the Cosmere . It was with Mistborn:",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 50,
-      "fantasy": 83,
-      "cyberpunk": 6,
-      "action": 37,
-      "slice_of_life": 16,
-      "mystery": 37,
-      "historical": 15
-    },
-    "raw_scores": {
-      "sf": 1.9812,
-      "fantasy": 3.3201,
-      "cyberpunk": 0.2325,
-      "action": 1.467,
-      "slice_of_life": 0.6226,
-      "mystery": 1.471,
-      "historical": 0.6
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.1754,
-        "1": 0.2059,
-        "2": 0.2709,
-        "3": 0.1578,
-        "4": 0.19
-      },
-      "fantasy": {
-        "0": 0.0261,
-        "1": 0.027,
-        "2": 0.048,
-        "3": 0.3983,
-        "4": 0.5006
-      },
-      "cyberpunk": {
-        "0": 0.8437,
-        "1": 0.0949,
-        "2": 0.0521,
-        "3": 0.0039,
-        "4": 0.0054
-      },
-      "action": {
-        "0": 0.2075,
-        "1": 0.3131,
-        "2": 0.3462,
-        "3": 0.0714,
-        "4": 0.0618
-      },
-      "slice_of_life": {
-        "0": 0.5372,
-        "1": 0.3193,
-        "2": 0.1329,
-        "3": 0.0049,
-        "4": 0.0057
-      },
-      "mystery": {
-        "0": 0.1841,
-        "1": 0.3473,
-        "2": 0.3444,
-        "3": 0.0618,
-        "4": 0.0624
-      },
-      "historical": {
-        "0": 0.6,
-        "1": 0.2499,
-        "2": 0.117,
-        "3": 0.0162,
-        "4": 0.0169
-      }
-    },
-    "usage": {
-      "input_tokens": 1240,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "IGN RSS",
-    "timestamp": "2026-12-13T09:52:38.913433+00:00"
-  },
-  "69860b5a520bec4d794491093bcd06510bd58150a08fb37bc1d4e9c9aace1b6c": {
-    "input": "'Was That in the Books?' Is Exactly the Question HBO's Harry Potter Wants You Asking\nWhen the original Harry Potter movies debuted in theaters starting more than two decades ago, condensing an entire novel into just a few hours meant a lot of characters, smaller moments, and fan-favor",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 11,
-      "fantasy": 83,
-      "cyberpunk": 2,
-      "action": 19,
-      "slice_of_life": 23,
-      "mystery": 17,
-      "historical": 10
-    },
-    "raw_scores": {
-      "sf": 0.4578,
-      "fantasy": 3.3259,
-      "cyberpunk": 0.0652,
-      "action": 0.7553,
-      "slice_of_life": 0.9305,
-      "mystery": 0.686,
-      "historical": 0.4105
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.7497,
-        "1": 0.1139,
-        "2": 0.0925,
-        "3": 0.0168,
-        "4": 0.0271
-      },
-      "fantasy": {
-        "0": 0.0271,
-        "1": 0.027,
-        "2": 0.0476,
-        "3": 0.3894,
-        "4": 0.5089
-      },
-      "cyberpunk": {
-        "0": 0.9547,
-        "1": 0.0336,
-        "2": 0.0064,
-        "3": 0.0024,
-        "4": 0.0029
-      },
-      "action": {
-        "0": 0.4687,
-        "1": 0.3384,
-        "2": 0.1714,
-        "3": 0.0119,
-        "4": 0.0096
-      },
-      "slice_of_life": {
-        "0": 0.3698,
-        "1": 0.3823,
-        "2": 0.213,
-        "3": 0.0174,
-        "4": 0.0175
-      },
-      "mystery": {
-        "0": 0.4979,
-        "1": 0.3443,
-        "2": 0.1401,
-        "3": 0.0091,
-        "4": 0.0086
-      },
-      "historical": {
-        "0": 0.701,
-        "1": 0.2084,
-        "2": 0.077,
-        "3": 0.0063,
-        "4": 0.0073
-      }
-    },
-    "usage": {
-      "input_tokens": 1242,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "IGN RSS",
-    "timestamp": "2026-12-13T09:52:39.177816+00:00"
-  },
-  "8fb2cc144de4023f58448ce9f76de510bcfb5daccd44bc4ffe9d8eb41dddf16c": {
-    "input": "IGN Community Awards 2026\nAnother year has come to pass in the world of games, movies, and TV, and what a year it has been for things to fall head over heels for. At the start of the year... heck, even the years leading up to ",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 44,
-      "fantasy": 19,
-      "cyberpunk": 23,
-      "action": 29,
-      "slice_of_life": 29,
-      "mystery": 25,
-      "historical": 13
-    },
-    "raw_scores": {
-      "sf": 1.7724,
-      "fantasy": 0.7484,
-      "cyberpunk": 0.9344,
-      "action": 1.1563,
-      "slice_of_life": 1.1466,
-      "mystery": 1.0085,
-      "historical": 0.5165
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.2644,
-        "1": 0.184,
-        "2": 0.2251,
-        "3": 0.1678,
-        "4": 0.1587
-      },
-      "fantasy": {
-        "0": 0.5771,
-        "1": 0.2156,
-        "2": 0.128,
-        "3": 0.0404,
-        "4": 0.0389
-      },
-      "cyberpunk": {
-        "0": 0.5066,
-        "1": 0.2151,
-        "2": 0.1719,
-        "3": 0.0502,
-        "4": 0.0562
-      },
-      "action": {
-        "0": 0.3657,
-        "1": 0.3002,
-        "2": 0.2085,
-        "3": 0.0634,
-        "4": 0.0622
-      },
-      "slice_of_life": {
-        "0": 0.3765,
-        "1": 0.3,
-        "2": 0.1898,
-        "3": 0.0678,
-        "4": 0.0659
-      },
-      "mystery": {
-        "0": 0.4085,
-        "1": 0.3112,
-        "2": 0.1893,
-        "3": 0.0452,
-        "4": 0.0458
-      },
-      "historical": {
-        "0": 0.6808,
-        "1": 0.1889,
-        "2": 0.0867,
-        "3": 0.0203,
-        "4": 0.0233
-      }
-    },
-    "usage": {
-      "input_tokens": 1242,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "IGN RSS",
-    "timestamp": "2026-12-13T09:52:39.411646+00:00"
-  },
-  "365adca8ccf4e8d19cd2c396d74eef1f29d5fc1cc743138a55b6112292b4efac": {
-    "input": "GTA 6 Is Nothing Like GTA 5 – and I Love It for That\nThis is an opinion piece from writer Tim Brinkhof. IGN's opinion columns represent the personal viewpoints of the writer, drawing on their own experiences and research to explore the exciting world of",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 9,
-      "fantasy": 4,
-      "cyberpunk": 28,
-      "action": 42,
-      "slice_of_life": 17,
-      "mystery": 10,
-      "historical": 8
-    },
-    "raw_scores": {
-      "sf": 0.3441,
-      "fantasy": 0.1738,
-      "cyberpunk": 1.105,
-      "action": 1.6805,
-      "slice_of_life": 0.6993,
-      "mystery": 0.4042,
-      "historical": 0.3082
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.7919,
-        "1": 0.1186,
-        "2": 0.0603,
-        "3": 0.012,
-        "4": 0.0172
-      },
-      "fantasy": {
-        "0": 0.8851,
-        "1": 0.0734,
-        "2": 0.03,
-        "3": 0.0056,
-        "4": 0.0059
-      },
-      "cyberpunk": {
-        "0": 0.3756,
-        "1": 0.2954,
-        "2": 0.2302,
-        "3": 0.0459,
-        "4": 0.0529
-      },
-      "action": {
-        "0": 0.2366,
-        "1": 0.2417,
-        "2": 0.268,
-        "3": 0.1119,
-        "4": 0.1418
-      },
-      "slice_of_life": {
-        "0": 0.5359,
-        "1": 0.2783,
-        "2": 0.1531,
-        "3": 0.0162,
-        "4": 0.0165
-      },
-      "mystery": {
-        "0": 0.6993,
-        "1": 0.2111,
-        "2": 0.0802,
-        "3": 0.0048,
-        "4": 0.0046
-      },
-      "historical": {
-        "0": 0.7742,
-        "1": 0.1574,
-        "2": 0.0595,
-        "3": 0.0038,
-        "4": 0.0051
-      }
-    },
-    "usage": {
-      "input_tokens": 1239,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "IGN RSS",
-    "timestamp": "2026-12-13T09:52:39.659320+00:00"
-  },
-  "022eb7da1452ca00790c0bdc06ae3fda846f308b74a246c4e8264277ac96dd86": {
-    "input": "A Girl & Her Guard Dog Manga Resumes on January 13",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 9,
-      "fantasy": 10,
-      "cyberpunk": 5,
-      "action": 40,
-      "slice_of_life": 53,
-      "mystery": 31,
-      "historical": 13
-    },
-    "raw_scores": {
-      "sf": 0.363,
-      "fantasy": 0.4134,
-      "cyberpunk": 0.1838,
-      "action": 1.5869,
-      "slice_of_life": 2.1011,
-      "mystery": 1.2522,
-      "historical": 0.5059
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.7695,
-        "1": 0.1425,
-        "2": 0.0587,
-        "3": 0.0139,
-        "4": 0.0154
-      },
-      "fantasy": {
-        "0": 0.7246,
-        "1": 0.1813,
-        "2": 0.0638,
-        "3": 0.0167,
-        "4": 0.0136
-      },
-      "cyberpunk": {
-        "0": 0.8714,
-        "1": 0.092,
-        "2": 0.024,
-        "3": 0.0065,
-        "4": 0.0061
-      },
-      "action": {
-        "0": 0.2258,
-        "1": 0.2871,
-        "2": 0.2673,
-        "3": 0.1141,
-        "4": 0.1057
-      },
-      "slice_of_life": {
-        "0": 0.1658,
-        "1": 0.1894,
-        "2": 0.2327,
-        "3": 0.2022,
-        "4": 0.2099
-      },
-      "mystery": {
-        "0": 0.3006,
-        "1": 0.347,
-        "2": 0.2187,
-        "3": 0.0669,
-        "4": 0.0668
-      },
-      "historical": {
-        "0": 0.651,
-        "1": 0.2421,
-        "2": 0.0745,
-        "3": 0.0147,
-        "4": 0.0177
-      }
-    },
-    "usage": {
-      "input_tokens": 1198,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "Anime News Network",
-    "timestamp": "2026-12-13T09:52:39.892703+00:00"
-  },
-  "7afb6640976f1e763ee4a3df5f8b21f6e98df603db2ff67e24652a4cadc9367b": {
-    "input": "Isshiki-san Wants to Know About Love Anime Reveals Ending Theme Artist, January 7 Debut",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 14,
-      "fantasy": 25,
-      "cyberpunk": 8,
-      "action": 29,
-      "slice_of_life": 56,
-      "mystery": 17,
-      "historical": 7
-    },
-    "raw_scores": {
-      "sf": 0.5569,
-      "fantasy": 1.0151,
-      "cyberpunk": 0.3155,
-      "action": 1.15,
-      "slice_of_life": 2.2566,
-      "mystery": 0.6638,
-      "historical": 0.2733
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.6643,
-        "1": 0.1902,
-        "2": 0.095,
-        "3": 0.0254,
-        "4": 0.0251
-      },
-      "fantasy": {
-        "0": 0.415,
-        "1": 0.3057,
-        "2": 0.1765,
-        "3": 0.0549,
-        "4": 0.0479
-      },
-      "cyberpunk": {
-        "0": 0.7784,
-        "1": 0.1526,
-        "2": 0.0519,
-        "3": 0.0094,
-        "4": 0.0077
-      },
-      "action": {
-        "0": 0.3376,
-        "1": 0.3371,
-        "2": 0.2157,
-        "3": 0.057,
-        "4": 0.0526
-      },
-      "slice_of_life": {
-        "0": 0.1606,
-        "1": 0.1538,
-        "2": 0.2053,
-        "3": 0.229,
-        "4": 0.2513
-      },
-      "mystery": {
-        "0": 0.525,
-        "1": 0.331,
-        "2": 0.1139,
-        "3": 0.0155,
-        "4": 0.0146
-      },
-      "historical": {
-        "0": 0.772,
-        "1": 0.1951,
-        "2": 0.0251,
-        "3": 0.0032,
-        "4": 0.0046
-      }
-    },
-    "usage": {
-      "input_tokens": 1205,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "Anime News Network",
-    "timestamp": "2026-12-13T09:52:40.112854+00:00"
-  },
-  "1a7c96b82f3c438ff66a14c7f658166e98ec4fa4df5aca513364d909b62e96ca": {
-    "input": "Matsurika Kanriden TV Anime Reveals More Cast, January 5 Debut in 2nd Main Promo Video",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 37,
-      "fantasy": 41,
-      "cyberpunk": 28,
-      "action": 42,
-      "slice_of_life": 39,
-      "mystery": 28,
-      "historical": 14
-    },
-    "raw_scores": {
-      "sf": 1.48,
-      "fantasy": 1.6476,
-      "cyberpunk": 1.1139,
-      "action": 1.6891,
-      "slice_of_life": 1.545,
-      "mystery": 1.1399,
-      "historical": 0.5701
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.2502,
-        "1": 0.2927,
-        "2": 0.2786,
-        "3": 0.0841,
-        "4": 0.0944
-      },
-      "fantasy": {
-        "0": 0.2276,
-        "1": 0.2743,
-        "2": 0.251,
-        "3": 0.1172,
-        "4": 0.1299
-      },
-      "cyberpunk": {
-        "0": 0.3824,
-        "1": 0.3047,
-        "2": 0.1941,
-        "3": 0.0544,
-        "4": 0.0644
-      },
-      "action": {
-        "0": 0.2045,
-        "1": 0.2741,
-        "2": 0.2681,
-        "3": 0.1344,
-        "4": 0.1189
-      },
-      "slice_of_life": {
-        "0": 0.2409,
-        "1": 0.2977,
-        "2": 0.2454,
-        "3": 0.1075,
-        "4": 0.1085
-      },
-      "mystery": {
-        "0": 0.3261,
-        "1": 0.359,
-        "2": 0.2133,
-        "3": 0.0519,
-        "4": 0.0497
-      },
-      "historical": {
-        "0": 0.5989,
-        "1": 0.2807,
-        "2": 0.0887,
-        "3": 0.0148,
-        "4": 0.0169
-      }
-    },
-    "usage": {
-      "input_tokens": 1210,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "Anime News Network",
-    "timestamp": "2026-12-13T09:52:40.403818+00:00"
-  },
-  "fd6cd54f91ab3670cae456cf24a20ef21dff073277279ed36ac7e81c16ec6aba": {
-    "input": "Avocado House Imprint Licenses Caring for a Corpse, Laplace's Movement, 2 More Novels",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 26,
-      "fantasy": 8,
-      "cyberpunk": 25,
-      "action": 16,
-      "slice_of_life": 32,
-      "mystery": 48,
-      "historical": 10
-    },
-    "raw_scores": {
-      "sf": 1.0212,
-      "fantasy": 0.3345,
-      "cyberpunk": 1.0024,
-      "action": 0.6331,
-      "slice_of_life": 1.2933,
-      "mystery": 1.9003,
-      "historical": 0.3893
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.4208,
-        "1": 0.272,
-        "2": 0.2173,
-        "3": 0.045,
-        "4": 0.0449
-      },
-      "fantasy": {
-        "0": 0.7693,
-        "1": 0.1568,
-        "2": 0.0538,
-        "3": 0.0102,
-        "4": 0.0099
-      },
-      "cyberpunk": {
-        "0": 0.4176,
-        "1": 0.3168,
-        "2": 0.1661,
-        "3": 0.0446,
-        "4": 0.0549
-      },
-      "action": {
-        "0": 0.5422,
-        "1": 0.3207,
-        "2": 0.1116,
-        "3": 0.0129,
-        "4": 0.0126
-      },
-      "slice_of_life": {
-        "0": 0.2874,
-        "1": 0.3502,
-        "2": 0.221,
-        "3": 0.0644,
-        "4": 0.077
-      },
-      "mystery": {
-        "0": 0.19,
-        "1": 0.2273,
-        "2": 0.2522,
-        "3": 0.1535,
-        "4": 0.177
-      },
-      "historical": {
-        "0": 0.6942,
-        "1": 0.2427,
-        "2": 0.0503,
-        "3": 0.0053,
-        "4": 0.0075
-      }
-    },
-    "usage": {
-      "input_tokens": 1208,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "Anime News Network",
-    "timestamp": "2026-12-13T09:52:40.731343+00:00"
-  },
-  "42cf6e8676fe459527a8d6c3fa09ad1e07194931930eba959c2d09dd00c9a7bf": {
-    "input": "Titan Manga Replaces Its Initial Five Star Stories Run With Retranslated Edition Next Fall",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 49,
-      "fantasy": 18,
-      "cyberpunk": 28,
-      "action": 55,
-      "slice_of_life": 14,
-      "mystery": 17,
-      "historical": 19
-    },
-    "raw_scores": {
-      "sf": 1.9706,
-      "fantasy": 0.7387,
-      "cyberpunk": 1.1178,
-      "action": 2.2074,
-      "slice_of_life": 0.5518,
-      "mystery": 0.6812,
-      "historical": 0.7551
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.1927,
-        "1": 0.1948,
-        "2": 0.26,
-        "3": 0.1544,
-        "4": 0.1981
-      },
-      "fantasy": {
-        "0": 0.5306,
-        "1": 0.2753,
-        "2": 0.1441,
-        "3": 0.0249,
-        "4": 0.0251
-      },
-      "cyberpunk": {
-        "0": 0.3797,
-        "1": 0.3041,
-        "2": 0.2019,
-        "3": 0.0474,
-        "4": 0.0669
-      },
-      "action": {
-        "0": 0.1435,
-        "1": 0.1639,
-        "2": 0.2602,
-        "3": 0.2066,
-        "4": 0.2258
-      },
-      "slice_of_life": {
-        "0": 0.5745,
-        "1": 0.3207,
-        "2": 0.0902,
-        "3": 0.0075,
-        "4": 0.0071
-      },
-      "mystery": {
-        "0": 0.5008,
-        "1": 0.3477,
-        "2": 0.1308,
-        "3": 0.0108,
-        "4": 0.0099
-      },
-      "historical": {
-        "0": 0.5278,
-        "1": 0.2789,
-        "2": 0.1335,
-        "3": 0.0299,
-        "4": 0.0299
-      }
-    },
-    "usage": {
-      "input_tokens": 1201,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "Anime News Network",
-    "timestamp": "2026-12-13T09:52:40.961423+00:00"
-  },
-  "107926c616bba1ceaac983bc8b4136abfa665502af1ce43f26924fd1d473f208": {
-    "input": "Girl Meets Rock! Manga Gets TV Anime in July 2027",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 20,
-      "fantasy": 22,
-      "cyberpunk": 10,
-      "action": 32,
-      "slice_of_life": 57,
-      "mystery": 19,
-      "historical": 9
-    },
-    "raw_scores": {
-      "sf": 0.8154,
-      "fantasy": 0.8724,
-      "cyberpunk": 0.3972,
-      "action": 1.2662,
-      "slice_of_life": 2.2857,
-      "mystery": 0.7772,
-      "historical": 0.3767
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.488,
-        "1": 0.2794,
-        "2": 0.1828,
-        "3": 0.0287,
-        "4": 0.0211
-      },
-      "fantasy": {
-        "0": 0.4532,
-        "1": 0.3125,
-        "2": 0.171,
-        "3": 0.0354,
-        "4": 0.0279
-      },
-      "cyberpunk": {
-        "0": 0.7194,
-        "1": 0.1884,
-        "2": 0.0759,
-        "3": 0.0083,
-        "4": 0.008
-      },
-      "action": {
-        "0": 0.2876,
-        "1": 0.3434,
-        "2": 0.2433,
-        "3": 0.0667,
-        "4": 0.059
-      },
-      "slice_of_life": {
-        "0": 0.1515,
-        "1": 0.1615,
-        "2": 0.1986,
-        "3": 0.2268,
-        "4": 0.2616
-      },
-      "mystery": {
-        "0": 0.4616,
-        "1": 0.356,
-        "2": 0.144,
-        "3": 0.0203,
-        "4": 0.0181
-      },
-      "historical": {
-        "0": 0.7053,
-        "1": 0.2315,
-        "2": 0.0514,
-        "3": 0.0048,
-        "4": 0.007
-      }
-    },
-    "usage": {
-      "input_tokens": 1200,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "Anime News Network",
-    "timestamp": "2026-12-13T09:52:41.189995+00:00"
-  },
-  "ca2cd811907cb231ad72be984b19fa68b912e94054e2e39ecd5abfe237759f4c": {
-    "input": "PelleK: From Posting Anime Covers on YouTube, to Singing Skeleton Knight's Openings",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 8,
-      "fantasy": 18,
-      "cyberpunk": 3,
-      "action": 13,
-      "slice_of_life": 32,
-      "mystery": 6,
-      "historical": 5
-    },
-    "raw_scores": {
-      "sf": 0.3204,
-      "fantasy": 0.7301,
-      "cyberpunk": 0.1165,
-      "action": 0.5047,
-      "slice_of_life": 1.2749,
-      "mystery": 0.2587,
-      "historical": 0.2166
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.796,
-        "1": 0.123,
-        "2": 0.0565,
-        "3": 0.0136,
-        "4": 0.0109
-      },
-      "fantasy": {
-        "0": 0.5521,
-        "1": 0.2529,
-        "2": 0.1354,
-        "3": 0.032,
-        "4": 0.0276
-      },
-      "cyberpunk": {
-        "0": 0.9226,
-        "1": 0.0529,
-        "2": 0.0148,
-        "3": 0.0047,
-        "4": 0.005
-      },
-      "action": {
-        "0": 0.6561,
-        "1": 0.2225,
-        "2": 0.0934,
-        "3": 0.0164,
-        "4": 0.0116
-      },
-      "slice_of_life": {
-        "0": 0.3201,
-        "1": 0.3282,
-        "2": 0.1885,
-        "3": 0.083,
-        "4": 0.0802
-      },
-      "mystery": {
-        "0": 0.7883,
-        "1": 0.1787,
-        "2": 0.024,
-        "3": 0.0042,
-        "4": 0.0048
-      },
-      "historical": {
-        "0": 0.8312,
-        "1": 0.1348,
-        "2": 0.0252,
-        "3": 0.0037,
-        "4": 0.0051
-      }
-    },
-    "usage": {
-      "input_tokens": 1203,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "Anime News Network",
-    "timestamp": "2026-12-13T09:52:41.491042+00:00"
-  },
-  "89b224428d8cbe5b52012549c6a037f8208a37162a47a584e206ec468a79106a": {
-    "input": "Hikaru Nakamura's Black Night Parade Manga Gets TV Anime in 2027\n      Kazuki Ura, Yuichi Nakamura star in comedy about Santa for naughty kids from Liden Films",
-    "genres": [
-      "action",
-      "cyberpunk",
-      "fantasy",
-      "historical",
-      "mystery",
-      "sf",
-      "slice_of_life"
-    ],
-    "scores": {
-      "sf": 16,
-      "fantasy": 43,
-      "cyberpunk": 5,
-      "action": 16,
-      "slice_of_life": 34,
-      "mystery": 16,
-      "historical": 7
-    },
-    "raw_scores": {
-      "sf": 0.6439,
-      "fantasy": 1.7239,
-      "cyberpunk": 0.2108,
-      "action": 0.6497,
-      "slice_of_life": 1.3784,
-      "mystery": 0.6416,
-      "historical": 0.2661
-    },
-    "probabilities": {
-      "sf": {
-        "0": 0.5915,
-        "1": 0.2342,
-        "2": 0.1324,
-        "3": 0.0226,
-        "4": 0.0193
-      },
-      "fantasy": {
-        "0": 0.2141,
-        "1": 0.2453,
-        "2": 0.2783,
-        "3": 0.1271,
-        "4": 0.1352
-      },
-      "cyberpunk": {
-        "0": 0.8513,
-        "1": 0.1031,
-        "2": 0.0348,
-        "3": 0.005,
-        "4": 0.0058
-      },
-      "action": {
-        "0": 0.535,
-        "1": 0.3158,
-        "2": 0.124,
-        "3": 0.0148,
-        "4": 0.0104
-      },
-      "slice_of_life": {
-        "0": 0.273,
-        "1": 0.3286,
-        "2": 0.2299,
-        "3": 0.0841,
-        "4": 0.0844
-      },
-      "mystery": {
-        "0": 0.5403,
-        "1": 0.3206,
-        "2": 0.1106,
-        "3": 0.014,
-        "4": 0.0145
-      },
-      "historical": {
-        "0": 0.7822,
-        "1": 0.1818,
-        "2": 0.0281,
-        "3": 0.0032,
-        "4": 0.0047
-      }
-    },
-    "usage": {
-      "input_tokens": 1226,
-      "output_tokens": 0
-    },
-    "model": "@cf/cloudflare/clef-flash",
-    "source": "Anime News Network",
-    "timestamp": "2026-12-13T09:52:41.735732+00:00"
-  },
   "7837b1c24bac8fa90a4a6b981fb2697e0fe871585b27bc64e3edb0eb8738131b": {
     "input": "LinKennt/LoFS-VN: Visual Novel dedicated and made by the participants of the discord server \" Library of Fluffy(Furry) Stories\"",
     "genres": [
@@ -61446,5 +59158,1941 @@
     "model": "@cf/cloudflare/clef-flash",
     "source": "Anime News Network",
     "timestamp": "2026-12-20T01:35:01.527358+00:00"
+  },
+  "450e78fe7174ca7c09b508faa2ff1f3a0b91ec6c0e41e98c2e312045ecbcfd77": {
+    "input": "Hellraiser: Revival Features The Most Interesting LBGT Representation Of 2026\nThis story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Earlier this year, Saber Interactive and Boss Team Games release",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 20,
+      "fantasy": 27,
+      "cyberpunk": 37,
+      "action": 50,
+      "slice_of_life": 12,
+      "mystery": 36,
+      "historical": 7
+    },
+    "raw_scores": {
+      "sf": 0.7898,
+      "fantasy": 1.0833,
+      "cyberpunk": 1.4682,
+      "action": 1.9848,
+      "slice_of_life": 0.4833,
+      "mystery": 1.4473,
+      "historical": 0.2983
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.5207,
+        "1": 0.2527,
+        "2": 0.1671,
+        "3": 0.035,
+        "4": 0.0245
+      },
+      "fantasy": {
+        "0": 0.3955,
+        "1": 0.2693,
+        "2": 0.2376,
+        "3": 0.0515,
+        "4": 0.0461
+      },
+      "cyberpunk": {
+        "0": 0.2788,
+        "1": 0.2661,
+        "2": 0.2604,
+        "3": 0.0975,
+        "4": 0.0972
+      },
+      "action": {
+        "0": 0.1748,
+        "1": 0.1931,
+        "2": 0.2706,
+        "3": 0.1954,
+        "4": 0.1661
+      },
+      "slice_of_life": {
+        "0": 0.616,
+        "1": 0.2976,
+        "2": 0.0775,
+        "3": 0.0049,
+        "4": 0.004
+      },
+      "mystery": {
+        "0": 0.2526,
+        "1": 0.3018,
+        "2": 0.2768,
+        "3": 0.0833,
+        "4": 0.0855
+      },
+      "historical": {
+        "0": 0.7615,
+        "1": 0.19,
+        "2": 0.0413,
+        "3": 0.0031,
+        "4": 0.0041
+      }
+    },
+    "usage": {
+      "input_tokens": 1249,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "GameSpot RSS",
+    "timestamp": "2026-12-21T01:44:16.907899+00:00"
+  },
+  "41d5786d468941b5ac8ee7f695f7f817596e5947778188808e74e822d2dfb45e": {
+    "input": "Control Resonant Raises The Bar On Open Worlds Going Underground\nThis story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Spoilers for Control Resonant, Elden Ring, The Legend of Zelda: ",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 37,
+      "fantasy": 35,
+      "cyberpunk": 27,
+      "action": 62,
+      "slice_of_life": 10,
+      "mystery": 43,
+      "historical": 8
+    },
+    "raw_scores": {
+      "sf": 1.4674,
+      "fantasy": 1.4192,
+      "cyberpunk": 1.089,
+      "action": 2.4818,
+      "slice_of_life": 0.4193,
+      "mystery": 1.7153,
+      "historical": 0.328
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.229,
+        "1": 0.2902,
+        "2": 0.3316,
+        "3": 0.0826,
+        "4": 0.0666
+      },
+      "fantasy": {
+        "0": 0.2373,
+        "1": 0.3039,
+        "2": 0.3238,
+        "3": 0.0724,
+        "4": 0.0626
+      },
+      "cyberpunk": {
+        "0": 0.356,
+        "1": 0.3255,
+        "2": 0.2345,
+        "3": 0.0416,
+        "4": 0.0424
+      },
+      "action": {
+        "0": 0.0998,
+        "1": 0.1118,
+        "2": 0.243,
+        "3": 0.2974,
+        "4": 0.248
+      },
+      "slice_of_life": {
+        "0": 0.6484,
+        "1": 0.292,
+        "2": 0.0542,
+        "3": 0.0028,
+        "4": 0.0026
+      },
+      "mystery": {
+        "0": 0.1674,
+        "1": 0.2585,
+        "2": 0.3634,
+        "3": 0.1126,
+        "4": 0.0981
+      },
+      "historical": {
+        "0": 0.7378,
+        "1": 0.2062,
+        "2": 0.0496,
+        "3": 0.0029,
+        "4": 0.0035
+      }
+    },
+    "usage": {
+      "input_tokens": 1249,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "GameSpot RSS",
+    "timestamp": "2026-12-21T01:44:17.198319+00:00"
+  },
+  "f289509d5ac6d7cd415781e83685af0d610bab8315e1516df03e988a6c93b425": {
+    "input": "Avengers: Doomsday's Russo Brothers Would Contradict Each Other While Directing, Stars Say\nAvengers: Doomsday directors Joe and Anthony Russo would sometimes contradict each other while giving instructions to the actors, according to a few veteran Marvel stars. If you're wondering what it's",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 60,
+      "fantasy": 14,
+      "cyberpunk": 6,
+      "action": 73,
+      "slice_of_life": 7,
+      "mystery": 13,
+      "historical": 6
+    },
+    "raw_scores": {
+      "sf": 2.3942,
+      "fantasy": 0.5784,
+      "cyberpunk": 0.2457,
+      "action": 2.9153,
+      "slice_of_life": 0.2718,
+      "mystery": 0.507,
+      "historical": 0.2453
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.1542,
+        "1": 0.1237,
+        "2": 0.1783,
+        "3": 0.2614,
+        "4": 0.2824
+      },
+      "fantasy": {
+        "0": 0.6512,
+        "1": 0.1732,
+        "2": 0.1401,
+        "3": 0.0168,
+        "4": 0.0187
+      },
+      "cyberpunk": {
+        "0": 0.8335,
+        "1": 0.1043,
+        "2": 0.0511,
+        "3": 0.0051,
+        "4": 0.006
+      },
+      "action": {
+        "0": 0.061,
+        "1": 0.0705,
+        "2": 0.1419,
+        "3": 0.3454,
+        "4": 0.3812
+      },
+      "slice_of_life": {
+        "0": 0.7787,
+        "1": 0.1834,
+        "2": 0.0297,
+        "3": 0.0036,
+        "4": 0.0046
+      },
+      "mystery": {
+        "0": 0.6181,
+        "1": 0.2782,
+        "2": 0.0896,
+        "3": 0.0068,
+        "4": 0.0073
+      },
+      "historical": {
+        "0": 0.8154,
+        "1": 0.1398,
+        "2": 0.035,
+        "3": 0.0039,
+        "4": 0.0059
+      }
+    },
+    "usage": {
+      "input_tokens": 1244,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "IGN RSS",
+    "timestamp": "2026-12-21T01:44:17.589982+00:00"
+  },
+  "1f4a42ac649602b8c30d18e95325766150668298b4ec1b3c328f6e9e89e651d9": {
+    "input": "The Best Deals Today: Metroid Prime 4, Hyrule Warriors: Age of Imprisonment, Control Resonant, and More\nA new weekend brings great new savings on games, anime, and more. Today, you can save big on Metroid Prime 4: Beyond, Hyrule Warriors: Age of Imprisonment, Lego Batman: Legacy of the Dark Knight, AirP",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 34,
+      "fantasy": 46,
+      "cyberpunk": 25,
+      "action": 59,
+      "slice_of_life": 10,
+      "mystery": 21,
+      "historical": 13
+    },
+    "raw_scores": {
+      "sf": 1.3786,
+      "fantasy": 1.8415,
+      "cyberpunk": 1.0012,
+      "action": 2.3654,
+      "slice_of_life": 0.405,
+      "mystery": 0.828,
+      "historical": 0.5164
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.2657,
+        "1": 0.3048,
+        "2": 0.2888,
+        "3": 0.0666,
+        "4": 0.0741
+      },
+      "fantasy": {
+        "0": 0.1771,
+        "1": 0.2301,
+        "2": 0.3045,
+        "3": 0.1507,
+        "4": 0.1376
+      },
+      "cyberpunk": {
+        "0": 0.411,
+        "1": 0.298,
+        "2": 0.2105,
+        "3": 0.0396,
+        "4": 0.0409
+      },
+      "action": {
+        "0": 0.1205,
+        "1": 0.1259,
+        "2": 0.2461,
+        "3": 0.2827,
+        "4": 0.2248
+      },
+      "slice_of_life": {
+        "0": 0.6562,
+        "1": 0.2939,
+        "2": 0.0422,
+        "3": 0.004,
+        "4": 0.0037
+      },
+      "mystery": {
+        "0": 0.4485,
+        "1": 0.334,
+        "2": 0.177,
+        "3": 0.022,
+        "4": 0.0185
+      },
+      "historical": {
+        "0": 0.6304,
+        "1": 0.2564,
+        "2": 0.0911,
+        "3": 0.0107,
+        "4": 0.0114
+      }
+    },
+    "usage": {
+      "input_tokens": 1264,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "IGN RSS",
+    "timestamp": "2026-12-21T01:44:17.880681+00:00"
+  },
+  "2f19cc454d0f12ae9e397f9f49d5b203d86e46894e79d8ef439a3307d6c8e32d": {
+    "input": "Denis Villeneuve Says 'I Don't Judge Filmmakers Who Are Using AI,' Confirms None Was Used in Dune: Part 3\nAlthough director Denis Villeneuve didn't use AI to help make Dune: Part 3 , he doesn't \"judge filmmakers who are using AI\" for their movies – just as long as it doesn't replace \"human creativity.\" Th",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 66,
+      "fantasy": 22,
+      "cyberpunk": 26,
+      "action": 36,
+      "slice_of_life": 7,
+      "mystery": 13,
+      "historical": 34
+    },
+    "raw_scores": {
+      "sf": 2.6396,
+      "fantasy": 0.8931,
+      "cyberpunk": 1.0576,
+      "action": 1.4216,
+      "slice_of_life": 0.2868,
+      "mystery": 0.52,
+      "historical": 1.3446
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.098,
+        "1": 0.0933,
+        "2": 0.194,
+        "3": 0.3005,
+        "4": 0.3142
+      },
+      "fantasy": {
+        "0": 0.4623,
+        "1": 0.2743,
+        "2": 0.2024,
+        "3": 0.03,
+        "4": 0.031
+      },
+      "cyberpunk": {
+        "0": 0.375,
+        "1": 0.3087,
+        "2": 0.2407,
+        "3": 0.035,
+        "4": 0.0406
+      },
+      "action": {
+        "0": 0.1961,
+        "1": 0.3137,
+        "2": 0.4039,
+        "3": 0.0453,
+        "4": 0.041
+      },
+      "slice_of_life": {
+        "0": 0.756,
+        "1": 0.2105,
+        "2": 0.0274,
+        "3": 0.0029,
+        "4": 0.0032
+      },
+      "mystery": {
+        "0": 0.6057,
+        "1": 0.2877,
+        "2": 0.0941,
+        "3": 0.0059,
+        "4": 0.0066
+      },
+      "historical": {
+        "0": 0.3222,
+        "1": 0.2511,
+        "2": 0.2645,
+        "3": 0.0844,
+        "4": 0.0778
+      }
+    },
+    "usage": {
+      "input_tokens": 1261,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "IGN RSS",
+    "timestamp": "2026-12-21T01:44:18.147728+00:00"
+  },
+  "02ae98f7c411b8e213f1d91163ed364d48f1453080c6e3a0e8dd6725efc88c7c": {
+    "input": "Kevin Feige Admits the MCU's Interconnectivity Is 'Our Gift and Our Curse' Amid 'Homework' Criticisms\nMarvel Cinematic Universe figurehead Kevin Feige has admitted that, after almost 20 years of movies, the interconnectivity of the MCU is both \"our gift and our curse.\" Avengers: Doomsday , for better ",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 55,
+      "fantasy": 16,
+      "cyberpunk": 7,
+      "action": 80,
+      "slice_of_life": 7,
+      "mystery": 14,
+      "historical": 6
+    },
+    "raw_scores": {
+      "sf": 2.1904,
+      "fantasy": 0.6296,
+      "cyberpunk": 0.2793,
+      "action": 3.2031,
+      "slice_of_life": 0.2907,
+      "mystery": 0.572,
+      "historical": 0.2492
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.1374,
+        "1": 0.1694,
+        "2": 0.2845,
+        "3": 0.1828,
+        "4": 0.2259
+      },
+      "fantasy": {
+        "0": 0.6049,
+        "1": 0.2026,
+        "2": 0.1637,
+        "3": 0.0157,
+        "4": 0.0131
+      },
+      "cyberpunk": {
+        "0": 0.8058,
+        "1": 0.125,
+        "2": 0.0587,
+        "3": 0.005,
+        "4": 0.0055
+      },
+      "action": {
+        "0": 0.0252,
+        "1": 0.0373,
+        "2": 0.0948,
+        "3": 0.3947,
+        "4": 0.448
+      },
+      "slice_of_life": {
+        "0": 0.7641,
+        "1": 0.1931,
+        "2": 0.0352,
+        "3": 0.0032,
+        "4": 0.0044
+      },
+      "mystery": {
+        "0": 0.5629,
+        "1": 0.3177,
+        "2": 0.1093,
+        "3": 0.0047,
+        "4": 0.0054
+      },
+      "historical": {
+        "0": 0.8125,
+        "1": 0.1376,
+        "2": 0.0425,
+        "3": 0.0029,
+        "4": 0.0045
+      }
+    },
+    "usage": {
+      "input_tokens": 1259,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "IGN RSS",
+    "timestamp": "2026-12-21T01:44:18.448753+00:00"
+  },
+  "660b318dc30714c0e51bb2206e4c5298905b20eee9c7e64ec478ec0593d7f9c4": {
+    "input": "You Might See the PS6 and Xbox Helix in 2027, but You’ll Absolutely Hate the Price\nIn so many ways, 2026 was a nightmare for gaming hardware , pretty much across the board. And while there’s likely going to be some cool shit arriving in 2027, it’s important to remember that a lot of",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 11,
+      "fantasy": 2,
+      "cyberpunk": 13,
+      "action": 8,
+      "slice_of_life": 13,
+      "mystery": 6,
+      "historical": 5
+    },
+    "raw_scores": {
+      "sf": 0.4562,
+      "fantasy": 0.0851,
+      "cyberpunk": 0.5241,
+      "action": 0.302,
+      "slice_of_life": 0.5209,
+      "mystery": 0.2313,
+      "historical": 0.181
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.7027,
+        "1": 0.1876,
+        "2": 0.0781,
+        "3": 0.014,
+        "4": 0.0176
+      },
+      "fantasy": {
+        "0": 0.9417,
+        "1": 0.0418,
+        "2": 0.0101,
+        "3": 0.0026,
+        "4": 0.0038
+      },
+      "cyberpunk": {
+        "0": 0.6632,
+        "1": 0.2021,
+        "2": 0.1001,
+        "3": 0.0165,
+        "4": 0.0181
+      },
+      "action": {
+        "0": 0.7654,
+        "1": 0.1833,
+        "2": 0.0406,
+        "3": 0.0052,
+        "4": 0.0055
+      },
+      "slice_of_life": {
+        "0": 0.6276,
+        "1": 0.2665,
+        "2": 0.0775,
+        "3": 0.0142,
+        "4": 0.0142
+      },
+      "mystery": {
+        "0": 0.8066,
+        "1": 0.1673,
+        "2": 0.0183,
+        "3": 0.0037,
+        "4": 0.0041
+      },
+      "historical": {
+        "0": 0.8579,
+        "1": 0.116,
+        "2": 0.018,
+        "3": 0.0034,
+        "4": 0.0047
+      }
+    },
+    "usage": {
+      "input_tokens": 1260,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "IGN RSS",
+    "timestamp": "2026-12-21T01:44:18.786317+00:00"
+  },
+  "2a3646af3cbf76f0b6bcd4f57473d0df98c00ef4e847ff899c390384a5225fca": {
+    "input": "Avengers: Doomsday Defies Negative Reviews With Biggest Opening Weekend in Domestic Box Office History at $365 Million\nAvengers: Doomsday defied the negative reviews by bringing in the biggest opening weekend in domestic box office history with an estimated $365 million. With 4,020 North American theaters pulling a $5",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 49,
+      "fantasy": 16,
+      "cyberpunk": 5,
+      "action": 78,
+      "slice_of_life": 5,
+      "mystery": 9,
+      "historical": 6
+    },
+    "raw_scores": {
+      "sf": 1.9765,
+      "fantasy": 0.6533,
+      "cyberpunk": 0.1845,
+      "action": 3.1372,
+      "slice_of_life": 0.1856,
+      "mystery": 0.3753,
+      "historical": 0.2484
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.172,
+        "1": 0.1984,
+        "2": 0.2912,
+        "3": 0.1577,
+        "4": 0.1807
+      },
+      "fantasy": {
+        "0": 0.5866,
+        "1": 0.2237,
+        "2": 0.1548,
+        "3": 0.0196,
+        "4": 0.0153
+      },
+      "cyberpunk": {
+        "0": 0.8699,
+        "1": 0.0866,
+        "2": 0.0363,
+        "3": 0.0033,
+        "4": 0.0039
+      },
+      "action": {
+        "0": 0.0374,
+        "1": 0.0463,
+        "2": 0.1009,
+        "3": 0.3726,
+        "4": 0.4428
+      },
+      "slice_of_life": {
+        "0": 0.8472,
+        "1": 0.1326,
+        "2": 0.0123,
+        "3": 0.0032,
+        "4": 0.0047
+      },
+      "mystery": {
+        "0": 0.6921,
+        "1": 0.2533,
+        "2": 0.0462,
+        "3": 0.0038,
+        "4": 0.0046
+      },
+      "historical": {
+        "0": 0.8099,
+        "1": 0.1478,
+        "2": 0.0324,
+        "3": 0.0038,
+        "4": 0.0061
+      }
+    },
+    "usage": {
+      "input_tokens": 1256,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "IGN RSS",
+    "timestamp": "2026-12-21T01:44:19.115747+00:00"
+  },
+  "5cd3c4b5ee8e1e1d9959ccbf24777a5731311c0e321902f8610bd6250483f8d7": {
+    "input": "'We Don't All Want to F**king Die' — Timothée Chalamet Closes SNL Gig by Calling for AI Guardrails\nDune: Part 3 star Timothée Chalamet closed his latest SNL host appearance by calling on people in power to put guardrails on AI \"because we don't all want to f**king die.\" The actor, who has spent the",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 35,
+      "fantasy": 10,
+      "cyberpunk": 31,
+      "action": 20,
+      "slice_of_life": 17,
+      "mystery": 7,
+      "historical": 8
+    },
+    "raw_scores": {
+      "sf": 1.406,
+      "fantasy": 0.4057,
+      "cyberpunk": 1.2441,
+      "action": 0.8014,
+      "slice_of_life": 0.6924,
+      "mystery": 0.2952,
+      "historical": 0.3204
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.3618,
+        "1": 0.2224,
+        "2": 0.1904,
+        "3": 0.0988,
+        "4": 0.1266
+      },
+      "fantasy": {
+        "0": 0.803,
+        "1": 0.0779,
+        "2": 0.0615,
+        "3": 0.0254,
+        "4": 0.0322
+      },
+      "cyberpunk": {
+        "0": 0.3294,
+        "1": 0.287,
+        "2": 0.2603,
+        "3": 0.0566,
+        "4": 0.0667
+      },
+      "action": {
+        "0": 0.5205,
+        "1": 0.2538,
+        "2": 0.1622,
+        "3": 0.0309,
+        "4": 0.0326
+      },
+      "slice_of_life": {
+        "0": 0.5275,
+        "1": 0.3142,
+        "2": 0.1164,
+        "3": 0.0221,
+        "4": 0.0198
+      },
+      "mystery": {
+        "0": 0.7685,
+        "1": 0.1861,
+        "2": 0.034,
+        "3": 0.0044,
+        "4": 0.007
+      },
+      "historical": {
+        "0": 0.7826,
+        "1": 0.1486,
+        "2": 0.0488,
+        "3": 0.0057,
+        "4": 0.0143
+      }
+    },
+    "usage": {
+      "input_tokens": 1266,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "IGN RSS",
+    "timestamp": "2026-12-21T01:44:19.473961+00:00"
+  },
+  "c0c11da331daab4270df331ce936dd5563f00c2a572d0006725355ef205c398f": {
+    "input": "GTA 6 Has \"Given a Spark to the Whole Industry,\" Says BioShock and Judas Creator Ken Levine\nLegendary game designer Ken Levine (BioShock, BioShock Infinite, System Shock 2) works for Take-Two Interactive, parent company of Rockstar Games. And so when I caught up with him following the debut ",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 20,
+      "fantasy": 5,
+      "cyberpunk": 45,
+      "action": 63,
+      "slice_of_life": 8,
+      "mystery": 21,
+      "historical": 10
+    },
+    "raw_scores": {
+      "sf": 0.8013,
+      "fantasy": 0.2097,
+      "cyberpunk": 1.8131,
+      "action": 2.5352,
+      "slice_of_life": 0.3235,
+      "mystery": 0.8372,
+      "historical": 0.3885
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.5366,
+        "1": 0.2397,
+        "2": 0.1482,
+        "3": 0.0366,
+        "4": 0.0389
+      },
+      "fantasy": {
+        "0": 0.8653,
+        "1": 0.0839,
+        "2": 0.0351,
+        "3": 0.007,
+        "4": 0.0087
+      },
+      "cyberpunk": {
+        "0": 0.1929,
+        "1": 0.2333,
+        "2": 0.2911,
+        "3": 0.133,
+        "4": 0.1497
+      },
+      "action": {
+        "0": 0.1121,
+        "1": 0.1231,
+        "2": 0.1788,
+        "3": 0.2895,
+        "4": 0.2965
+      },
+      "slice_of_life": {
+        "0": 0.7504,
+        "1": 0.1888,
+        "2": 0.052,
+        "3": 0.0043,
+        "4": 0.0045
+      },
+      "mystery": {
+        "0": 0.4515,
+        "1": 0.3128,
+        "2": 0.2,
+        "3": 0.0184,
+        "4": 0.0173
+      },
+      "historical": {
+        "0": 0.7158,
+        "1": 0.1985,
+        "2": 0.074,
+        "3": 0.0047,
+        "4": 0.007
+      }
+    },
+    "usage": {
+      "input_tokens": 1252,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "IGN RSS",
+    "timestamp": "2026-12-21T01:44:19.722948+00:00"
+  },
+  "0a15148234558ed3bd4c2de0a3aa9ce4dfbf82454cbd322e26064bfcb264739a": {
+    "input": "Avengers: Secret Wars - Why Battleworld Will Be Marvel's Greatest Weapon and Its Biggest Missed Opportunity\nWarning: This article contains full spoilers for Avengers: Doomsday ! As if we needed further proof in 2026 that the Marvel Cinematic Universe can still be the box office-busting juggernaut it once wa",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 48,
+      "fantasy": 21,
+      "cyberpunk": 7,
+      "action": 69,
+      "slice_of_life": 7,
+      "mystery": 12,
+      "historical": 6
+    },
+    "raw_scores": {
+      "sf": 1.9392,
+      "fantasy": 0.8534,
+      "cyberpunk": 0.269,
+      "action": 2.7618,
+      "slice_of_life": 0.2646,
+      "mystery": 0.4844,
+      "historical": 0.249
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.1816,
+        "1": 0.1897,
+        "2": 0.3139,
+        "3": 0.1377,
+        "4": 0.1771
+      },
+      "fantasy": {
+        "0": 0.4761,
+        "1": 0.2634,
+        "2": 0.2133,
+        "3": 0.0253,
+        "4": 0.0219
+      },
+      "cyberpunk": {
+        "0": 0.8105,
+        "1": 0.1254,
+        "2": 0.0542,
+        "3": 0.0046,
+        "4": 0.0053
+      },
+      "action": {
+        "0": 0.0787,
+        "1": 0.0754,
+        "2": 0.1798,
+        "3": 0.3374,
+        "4": 0.3287
+      },
+      "slice_of_life": {
+        "0": 0.779,
+        "1": 0.1884,
+        "2": 0.0255,
+        "3": 0.0031,
+        "4": 0.004
+      },
+      "mystery": {
+        "0": 0.6222,
+        "1": 0.2865,
+        "2": 0.0813,
+        "3": 0.0047,
+        "4": 0.0053
+      },
+      "historical": {
+        "0": 0.806,
+        "1": 0.1517,
+        "2": 0.0342,
+        "3": 0.0034,
+        "4": 0.0047
+      }
+    },
+    "usage": {
+      "input_tokens": 1251,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "IGN RSS",
+    "timestamp": "2026-12-21T01:44:19.938857+00:00"
+  },
+  "4c0e230b5a9aae88c0636f711d542294191066ecaac30e5dc9e30affc88b511e": {
+    "input": "Riftbound Team Will Adjust Power Costs In Second Year, and There's a Current Card Example\nAs expected, Riot’s League of Legends TCG, Riftbound, will see changes in card design using lessons from its first year. Unit power cost-to-strength ratio and Legend balancing are just two examples of",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 12,
+      "fantasy": 36,
+      "cyberpunk": 4,
+      "action": 14,
+      "slice_of_life": 9,
+      "mystery": 8,
+      "historical": 8
+    },
+    "raw_scores": {
+      "sf": 0.4768,
+      "fantasy": 1.4254,
+      "cyberpunk": 0.1794,
+      "action": 0.5666,
+      "slice_of_life": 0.3433,
+      "mystery": 0.3022,
+      "historical": 0.3336
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.722,
+        "1": 0.1606,
+        "2": 0.0648,
+        "3": 0.0239,
+        "4": 0.0287
+      },
+      "fantasy": {
+        "0": 0.3157,
+        "1": 0.2446,
+        "2": 0.2391,
+        "3": 0.0999,
+        "4": 0.1007
+      },
+      "cyberpunk": {
+        "0": 0.8812,
+        "1": 0.0762,
+        "2": 0.0303,
+        "3": 0.0065,
+        "4": 0.0058
+      },
+      "action": {
+        "0": 0.645,
+        "1": 0.206,
+        "2": 0.1045,
+        "3": 0.0264,
+        "4": 0.0181
+      },
+      "slice_of_life": {
+        "0": 0.7378,
+        "1": 0.2038,
+        "2": 0.0437,
+        "3": 0.0067,
+        "4": 0.008
+      },
+      "mystery": {
+        "0": 0.7476,
+        "1": 0.2147,
+        "2": 0.0296,
+        "3": 0.004,
+        "4": 0.0041
+      },
+      "historical": {
+        "0": 0.7539,
+        "1": 0.179,
+        "2": 0.054,
+        "3": 0.0057,
+        "4": 0.0074
+      }
+    },
+    "usage": {
+      "input_tokens": 1246,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "IGN RSS",
+    "timestamp": "2026-12-21T01:44:20.183495+00:00"
+  },
+  "44501a2dcc178b7169a8e30067163bc5477d2580b23afc76b47b106f75f772a1": {
+    "input": "Otaku USA Magazine Formally Discontinues Publication",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 10,
+      "fantasy": 4,
+      "cyberpunk": 12,
+      "action": 9,
+      "slice_of_life": 21,
+      "mystery": 7,
+      "historical": 4
+    },
+    "raw_scores": {
+      "sf": 0.4017,
+      "fantasy": 0.1771,
+      "cyberpunk": 0.4961,
+      "action": 0.3456,
+      "slice_of_life": 0.8434,
+      "mystery": 0.2907,
+      "historical": 0.177
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.7634,
+        "1": 0.1299,
+        "2": 0.0689,
+        "3": 0.0172,
+        "4": 0.0206
+      },
+      "fantasy": {
+        "0": 0.8865,
+        "1": 0.0704,
+        "2": 0.0297,
+        "3": 0.0064,
+        "4": 0.007
+      },
+      "cyberpunk": {
+        "0": 0.6993,
+        "1": 0.1701,
+        "2": 0.0881,
+        "3": 0.0204,
+        "4": 0.0221
+      },
+      "action": {
+        "0": 0.7527,
+        "1": 0.1765,
+        "2": 0.0521,
+        "3": 0.01,
+        "4": 0.0087
+      },
+      "slice_of_life": {
+        "0": 0.4563,
+        "1": 0.3536,
+        "2": 0.1177,
+        "3": 0.035,
+        "4": 0.0374
+      },
+      "mystery": {
+        "0": 0.769,
+        "1": 0.1864,
+        "2": 0.0347,
+        "3": 0.0045,
+        "4": 0.0054
+      },
+      "historical": {
+        "0": 0.8646,
+        "1": 0.1074,
+        "2": 0.0195,
+        "3": 0.0035,
+        "4": 0.005
+      }
+    },
+    "usage": {
+      "input_tokens": 1194,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "Anime News Network",
+    "timestamp": "2026-12-21T01:44:20.496121+00:00"
+  },
+  "bf13fde3bbe69fb7309008981c7a4793b512e5ece9de440adbbb40cbfaff0aaa": {
+    "input": "Though I Am an Inept Villainess TV Anime's New Video Unveils Next Ending Song",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 9,
+      "fantasy": 45,
+      "cyberpunk": 4,
+      "action": 25,
+      "slice_of_life": 42,
+      "mystery": 18,
+      "historical": 12
+    },
+    "raw_scores": {
+      "sf": 0.3737,
+      "fantasy": 1.7922,
+      "cyberpunk": 0.157,
+      "action": 0.9966,
+      "slice_of_life": 1.6809,
+      "mystery": 0.7152,
+      "historical": 0.4934
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.7591,
+        "1": 0.1504,
+        "2": 0.0626,
+        "3": 0.0135,
+        "4": 0.0144
+      },
+      "fantasy": {
+        "0": 0.1954,
+        "1": 0.2425,
+        "2": 0.2754,
+        "3": 0.1479,
+        "4": 0.1388
+      },
+      "cyberpunk": {
+        "0": 0.8906,
+        "1": 0.0767,
+        "2": 0.0231,
+        "3": 0.0045,
+        "4": 0.0051
+      },
+      "action": {
+        "0": 0.357,
+        "1": 0.374,
+        "2": 0.2111,
+        "3": 0.0312,
+        "4": 0.0267
+      },
+      "slice_of_life": {
+        "0": 0.208,
+        "1": 0.2687,
+        "2": 0.2784,
+        "3": 0.1243,
+        "4": 0.1206
+      },
+      "mystery": {
+        "0": 0.4932,
+        "1": 0.346,
+        "2": 0.1285,
+        "3": 0.0171,
+        "4": 0.0152
+      },
+      "historical": {
+        "0": 0.6654,
+        "1": 0.2173,
+        "2": 0.0901,
+        "3": 0.0131,
+        "4": 0.0141
+      }
+    },
+    "usage": {
+      "input_tokens": 1204,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "Anime News Network",
+    "timestamp": "2026-12-21T01:44:20.763286+00:00"
+  },
+  "50ec6d074ab09fc913afffb5c51a08c430b05f619d5dcb3d8a425cef5dc4d30d": {
+    "input": "Tank Chair Anime Gets 2nd Season in 2027",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 44,
+      "fantasy": 25,
+      "cyberpunk": 39,
+      "action": 50,
+      "slice_of_life": 33,
+      "mystery": 19,
+      "historical": 9
+    },
+    "raw_scores": {
+      "sf": 1.7502,
+      "fantasy": 0.9999,
+      "cyberpunk": 1.559,
+      "action": 2.0092,
+      "slice_of_life": 1.3357,
+      "mystery": 0.7772,
+      "historical": 0.3438
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.2129,
+        "1": 0.2388,
+        "2": 0.2683,
+        "3": 0.1454,
+        "4": 0.1346
+      },
+      "fantasy": {
+        "0": 0.4078,
+        "1": 0.3155,
+        "2": 0.1867,
+        "3": 0.0489,
+        "4": 0.0411
+      },
+      "cyberpunk": {
+        "0": 0.2463,
+        "1": 0.2852,
+        "2": 0.2448,
+        "3": 0.1107,
+        "4": 0.113
+      },
+      "action": {
+        "0": 0.1643,
+        "1": 0.2036,
+        "2": 0.2651,
+        "3": 0.1927,
+        "4": 0.1743
+      },
+      "slice_of_life": {
+        "0": 0.2866,
+        "1": 0.3225,
+        "2": 0.237,
+        "3": 0.0762,
+        "4": 0.0777
+      },
+      "mystery": {
+        "0": 0.4525,
+        "1": 0.3667,
+        "2": 0.1478,
+        "3": 0.0172,
+        "4": 0.0158
+      },
+      "historical": {
+        "0": 0.7285,
+        "1": 0.2164,
+        "2": 0.0445,
+        "3": 0.0039,
+        "4": 0.0067
+      }
+    },
+    "usage": {
+      "input_tokens": 1198,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "Anime News Network",
+    "timestamp": "2026-12-21T01:44:21.517951+00:00"
+  },
+  "860634a3db6a8ecfe885fb1457c926f2a10c6d9a6dd21d584b30bf5cb78950ed": {
+    "input": "Love Live! Hasu no Sora Jogakuin School Idol Club Anime Streams 'Story Teaser'",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 6,
+      "fantasy": 8,
+      "cyberpunk": 1,
+      "action": 7,
+      "slice_of_life": 68,
+      "mystery": 9,
+      "historical": 4
+    },
+    "raw_scores": {
+      "sf": 0.234,
+      "fantasy": 0.3251,
+      "cyberpunk": 0.0573,
+      "action": 0.2707,
+      "slice_of_life": 2.738,
+      "mystery": 0.3426,
+      "historical": 0.1475
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.8632,
+        "1": 0.0818,
+        "2": 0.0242,
+        "3": 0.0194,
+        "4": 0.0114
+      },
+      "fantasy": {
+        "0": 0.8013,
+        "1": 0.1184,
+        "2": 0.0501,
+        "3": 0.0141,
+        "4": 0.0161
+      },
+      "cyberpunk": {
+        "0": 0.9615,
+        "1": 0.028,
+        "2": 0.0051,
+        "3": 0.0026,
+        "4": 0.0028
+      },
+      "action": {
+        "0": 0.792,
+        "1": 0.1584,
+        "2": 0.0406,
+        "3": 0.0049,
+        "4": 0.0041
+      },
+      "slice_of_life": {
+        "0": 0.0803,
+        "1": 0.087,
+        "2": 0.1721,
+        "3": 0.3356,
+        "4": 0.325
+      },
+      "mystery": {
+        "0": 0.7223,
+        "1": 0.2264,
+        "2": 0.0423,
+        "3": 0.0042,
+        "4": 0.0048
+      },
+      "historical": {
+        "0": 0.8861,
+        "1": 0.0918,
+        "2": 0.0148,
+        "3": 0.003,
+        "4": 0.0043
+      }
+    },
+    "usage": {
+      "input_tokens": 1205,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "Anime News Network",
+    "timestamp": "2026-12-21T01:44:21.772782+00:00"
+  },
+  "f2a7cfa965ea5857e21ce88a3f050ed113898b3332773e3cfcef48c185caf19c": {
+    "input": "Aoashi Season 2 Anime's 2nd Part Debuts in April 2027",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 8,
+      "fantasy": 9,
+      "cyberpunk": 4,
+      "action": 42,
+      "slice_of_life": 49,
+      "mystery": 12,
+      "historical": 8
+    },
+    "raw_scores": {
+      "sf": 0.3065,
+      "fantasy": 0.3675,
+      "cyberpunk": 0.1654,
+      "action": 1.6662,
+      "slice_of_life": 1.9676,
+      "mystery": 0.4943,
+      "historical": 0.3153
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.7972,
+        "1": 0.1296,
+        "2": 0.0521,
+        "3": 0.0119,
+        "4": 0.0092
+      },
+      "fantasy": {
+        "0": 0.7577,
+        "1": 0.1526,
+        "2": 0.0661,
+        "3": 0.0118,
+        "4": 0.0118
+      },
+      "cyberpunk": {
+        "0": 0.8841,
+        "1": 0.0793,
+        "2": 0.0279,
+        "3": 0.0045,
+        "4": 0.0042
+      },
+      "action": {
+        "0": 0.2072,
+        "1": 0.2616,
+        "2": 0.2968,
+        "3": 0.1266,
+        "4": 0.1078
+      },
+      "slice_of_life": {
+        "0": 0.1865,
+        "1": 0.1982,
+        "2": 0.2497,
+        "3": 0.1924,
+        "4": 0.1732
+      },
+      "mystery": {
+        "0": 0.6296,
+        "1": 0.271,
+        "2": 0.0824,
+        "3": 0.0093,
+        "4": 0.0077
+      },
+      "historical": {
+        "0": 0.7795,
+        "1": 0.1521,
+        "2": 0.0516,
+        "3": 0.0074,
+        "4": 0.0094
+      }
+    },
+    "usage": {
+      "input_tokens": 1204,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "Anime News Network",
+    "timestamp": "2026-12-21T01:44:22.016949+00:00"
+  },
+  "e994cdecd04da16e47df779036143d72a08d448289d1b43ca3783a11e683634f": {
+    "input": "One Piece Film God Valley Opens in Japan on August 6, 2027",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 12,
+      "fantasy": 44,
+      "cyberpunk": 3,
+      "action": 63,
+      "slice_of_life": 11,
+      "mystery": 15,
+      "historical": 13
+    },
+    "raw_scores": {
+      "sf": 0.4635,
+      "fantasy": 1.769,
+      "cyberpunk": 0.1362,
+      "action": 2.5325,
+      "slice_of_life": 0.4593,
+      "mystery": 0.5961,
+      "historical": 0.5311
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.7014,
+        "1": 0.168,
+        "2": 0.1073,
+        "3": 0.0124,
+        "4": 0.0109
+      },
+      "fantasy": {
+        "0": 0.1886,
+        "1": 0.2365,
+        "2": 0.3111,
+        "3": 0.145,
+        "4": 0.1188
+      },
+      "cyberpunk": {
+        "0": 0.9007,
+        "1": 0.0716,
+        "2": 0.0217,
+        "3": 0.0028,
+        "4": 0.0032
+      },
+      "action": {
+        "0": 0.0964,
+        "1": 0.0966,
+        "2": 0.2413,
+        "3": 0.3094,
+        "4": 0.2563
+      },
+      "slice_of_life": {
+        "0": 0.6431,
+        "1": 0.2705,
+        "2": 0.0758,
+        "3": 0.0054,
+        "4": 0.0052
+      },
+      "mystery": {
+        "0": 0.5568,
+        "1": 0.3084,
+        "2": 0.1226,
+        "3": 0.0063,
+        "4": 0.0059
+      },
+      "historical": {
+        "0": 0.627,
+        "1": 0.2494,
+        "2": 0.1005,
+        "3": 0.0119,
+        "4": 0.0112
+      }
+    },
+    "usage": {
+      "input_tokens": 1202,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "Anime News Network",
+    "timestamp": "2026-12-21T01:44:22.272461+00:00"
+  },
+  "4c654c6f31d63ad3d4fd83e77b1c2eb0ab0c9286e134512ee75975092cf9d404": {
+    "input": "Dark Gathering Season 2 Reveals New Cast Member, July 2027 Debut in Teaser Video",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 31,
+      "fantasy": 48,
+      "cyberpunk": 18,
+      "action": 32,
+      "slice_of_life": 21,
+      "mystery": 50,
+      "historical": 13
+    },
+    "raw_scores": {
+      "sf": 1.2344,
+      "fantasy": 1.912,
+      "cyberpunk": 0.7092,
+      "action": 1.2912,
+      "slice_of_life": 0.842,
+      "mystery": 1.9862,
+      "historical": 0.5237
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.3161,
+        "1": 0.3209,
+        "2": 0.2403,
+        "3": 0.0578,
+        "4": 0.0649
+      },
+      "fantasy": {
+        "0": 0.21,
+        "1": 0.225,
+        "2": 0.1972,
+        "3": 0.1788,
+        "4": 0.189
+      },
+      "cyberpunk": {
+        "0": 0.5528,
+        "1": 0.2812,
+        "2": 0.1036,
+        "3": 0.0287,
+        "4": 0.0337
+      },
+      "action": {
+        "0": 0.292,
+        "1": 0.3424,
+        "2": 0.2214,
+        "3": 0.0709,
+        "4": 0.0733
+      },
+      "slice_of_life": {
+        "0": 0.4173,
+        "1": 0.3921,
+        "2": 0.144,
+        "3": 0.0246,
+        "4": 0.022
+      },
+      "mystery": {
+        "0": 0.1749,
+        "1": 0.2225,
+        "2": 0.2388,
+        "3": 0.1691,
+        "4": 0.1947
+      },
+      "historical": {
+        "0": 0.6251,
+        "1": 0.2755,
+        "2": 0.0675,
+        "3": 0.0145,
+        "4": 0.0174
+      }
+    },
+    "usage": {
+      "input_tokens": 1207,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "Anime News Network",
+    "timestamp": "2026-12-21T01:44:22.616767+00:00"
+  },
+  "7bf6810fe14a77d455f96944192449d0810ea9bf0636aaa4ef18d4793c975ce2": {
+    "input": "Kochikame Game Reveals 'Episode 2' Promotional Video",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 32,
+      "fantasy": 29,
+      "cyberpunk": 28,
+      "action": 45,
+      "slice_of_life": 43,
+      "mystery": 35,
+      "historical": 15
+    },
+    "raw_scores": {
+      "sf": 1.2696,
+      "fantasy": 1.1753,
+      "cyberpunk": 1.115,
+      "action": 1.8039,
+      "slice_of_life": 1.7256,
+      "mystery": 1.4039,
+      "historical": 0.587
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.3184,
+        "1": 0.2965,
+        "2": 0.2478,
+        "3": 0.0718,
+        "4": 0.0655
+      },
+      "fantasy": {
+        "0": 0.36,
+        "1": 0.3043,
+        "2": 0.2031,
+        "3": 0.0656,
+        "4": 0.067
+      },
+      "cyberpunk": {
+        "0": 0.3843,
+        "1": 0.3013,
+        "2": 0.1936,
+        "3": 0.0567,
+        "4": 0.0641
+      },
+      "action": {
+        "0": 0.1974,
+        "1": 0.2386,
+        "2": 0.2664,
+        "3": 0.1581,
+        "4": 0.1395
+      },
+      "slice_of_life": {
+        "0": 0.2174,
+        "1": 0.2592,
+        "2": 0.2462,
+        "3": 0.1348,
+        "4": 0.1424
+      },
+      "mystery": {
+        "0": 0.2574,
+        "1": 0.3304,
+        "2": 0.2461,
+        "3": 0.0831,
+        "4": 0.083
+      },
+      "historical": {
+        "0": 0.602,
+        "1": 0.2694,
+        "2": 0.0895,
+        "3": 0.0179,
+        "4": 0.0212
+      }
+    },
+    "usage": {
+      "input_tokens": 1199,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "Anime News Network",
+    "timestamp": "2026-12-21T01:44:22.953895+00:00"
+  },
+  "4cf41fb003f2c5b7cac8e50d5e36e8ee2666418256db50a089ea580367b3b9ba": {
+    "input": "Ryohgo Narita's Don't Bleach My Fist Novel in Bleach Franchise Gets Manga in Spring 2027",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 13,
+      "fantasy": 42,
+      "cyberpunk": 6,
+      "action": 59,
+      "slice_of_life": 15,
+      "mystery": 14,
+      "historical": 8
+    },
+    "raw_scores": {
+      "sf": 0.5392,
+      "fantasy": 1.6698,
+      "cyberpunk": 0.246,
+      "action": 2.36,
+      "slice_of_life": 0.6195,
+      "mystery": 0.5514,
+      "historical": 0.3303
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.6618,
+        "1": 0.1869,
+        "2": 0.1169,
+        "3": 0.0191,
+        "4": 0.0153
+      },
+      "fantasy": {
+        "0": 0.2217,
+        "1": 0.2498,
+        "2": 0.2819,
+        "3": 0.1303,
+        "4": 0.1163
+      },
+      "cyberpunk": {
+        "0": 0.8135,
+        "1": 0.1379,
+        "2": 0.0413,
+        "3": 0.0037,
+        "4": 0.0036
+      },
+      "action": {
+        "0": 0.1273,
+        "1": 0.1299,
+        "2": 0.2306,
+        "3": 0.2798,
+        "4": 0.2324
+      },
+      "slice_of_life": {
+        "0": 0.5374,
+        "1": 0.3275,
+        "2": 0.1197,
+        "3": 0.0089,
+        "4": 0.0065
+      },
+      "mystery": {
+        "0": 0.5658,
+        "1": 0.3313,
+        "2": 0.0932,
+        "3": 0.005,
+        "4": 0.0047
+      },
+      "historical": {
+        "0": 0.7477,
+        "1": 0.1863,
+        "2": 0.0583,
+        "3": 0.0033,
+        "4": 0.0044
+      }
+    },
+    "usage": {
+      "input_tokens": 1212,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "Anime News Network",
+    "timestamp": "2026-12-21T01:44:23.259831+00:00"
+  },
+  "c7468569f908bf1fd577df85ea201914a17d6df6316eba37f9702dd27f4ae504": {
+    "input": "Akane-banashi Season 2 Anime Reveals 1st Promo Video, New Cast Member, Theme Songs Artist",
+    "genres": [
+      "action",
+      "cyberpunk",
+      "fantasy",
+      "historical",
+      "mystery",
+      "sf",
+      "slice_of_life"
+    ],
+    "scores": {
+      "sf": 19,
+      "fantasy": 37,
+      "cyberpunk": 6,
+      "action": 30,
+      "slice_of_life": 49,
+      "mystery": 34,
+      "historical": 37
+    },
+    "raw_scores": {
+      "sf": 0.7426,
+      "fantasy": 1.4725,
+      "cyberpunk": 0.2298,
+      "action": 1.2052,
+      "slice_of_life": 1.9695,
+      "mystery": 1.3756,
+      "historical": 1.4632
+    },
+    "probabilities": {
+      "sf": {
+        "0": 0.5615,
+        "1": 0.2321,
+        "2": 0.1426,
+        "3": 0.03,
+        "4": 0.0338
+      },
+      "fantasy": {
+        "0": 0.2723,
+        "1": 0.2784,
+        "2": 0.2532,
+        "3": 0.0967,
+        "4": 0.0994
+      },
+      "cyberpunk": {
+        "0": 0.8449,
+        "1": 0.0997,
+        "2": 0.043,
+        "3": 0.0057,
+        "4": 0.0067
+      },
+      "action": {
+        "0": 0.3133,
+        "1": 0.3341,
+        "2": 0.2398,
+        "3": 0.0597,
+        "4": 0.0531
+      },
+      "slice_of_life": {
+        "0": 0.1921,
+        "1": 0.2007,
+        "2": 0.2379,
+        "3": 0.1842,
+        "4": 0.1851
+      },
+      "mystery": {
+        "0": 0.2835,
+        "1": 0.3123,
+        "2": 0.236,
+        "3": 0.0816,
+        "4": 0.0866
+      },
+      "historical": {
+        "0": 0.3215,
+        "1": 0.253,
+        "2": 0.1934,
+        "3": 0.1048,
+        "4": 0.1273
+      }
+    },
+    "usage": {
+      "input_tokens": 1208,
+      "output_tokens": 0
+    },
+    "model": "@cf/cloudflare/clef-flash",
+    "source": "Anime News Network",
+    "timestamp": "2026-12-21T01:44:23.548110+00:00"
   }
 }

@@ -1,5 +1,5 @@
 {
-  "scored_at": "2026-12-20T01:35:02.046888+00:00",
+  "scored_at": "2026-12-21T01:44:24.291767+00:00",
   "topics": [
     {
       "key": "https://github.com/LinKennt/LoFS-VN",
@@ -14,6 +14,36 @@
         "slice_of_life": 54,
         "mystery": 24,
         "historical": 10
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/hellraiser-revival-features-the-most-interesting-lbgt-representation-of-2026/",
+      "title": "Hellraiser: Revival Features The Most Interesting LBGT Representation Of 2026",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 20,
+        "fantasy": 27,
+        "cyberpunk": 37,
+        "action": 50,
+        "slice_of_life": 12,
+        "mystery": 36,
+        "historical": 7
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/control-resonant-raises-the-bar-on-open-worlds-going-underground/",
+      "title": "Control Resonant Raises The Bar On Open Worlds Going Underground",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 37,
+        "fantasy": 35,
+        "cyberpunk": 27,
+        "action": 62,
+        "slice_of_life": 10,
+        "mystery": 43,
+        "historical": 8
       }
     },
     {
@@ -137,333 +167,303 @@
       }
     },
     {
-      "key": "https://www.gamespot.com/articles/where-to-get-the-best-gray-sweatpants-for-jason-in-gta-6/",
-      "title": "Where To Get The Best Gray Sweatpants For Jason In GTA 6",
-      "source": "GameSpot RSS",
+      "key": "https://www.ign.com/articles/avengers-doomsdays-russo-brothers-would-contradict-each-other-while-directing-stars-say",
+      "title": "Avengers: Doomsday's Russo Brothers Would Contradict Each Other While Directing, Stars Say",
+      "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 21,
-        "fantasy": 4,
-        "cyberpunk": 32,
-        "action": 63,
-        "slice_of_life": 22,
-        "mystery": 16,
+        "sf": 60,
+        "fantasy": 14,
+        "cyberpunk": 6,
+        "action": 73,
+        "slice_of_life": 7,
+        "mystery": 13,
         "historical": 6
       }
     },
     {
-      "key": "https://www.gamespot.com/articles/gta-6-players-are-getting-very-serious-about-their-mafia-role-playing/",
-      "title": "GTA 6 Players Are Getting Very Serious About Their Mafia Role-Playing",
-      "source": "GameSpot RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 8,
-        "fantasy": 5,
-        "cyberpunk": 29,
-        "action": 60,
-        "slice_of_life": 23,
-        "mystery": 12,
-        "historical": 14
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/yakuza-studio-head-responds-after-stirring-controversy-by-saying-he-wouldnt-mind-if-female-rgg-fans-left",
-      "title": "Yakuza Studio Head Responds After Stirring Controversy by Saying He 'Wouldn't Mind' if Female RGG Fans Left",
+      "key": "https://www.ign.com/articles/best-deals-for-december-20-2026",
+      "title": "The Best Deals Today: Metroid Prime 4, Hyrule Warriors: Age of Imprisonment, Control Resonant, and More",
       "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 15,
-        "fantasy": 6,
-        "cyberpunk": 32,
-        "action": 64,
-        "slice_of_life": 34,
-        "mystery": 28,
-        "historical": 29
+        "sf": 34,
+        "fantasy": 46,
+        "cyberpunk": 25,
+        "action": 59,
+        "slice_of_life": 10,
+        "mystery": 21,
+        "historical": 13
       }
     },
     {
-      "key": "https://www.ign.com/articles/avengers-doomsday-stomps-spider-man-brand-new-days-record-for-biggest-opening-day-of-all-time-with-180-million",
-      "title": "Avengers: Doomsday Stomps Spider-Man: Brand New Day's Record for Biggest Opening Day of All Time With $180 Million",
+      "key": "https://www.ign.com/articles/denis-villeneuve-says-i-dont-judge-filmmakers-who-are-using-ai-confirms-none-was-used-in-dune-part-3",
+      "title": "Denis Villeneuve Says 'I Don't Judge Filmmakers Who Are Using AI,' Confirms None Was Used in Dune: Part 3",
       "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 44,
-        "fantasy": 15,
-        "cyberpunk": 4,
-        "action": 81,
-        "slice_of_life": 6,
-        "mystery": 9,
-        "historical": 5
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/final-fantasys-matsuno-yoshida-cygames-okada-lost-order-interview",
-      "title": "'Think About It as a Season of TV,' Matsuno On Why Lost Order is a Live Service RPG | IGN Interview",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 36,
-        "fantasy": 42,
-        "cyberpunk": 28,
-        "action": 12,
-        "slice_of_life": 23,
-        "mystery": 32,
-        "historical": 24
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/megabonk-developers-secret-identity-revealed-to-be-youtuber-danidev",
-      "title": "Megabonk Developer's Secret Identity Revealed to Be YouTuber DaniDev",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 18,
-        "fantasy": 28,
-        "cyberpunk": 12,
-        "action": 50,
-        "slice_of_life": 20,
+        "sf": 66,
+        "fantasy": 22,
+        "cyberpunk": 26,
+        "action": 36,
+        "slice_of_life": 7,
         "mystery": 13,
-        "historical": 5
+        "historical": 34
       }
     },
     {
-      "key": "https://www.ign.com/articles/resident-evil-veronica-is-capcoms-chance-to-turn-a-flawed-favorite-into-one-of-2027s-best-games",
-      "title": "Resident Evil Veronica Is Capcom’s Chance To Turn a Flawed Favorite Into One of 2027’s Best Games",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 8,
-        "fantasy": 7,
-        "cyberpunk": 16,
-        "action": 42,
-        "slice_of_life": 6,
-        "mystery": 49,
-        "historical": 8
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/naruto-creator-reveals-story-details-for-new-manga-promises-2027-release",
-      "title": "Naruto Creator Reveals Story Details for New Manga, Promises 2027 Release",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 11,
-        "fantasy": 55,
-        "cyberpunk": 4,
-        "action": 67,
-        "slice_of_life": 17,
-        "mystery": 16,
-        "historical": 19
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/best-deals-for-december-19-2026",
-      "title": "The Best Deals Today: Modern Warfare 4, Ocarina of Time Remake, Silent Hill Townfall, and More",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 16,
-        "fantasy": 43,
-        "cyberpunk": 9,
-        "action": 72,
-        "slice_of_life": 11,
-        "mystery": 32,
-        "historical": 17
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/bioshock-creator-ken-levine-not-involved-with-remake-you-cant-really-be-involved-at-a-half-an-hour-level",
-      "title": "BioShock Creator Ken Levine Not Involved With Remake: \"You Can't Really Be Involved at [a] Half-an-Hour Level\"",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 41,
-        "fantasy": 5,
-        "cyberpunk": 46,
-        "action": 40,
-        "slice_of_life": 11,
-        "mystery": 34,
-        "historical": 8
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/until-dawn-2-first-impressions-of-sonys-choice-driven-horror-game-sequel-ign-preview",
-      "title": "Until Dawn 2: First Impressions of Sony's Choice-Driven Horror Game Sequel | IGN Preview",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 9,
-        "fantasy": 7,
-        "cyberpunk": 5,
-        "action": 17,
-        "slice_of_life": 11,
-        "mystery": 44,
-        "historical": 8
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/every-avengers-doomsday-character-ranked-by-usefulness",
-      "title": "Every Avengers: Doomsday Character Ranked By Usefulness",
+      "key": "https://www.ign.com/articles/kevin-feige-admits-the-mcus-interconnectivity-is-our-gift-and-our-curse-amid-homework-criticisms",
+      "title": "Kevin Feige Admits the MCU's Interconnectivity Is 'Our Gift and Our Curse' Amid 'Homework' Criticisms",
       "source": "IGN RSS",
       "category": "kemono",
       "scores": {
         "sf": 55,
-        "fantasy": 11,
-        "cyberpunk": 6,
-        "action": 67,
-        "slice_of_life": 6,
-        "mystery": 13,
-        "historical": 5
+        "fantasy": 16,
+        "cyberpunk": 7,
+        "action": 80,
+        "slice_of_life": 7,
+        "mystery": 14,
+        "historical": 6
       }
     },
     {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-19/live-action-shirobako-film-casts-nogizaka46-idols/.245021",
-      "title": "Live-Action Shirobako Film Casts Nogizaka46 Idols",
-      "source": "Anime News Network",
+      "key": "https://www.ign.com/articles/you-might-see-the-ps6-and-xbox-helix-in-2027-but-youll-absolutely-hate-the-price",
+      "title": "You Might See the PS6 and Xbox Helix in 2027, but You’ll Absolutely Hate the Price",
+      "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 4,
-        "fantasy": 4,
-        "cyberpunk": 8,
-        "action": 15,
-        "slice_of_life": 63,
-        "mystery": 9,
-        "historical": 7
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-19/good-day-to-you-how-about-a-game-anime-teaser-unveils-cast-more-staff-2027-debut/.245020",
-      "title": "'Good Day to You, How About a Game?' Anime's Teaser Unveils Cast, More Staff, 2027 Debut",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 23,
-        "fantasy": 33,
-        "cyberpunk": 9,
-        "action": 41,
-        "slice_of_life": 53,
-        "mystery": 18,
-        "historical": 11
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-19/shueisha-games-streams-2nd-trailer-for-hoshin-engi-re-surrection-game/.245006",
-      "title": "Shueisha Games Streams 2nd Trailer for Hoshin Engi Re:surrection Game",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 36,
-        "fantasy": 48,
-        "cyberpunk": 19,
-        "action": 58,
-        "slice_of_life": 15,
-        "mystery": 19,
-        "historical": 39
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-19/rilakkuma-short-anime-gets-4th-season/.245002",
-      "title": "Rilakkuma Short Anime Gets 4th Season",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 3,
-        "fantasy": 13,
-        "cyberpunk": 1,
-        "action": 5,
-        "slice_of_life": 76,
+        "sf": 11,
+        "fantasy": 2,
+        "cyberpunk": 13,
+        "action": 8,
+        "slice_of_life": 13,
         "mystery": 6,
-        "historical": 3
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-19/masashi-kishimoto-naruto-shadow-rising-manga-debuts-in-2027-in-weekly-shonen-jump/.245003",
-      "title": "Masashi Kishimoto's Naruto Shadow Rising Manga Debuts in 2027 in Weekly Shonen Jump",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 13,
-        "fantasy": 53,
-        "cyberpunk": 3,
-        "action": 75,
-        "slice_of_life": 14,
-        "mystery": 16,
-        "historical": 17
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-19/my-hero-academia-reveals-new-anime-film-with-original-story/.245005",
-      "title": "My Hero Academia Reveals New Anime Film With Original Story",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 12,
-        "fantasy": 33,
-        "cyberpunk": 5,
-        "action": 71,
-        "slice_of_life": 18,
-        "mystery": 13,
         "historical": 5
       }
     },
     {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-19/sakamoto-days-season-2-anime-reveals-ending-song-in-new-trailer/.244999",
-      "title": "Sakamoto Days Season 2 Anime Reveals Ending Song in New Trailer",
-      "source": "Anime News Network",
+      "key": "https://www.ign.com/articles/avengers-doomsday-defies-negative-reviews-with-biggest-opening-weekend-in-domestic-box-office-history-at-365-million",
+      "title": "Avengers: Doomsday Defies Negative Reviews With Biggest Opening Weekend in Domestic Box Office History at $365 Million",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 49,
+        "fantasy": 16,
+        "cyberpunk": 5,
+        "action": 78,
+        "slice_of_life": 5,
+        "mystery": 9,
+        "historical": 6
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/we-dont-all-want-to-fking-die-timothee-chalamet-closes-snl-gig-calling-for-ai-guardrails",
+      "title": "'We Don't All Want to F**king Die' — Timothée Chalamet Closes SNL Gig by Calling for AI Guardrails",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 35,
+        "fantasy": 10,
+        "cyberpunk": 31,
+        "action": 20,
+        "slice_of_life": 17,
+        "mystery": 7,
+        "historical": 8
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/gta-6-has-given-a-spark-to-the-whole-industry-says-bioshock-and-judas-creator-ken-levine",
+      "title": "GTA 6 Has \"Given a Spark to the Whole Industry,\" Says BioShock and Judas Creator Ken Levine",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 20,
+        "fantasy": 5,
+        "cyberpunk": 45,
+        "action": 63,
+        "slice_of_life": 8,
+        "mystery": 21,
+        "historical": 10
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/avengers-secret-wars-why-battleworld-will-be-marvels-greatest-weapon-and-its-biggest-missed-opportunity",
+      "title": "Avengers: Secret Wars - Why Battleworld Will Be Marvel's Greatest Weapon and Its Biggest Missed Opportunity",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 48,
+        "fantasy": 21,
+        "cyberpunk": 7,
+        "action": 69,
+        "slice_of_life": 7,
+        "mystery": 12,
+        "historical": 6
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/riftbound-team-will-adjust-power-costs-in-second-year-and-theres-a-current-card-example",
+      "title": "Riftbound Team Will Adjust Power Costs In Second Year, and There's a Current Card Example",
+      "source": "IGN RSS",
       "category": "kemono",
       "scores": {
         "sf": 12,
-        "fantasy": 11,
-        "cyberpunk": 8,
-        "action": 81,
-        "slice_of_life": 26,
+        "fantasy": 36,
+        "cyberpunk": 4,
+        "action": 14,
+        "slice_of_life": 9,
+        "mystery": 8,
+        "historical": 8
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-20/otaku-usa-magazine-formally-discontinues-publication/.245059",
+      "title": "Otaku USA Magazine Formally Discontinues Publication",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 10,
+        "fantasy": 4,
+        "cyberpunk": 12,
+        "action": 9,
+        "slice_of_life": 21,
+        "mystery": 7,
+        "historical": 4
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-20/though-i-am-an-inept-villainess-tv-anime-new-video-unveils-next-ending-song/.245061",
+      "title": "Though I Am an Inept Villainess TV Anime's New Video Unveils Next Ending Song",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 9,
+        "fantasy": 45,
+        "cyberpunk": 4,
+        "action": 25,
+        "slice_of_life": 42,
         "mystery": 18,
+        "historical": 12
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-20/tank-chair-anime-gets-2nd-season-in-2027/.245024",
+      "title": "Tank Chair Anime Gets 2nd Season in 2027",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 44,
+        "fantasy": 25,
+        "cyberpunk": 39,
+        "action": 50,
+        "slice_of_life": 33,
+        "mystery": 19,
         "historical": 9
       }
     },
     {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-19/jujutsu-kaisen-rumble-survivaton-game-reveals-playable-characters-panda-aoi-todo/.244995",
-      "title": "Jujutsu Kaisen Rumble: Survivaton Game Reveals Playable Characters Panda, Aoi Todo",
+      "key": "https://www.animenewsnetwork.com/news/2026-12-20/love-live-hasu-no-sora-jogakuin-school-idol-club-anime-streams-story-teaser/.245036",
+      "title": "Love Live! Hasu no Sora Jogakuin School Idol Club Anime Streams 'Story Teaser'",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 6,
+        "fantasy": 8,
+        "cyberpunk": 1,
+        "action": 7,
+        "slice_of_life": 68,
+        "mystery": 9,
+        "historical": 4
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-20/aoashi-season-2-anime-2nd-part-debuts-in-april-2027/.245054",
+      "title": "Aoashi Season 2 Anime's 2nd Part Debuts in April 2027",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 8,
+        "fantasy": 9,
+        "cyberpunk": 4,
+        "action": 42,
+        "slice_of_life": 49,
+        "mystery": 12,
+        "historical": 8
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-20/one-piece-film-god-valley-opens-in-japan-on-august-6-2027/.245051",
+      "title": "One Piece Film God Valley Opens in Japan on August 6, 2027",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 12,
+        "fantasy": 44,
+        "cyberpunk": 3,
+        "action": 63,
+        "slice_of_life": 11,
+        "mystery": 15,
+        "historical": 13
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-20/dark-gathering-season-2-reveals-new-cast-member-july-2027-debut-in-teaser-video/.245049",
+      "title": "Dark Gathering Season 2 Reveals New Cast Member, July 2027 Debut in Teaser Video",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 31,
+        "fantasy": 48,
+        "cyberpunk": 18,
+        "action": 32,
+        "slice_of_life": 21,
+        "mystery": 50,
+        "historical": 13
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-20/kochikame-game-reveals-episode-2-promotional-video/.245045",
+      "title": "Kochikame Game Reveals 'Episode 2' Promotional Video",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 32,
+        "fantasy": 29,
+        "cyberpunk": 28,
+        "action": 45,
+        "slice_of_life": 43,
+        "mystery": 35,
+        "historical": 15
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-20/ryohgo-narita-dont-bleach-my-fist-novel-in-bleach-franchise-gets-manga-in-spring-2027/.245047",
+      "title": "Ryohgo Narita's Don't Bleach My Fist Novel in Bleach Franchise Gets Manga in Spring 2027",
       "source": "Anime News Network",
       "category": "kemono",
       "scores": {
         "sf": 13,
         "fantasy": 42,
-        "cyberpunk": 4,
-        "action": 68,
-        "slice_of_life": 10,
-        "mystery": 16,
-        "historical": 5
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-19/jujutsu-kaisen-season-4-the-culling-game-part-2-anime-reveals-more-cast-october-2027-debut-in-video/.245001",
-      "title": "Jujutsu Kaisen Season 4: The Culling Game Part 2 Anime Reveals More Cast, October 2027 Debut in Video",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 15,
-        "fantasy": 50,
-        "cyberpunk": 4,
-        "action": 76,
-        "slice_of_life": 9,
-        "mystery": 29,
-        "historical": 6
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-19/nue-exorcist-tv-anime-reveals-2-more-cast-members-in-teaser-trailer/.245000",
-      "title": "Nue's Exorcist TV Anime Reveals 2 More Cast Members in Teaser Trailer",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 16,
-        "fantasy": 32,
-        "cyberpunk": 8,
-        "action": 43,
+        "cyberpunk": 6,
+        "action": 59,
         "slice_of_life": 15,
-        "mystery": 32,
-        "historical": 11
+        "mystery": 14,
+        "historical": 8
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-20/akane-banashi-season-2-anime-reveals-1st-promo-video-new-cast-member-theme-songs-artist/.245031",
+      "title": "Akane-banashi Season 2 Anime Reveals 1st Promo Video, New Cast Member, Theme Songs Artist",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 19,
+        "fantasy": 37,
+        "cyberpunk": 6,
+        "action": 30,
+        "slice_of_life": 49,
+        "mystery": 34,
+        "historical": 37
       }
     },
     {
@@ -1366,6 +1366,6 @@
       }
     }
   ],
-  "api_calls": 26,
-  "cache_hits": 69
+  "api_calls": 22,
+  "cache_hits": 73
 }

@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-12-21T10:44:24.960881+09:00",
+  "prompt_type": "kemono_story",
+  "data_file": "/home/runner/work/my-auto-blog/my-auto-blog/data/topics/latest.json",
+  "data_fetched_at": "2026-12-21T10:44:07.390344+09:00",
+  "global_ttl": {
+    "ttl_hours": 24,
+    "elapsed_hours": 0.0,
+    "expired": false
+  },
+  "per_source_ttl": {},
+  "auto_fetch": {
+    "triggered": false,
+    "success": true
+  },
+  "candidate_pool": {
+    "categories": [
+      "kemono"
+    ],
+    "total_raw": 36,
+    "after_score_filter": 36,
+    "after_rating_filter": 36,
+    "final_candidates": 2
+  },
+  "selected": [
+    {
+      "title": "Kevin Feige Admits the MCU's Interconnectivity Is 'Our Gift and Our Curse' Amid 'Homework' Criticisms",
+      "source": "IGN RSS",
+      "url": "https://www.ign.com/articles/kevin-feige-admits-the-mcus-interconnectivity-is-our-gift-and-our-curse-amid-homework-criticisms",
+      "score": 0,
+      "category": "kemono",
+      "rating": "",
+      "description": "Marvel Cinematic Universe figurehead Kevin Feige has admitted that, after almost 20 years of movies, the interconnectivity of the MCU is both \"our gift and our curse.\" Avengers: Doomsday , for better "
+    },
+    {
+      "title": "Avengers: Secret Wars - Why Battleworld Will Be Marvel's Greatest Weapon and Its Biggest Missed Opportunity",
+      "source": "IGN RSS",
+      "url": "https://www.ign.com/articles/avengers-secret-wars-why-battleworld-will-be-marvels-greatest-weapon-and-its-biggest-missed-opportunity",
+      "score": 0,
+      "category": "kemono",
+      "rating": "",
+      "description": "Warning: This article contains full spoilers for Avengers: Doomsday ! As if we needed further proof in 2026 that the Marvel Cinematic Universe can still be the box office-busting juggernaut it once wa"
+    }
+  ],
+  "affiliate_keywords": [
+    "Kevin Feige Admits",
+    "Secret Wars Why"
+  ],
+  "trend_source_urls": [
+    "https://www.ign.com/articles/kevin-feige-admits-the-mcus-interconnectivity-is-our-gift-and-our-curse-amid-homework-criticisms",
+    "https://www.ign.com/articles/avengers-secret-wars-why-battleworld-will-be-marvels-greatest-weapon-and-its-biggest-missed-opportunity"
+  ]
+}
