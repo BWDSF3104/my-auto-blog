@@ -1,0 +1,53 @@
+{
+  "timestamp": "2026-12-22T12:38:50.624180+09:00",
+  "prompt_type": "kemono_story",
+  "data_file": "/home/runner/work/my-auto-blog/my-auto-blog/data/topics/latest.json",
+  "data_fetched_at": "2026-12-22T12:38:21.492512+09:00",
+  "global_ttl": {
+    "ttl_hours": 24,
+    "elapsed_hours": 0.01,
+    "expired": false
+  },
+  "per_source_ttl": {},
+  "auto_fetch": {
+    "triggered": false,
+    "success": true
+  },
+  "candidate_pool": {
+    "categories": [
+      "kemono"
+    ],
+    "total_raw": 36,
+    "after_score_filter": 36,
+    "after_rating_filter": 36,
+    "final_candidates": 2
+  },
+  "selected": [
+    {
+      "title": "Disney Doesn’t Want the Public to Know Exactly How Much Avengers: Doomsday Cost to Make",
+      "source": "IGN RSS",
+      "url": "https://www.ign.com/articles/disney-doesnt-want-the-public-to-know-exactly-how-much-avengers-doomsday-cost-to-make",
+      "score": 0,
+      "category": "kemono",
+      "rating": "",
+      "description": "Avengers: Doomsday might be one of the highest-grossing movies of all time, but if you want to know how much it cost to make, you’re outta luck. This is due to a legal loophole that Disney was able to"
+    },
+    {
+      "title": "GTA 6 Has The Best Wheelchair Action Sequence Since Wolfenstein 2",
+      "source": "GameSpot RSS",
+      "url": "https://www.gamespot.com/articles/gta-6-has-the-best-wheelchair-action-sequence-since-wolfenstein-2/",
+      "score": 0,
+      "category": "kemono",
+      "rating": "",
+      "description": "This story is part of GameSpot’s Best Of 2026 celebration , in which we look back on our favorite games, moments, characters, and more. Released nearly a decade apart, Grand Theft Auto 6 and Wolfenste"
+    }
+  ],
+  "affiliate_keywords": [
+    "Doomsday Cost to Make",
+    "GTA Has The"
+  ],
+  "trend_source_urls": [
+    "https://www.ign.com/articles/disney-doesnt-want-the-public-to-know-exactly-how-much-avengers-doomsday-cost-to-make",
+    "https://www.gamespot.com/articles/gta-6-has-the-best-wheelchair-action-sequence-since-wolfenstein-2/"
+  ]
+}
