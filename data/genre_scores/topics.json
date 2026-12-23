@@ -1,5 +1,5 @@
 {
-  "scored_at": "2026-12-22T03:38:49.934962+00:00",
+  "scored_at": "2026-12-23T03:00:41.807465+00:00",
   "topics": [
     {
       "key": "https://github.com/LinKennt/LoFS-VN",
@@ -14,6 +14,81 @@
         "slice_of_life": 54,
         "mystery": 24,
         "historical": 10
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/forbidden-solitaire-is-a-retro-tinged-clean-em-up-masquerading-as-horror/",
+      "title": "Forbidden Solitaire Is A Retro-Tinged Clean-‘Em-Up Masquerading As Horror",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 17,
+        "fantasy": 10,
+        "cyberpunk": 15,
+        "action": 22,
+        "slice_of_life": 12,
+        "mystery": 34,
+        "historical": 9
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/2026-saw-overwatch-become-the-king-of-hero-shooters-all-over-again/",
+      "title": "2026 Saw Overwatch Become The King Of Hero Shooters All Over Again",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 8,
+        "fantasy": 12,
+        "cyberpunk": 25,
+        "action": 67,
+        "slice_of_life": 7,
+        "mystery": 7,
+        "historical": 7
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/videos/gamespots-top-10-games-of-2026/",
+      "title": "GameSpot’s Top 10 Games of 2026",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 35,
+        "fantasy": 34,
+        "cyberpunk": 43,
+        "action": 65,
+        "slice_of_life": 31,
+        "mystery": 37,
+        "historical": 24
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/articles/the-legend-of-zelda-movie-direct-trailer-and-all-the-big-reveals/",
+      "title": "The Legend Of Zelda Movie Direct: Trailer And All The Big Reveals",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 13,
+        "fantasy": 53,
+        "cyberpunk": 4,
+        "action": 44,
+        "slice_of_life": 11,
+        "mystery": 18,
+        "historical": 26
+      }
+    },
+    {
+      "key": "https://www.gamespot.com/gallery/best-games-to-play-during-the-holidays/2900-7381/",
+      "title": "The Best Games To Play Over The Holiday Break 2026",
+      "source": "GameSpot RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 15,
+        "fantasy": 10,
+        "cyberpunk": 10,
+        "action": 30,
+        "slice_of_life": 38,
+        "mystery": 16,
+        "historical": 8
       }
     },
     {
@@ -92,378 +167,318 @@
       }
     },
     {
-      "key": "https://www.gamespot.com/articles/microsoft-getting-rid-of-dishonored-studio-didnt-surprise-bioshock-creator/",
-      "title": "Microsoft Getting Rid Of Dishonored Studio Didn’t Surprise BioShock Creator",
-      "source": "GameSpot RSS",
+      "key": "https://www.ign.com/articles/obsession-star-inde-navarrette-names-outlast-and-the-wolf-among-us-as-her-most-wanted-video-game-movies-and-luckily-one-of-them-is-already-being-made",
+      "title": "Obsession Star Inde Navarrette Names Outlast and the Wolf Among Us as Her Most-Wanted Video Game Movies — and Luckily, One of Them Is Already Being Made",
+      "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 34,
-        "fantasy": 7,
-        "cyberpunk": 44,
-        "action": 47,
-        "slice_of_life": 8,
-        "mystery": 31,
-        "historical": 12
+        "sf": 23,
+        "fantasy": 16,
+        "cyberpunk": 22,
+        "action": 33,
+        "slice_of_life": 12,
+        "mystery": 49,
+        "historical": 6
       }
     },
     {
-      "key": "https://www.gamespot.com/articles/lady-gaga-wont-sing-in-the-witcher-4-but-youll-be-impressed-by-her-presence-director-says/",
-      "title": "Lady Gaga Won’t Sing In The Witcher 4, But You’ll Be Impressed By Her Presence, Director Says",
-      "source": "GameSpot RSS",
+      "key": "https://www.ign.com/articles/boxing-day-gigabyte-a16-gaming-laptops-officeworks-au-deals",
+      "title": "Boxing Day: These Gigabyte A16 Gaming Laptops Are Up to $600 Off Now",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 4,
+        "fantasy": 1,
+        "cyberpunk": 7,
+        "action": 7,
+        "slice_of_life": 15,
+        "mystery": 2,
+        "historical": 2
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/the-legend-of-zelda-movie-appears-to-have-used-the-same-locations-as-the-lord-of-the-rings-films-based-on-shots-from-the-trailer",
+      "title": "The Legend of Zelda Movie Appears to Have Used the Same Locations as The Lord of the Rings Films, Based on Shots from the Trailer",
+      "source": "IGN RSS",
       "category": "kemono",
       "scores": {
         "sf": 24,
-        "fantasy": 74,
-        "cyberpunk": 12,
-        "action": 39,
-        "slice_of_life": 10,
-        "mystery": 26,
-        "historical": 35
-      }
-    },
-    {
-      "key": "https://www.gamespot.com/articles/free-games-epic-games-store/1100-6476419/",
-      "title": "Epic Is Giving Away A Free Game Per Day Right Now, And Here’s The Next One",
-      "source": "GameSpot RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 32,
-        "fantasy": 18,
-        "cyberpunk": 29,
+        "fantasy": 82,
+        "cyberpunk": 2,
         "action": 45,
-        "slice_of_life": 26,
-        "mystery": 28,
-        "historical": 21
-      }
-    },
-    {
-      "key": "https://www.gamespot.com/articles/bubsy-4d-made-gamings-biggest-punching-bag-cool-for-the-first-time/",
-      "title": "Bubsy 4D Made Gaming’s Biggest Punching Bag Cool For The First Time",
-      "source": "GameSpot RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 9,
-        "fantasy": 11,
-        "cyberpunk": 8,
-        "action": 54,
         "slice_of_life": 8,
-        "mystery": 10,
-        "historical": 5
+        "mystery": 14,
+        "historical": 26
       }
     },
     {
-      "key": "https://www.gamespot.com/articles/gta-6-players-are-in-no-rush-to-finish-the-game-and-the-numbers-prove-it/",
-      "title": "GTA 6 Players Are In No Rush To Finish The Game, And The Numbers Prove It",
-      "source": "GameSpot RSS",
+      "key": "https://www.ign.com/articles/star-wars-knights-of-the-old-republic-2-remake-is-likely-says-saber-ceo",
+      "title": "Star Wars: Knights of the Old Republic 2 Remake Is 'Likely,' Says Saber CEO",
+      "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 14,
-        "fantasy": 5,
-        "cyberpunk": 34,
-        "action": 71,
+        "sf": 59,
+        "fantasy": 13,
+        "cyberpunk": 32,
+        "action": 38,
+        "slice_of_life": 8,
+        "mystery": 20,
+        "historical": 10
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/baseus-power-bank-apple-watch-charger-deal-december-2026",
+      "title": "The Baseus 10,000mAh 45W Power Bank With Integrated Apple Watch Charger Drops to $26",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 3,
+        "fantasy": 1,
+        "cyberpunk": 7,
+        "action": 2,
         "slice_of_life": 20,
-        "mystery": 16,
-        "historical": 12
+        "mystery": 2,
+        "historical": 2
       }
     },
     {
-      "key": "https://www.ign.com/articles/avengers-doomsday-is-getting-all-kinds-of-fan-made-deleted-scenes-thanks-to-ai-slop-videos",
-      "title": "Avengers: Doomsday Is Getting All Kinds of Fan-Made Deleted Scenes Thanks to AI Slop Videos",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 54,
-        "fantasy": 11,
-        "cyberpunk": 8,
-        "action": 70,
-        "slice_of_life": 5,
-        "mystery": 10,
-        "historical": 6
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/i-dont-want-to-be-harry-again-daniel-radcliffe-has-no-desire-to-return-in-the-cursed-child-broadway-play",
-      "title": "'I Don't Want to Be Harry Again' — Daniel Radcliffe Has No 'Desire' to Return in The Cursed Child Broadway Play",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 16,
-        "fantasy": 49,
-        "cyberpunk": 1,
-        "action": 15,
-        "slice_of_life": 17,
-        "mystery": 15,
-        "historical": 8
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/disney-doesnt-want-the-public-to-know-exactly-how-much-avengers-doomsday-cost-to-make",
-      "title": "Disney Doesn’t Want the Public to Know Exactly How Much Avengers: Doomsday Cost to Make",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 52,
-        "fantasy": 16,
-        "cyberpunk": 9,
-        "action": 82,
-        "slice_of_life": 4,
-        "mystery": 10,
-        "historical": 6
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/avengers-doomsday-is-being-picked-apart-for-plot-holes-by-marvel-fans",
-      "title": "Avengers: Doomsday Is Being Picked Apart for Plot Holes by Marvel Fans",
+      "key": "https://www.ign.com/articles/avengers-secret-wars-will-be-the-end-of-the-multiverse-saga-says-marvel-studios-president-kevin-feige",
+      "title": "Avengers: Secret Wars Will Be the 'End of the Multiverse Saga,' Says Marvel Studios President Kevin Feige",
       "source": "IGN RSS",
       "category": "kemono",
       "scores": {
         "sf": 57,
-        "fantasy": 11,
-        "cyberpunk": 6,
-        "action": 64,
-        "slice_of_life": 5,
-        "mystery": 13,
-        "historical": 5
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/avengers-doomsday-post-credits-scene-now-reportedly-included-in-all-showings-not-just-infinity-vision",
-      "title": "Avengers: Doomsday Post-Credits Scene Now Reportedly Included in All Showings, Not Just Infinity Vision",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 48,
-        "fantasy": 10,
-        "cyberpunk": 4,
-        "action": 81,
-        "slice_of_life": 4,
-        "mystery": 9,
-        "historical": 4
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/avengers-doomsday-plot-is-a-little-too-similar-to-super-smash-bros-brawls-story-mode-fans-say",
-      "title": "Avengers: Doomsday Plot Is a Little Too Similar to Super Smash Bros. Brawl's Story Mode, Fans Say",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 35,
         "fantasy": 16,
-        "cyberpunk": 5,
-        "action": 63,
-        "slice_of_life": 6,
+        "cyberpunk": 4,
+        "action": 76,
+        "slice_of_life": 5,
         "mystery": 12,
         "historical": 5
       }
     },
     {
-      "key": "https://www.ign.com/articles/avengers-doomsday-marketing-confirms-spoilery-fates-of-various-marvel-heroes-and-gives-hope-for-the-return-of-a-dead-character",
-      "title": "Avengers: Doomsday Marketing Confirms Spoilery Fates of Various Marvel Heroes and Gives Hope for the Return of a Dead Character",
+      "key": "https://www.ign.com/articles/legend-of-zelda-will-link-talk-biggest-questions-about-the-2027-movie-ganondorf-benjamin-evan-ainsworth",
+      "title": "The Legend of Zelda: Will Link Talk, Ganondorf's Heel Turn, and More of Our Biggest Questions About the 2027 Movie",
       "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 49,
-        "fantasy": 11,
-        "cyberpunk": 5,
-        "action": 63,
-        "slice_of_life": 6,
-        "mystery": 14,
-        "historical": 5
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/avengers-doomsday-has-awakened-gambit-x-shang-chi-shippers-and-channing-tatum-and-simu-liu-are-leaning-into-it",
-      "title": "Avengers: Doomsday Has Awakened Gambit x Shang-Chi Shippers, and Channing Tatum and Simu Liu Are Leaning Into It",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 38,
-        "fantasy": 18,
-        "cyberpunk": 4,
-        "action": 77,
-        "slice_of_life": 5,
-        "mystery": 8,
-        "historical": 5
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/playstation-deletes-nostalgic-christmas-tweet-after-backlash-over-physical-games",
-      "title": "PlayStation Deletes Nostalgic Christmas Tweet After Backlash Over Physical Games",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 4,
-        "fantasy": 2,
-        "cyberpunk": 6,
-        "action": 3,
-        "slice_of_life": 23,
-        "mystery": 4,
-        "historical": 8
-      }
-    },
-    {
-      "key": "https://www.ign.com/articles/avengers-doomsday-social-media-trend-has-people-yelling-out-fake-spoilers-in-movie-theaters",
-      "title": "Avengers: Doomsday Social Media Trend Has People Yelling Out Fake Spoilers in Movie Theaters",
-      "source": "IGN RSS",
-      "category": "kemono",
-      "scores": {
-        "sf": 52,
-        "fantasy": 21,
-        "cyberpunk": 6,
-        "action": 75,
-        "slice_of_life": 6,
-        "mystery": 13,
-        "historical": 6
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-21/madoka-kashihara-roku-tachibana-monthly-trilemma-manga-ends/.245066",
-      "title": "Madoka Kashihara, Roku Tachibana's Monthly Trilemma Manga Ends",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 24,
-        "fantasy": 17,
-        "cyberpunk": 15,
-        "action": 27,
-        "slice_of_life": 54,
-        "mystery": 34,
-        "historical": 8
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-21/the-moon-on-a-rainy-night-a-mangaka-weirdly-wonderful-workplace-manga-both-go-on-hiatus-due-to-/.245070",
-      "title": "The Moon on a Rainy Night, A Mangaka's Weirdly Wonderful Workplace Manga Both Go on Hiatus Due to Author Kuzushiro's Health",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 10,
-        "fantasy": 24,
-        "cyberpunk": 5,
-        "action": 12,
-        "slice_of_life": 70,
-        "mystery": 14,
-        "historical": 7
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-21/shima-shinya-hai-kochira-kaiki-bu-desu-manga-ends-in-january/.245065",
-      "title": "Shima Shinya's Hai Kochira Kaiki-bu Desu Manga Ends in January",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 31,
-        "fantasy": 20,
-        "cyberpunk": 31,
-        "action": 44,
-        "slice_of_life": 55,
-        "mystery": 34,
-        "historical": 11
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-21/bookwalker-expands-catalog-with-hero-inc-titles/.245103",
-      "title": "BookWalker Expands Catalog with HERO'S INC. Titles",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 36,
-        "fantasy": 37,
-        "cyberpunk": 38,
-        "action": 45,
-        "slice_of_life": 24,
-        "mystery": 30,
-        "historical": 17
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-21/kadokawa-partners-with-mantra-for-manga-ai-translation-tool/.245101",
-      "title": "Kadokawa Partners with Mantra for Manga AI Translation Tool",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 12,
-        "fantasy": 5,
-        "cyberpunk": 19,
-        "action": 9,
-        "slice_of_life": 16,
-        "mystery": 8,
-        "historical": 6
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-21/risingjoy-sockets-partner-to-create-lsquo-micro-anime-rsquo/.245058",
-      "title": "RisingJoy, Sockets Partner to Create ‘Micro-Anime’",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 14,
-        "fantasy": 20,
-        "cyberpunk": 25,
-        "action": 30,
-        "slice_of_life": 34,
-        "mystery": 13,
-        "historical": 9
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-21/parrot-analytics-anime-contributed-usd5.04-billion-in-global-streaming-revenue-to-netflix-in-2025/.245096",
-      "title": "Parrot Analytics: Anime Contributed US$5.04 Billion in Global Streaming Revenue to Netflix in 2025",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 18,
-        "fantasy": 22,
-        "cyberpunk": 14,
-        "action": 30,
-        "slice_of_life": 31,
-        "mystery": 18,
-        "historical": 14
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-21/ryoichi-ikegami-launches-new-manga/.244873",
-      "title": "Ryōichi Ikegami Launches New Manga",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 33,
-        "fantasy": 27,
-        "cyberpunk": 36,
-        "action": 44,
-        "slice_of_life": 45,
-        "mystery": 35,
+        "sf": 16,
+        "fantasy": 58,
+        "cyberpunk": 7,
+        "action": 51,
+        "slice_of_life": 9,
+        "mystery": 19,
         "historical": 18
       }
     },
     {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-21/japan-video-game-rankings-december-7-13/.245046",
-      "title": "Japan's Video Game Rankings, December 7-13",
-      "source": "Anime News Network",
+      "key": "https://www.ign.com/articles/score-this-hsa-eligible-osim-massage-chair-for-half-off",
+      "title": "Score This HSA-Eligible OSIM Massage Chair for Half Off",
+      "source": "IGN RSS",
       "category": "kemono",
       "scores": {
-        "sf": 34,
-        "fantasy": 48,
-        "cyberpunk": 43,
-        "action": 64,
-        "slice_of_life": 30,
-        "mystery": 27,
-        "historical": 14
+        "sf": 3,
+        "fantasy": 2,
+        "cyberpunk": 5,
+        "action": 3,
+        "slice_of_life": 29,
+        "mystery": 3,
+        "historical": 3
       }
     },
     {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-21/voice-actor-keiichi-noda-dies-at-83/.245086",
-      "title": "Voice Actor Keiichi Noda Dies at 83",
+      "key": "https://www.ign.com/articles/steelseries-arctis-nova-pro-gaming-headset-deal-blemished-december-2026",
+      "title": "Save Over $100 Off the SteelSeries Arctis Nova Pro Wireless Gaming Headset for PS5 and PC",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 6,
+        "fantasy": 2,
+        "cyberpunk": 12,
+        "action": 6,
+        "slice_of_life": 18,
+        "mystery": 3,
+        "historical": 3
+      }
+    },
+    {
+      "key": "https://www.ign.com/articles/xfinity-holiday-sale-2026",
+      "title": "Lock in Fast Wireless Internet for Five Years With Xfinity’s Holiday Discounts",
+      "source": "IGN RSS",
+      "category": "kemono",
+      "scores": {
+        "sf": 8,
+        "fantasy": 2,
+        "cyberpunk": 15,
+        "action": 8,
+        "slice_of_life": 15,
+        "mystery": 4,
+        "historical": 4
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-22/daruma-matsuura-steel-of-the-celestial-shadows-manga-resumes-after-8-months/.245112",
+      "title": "Daruma Matsuura's Steel of the Celestial Shadows Manga Resumes After 8 Months",
       "source": "Anime News Network",
       "category": "kemono",
       "scores": {
-        "sf": 10,
+        "sf": 40,
+        "fantasy": 52,
+        "cyberpunk": 35,
+        "action": 56,
+        "slice_of_life": 17,
+        "mystery": 37,
+        "historical": 40
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-22/live-action-midnight-diner-series-gets-7th-season-in-2027/.245144",
+      "title": "Live-Action Midnight Diner Series Gets 7th Season in 2027",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 3,
+        "fantasy": 4,
+        "cyberpunk": 3,
+        "action": 16,
+        "slice_of_life": 85,
+        "mystery": 11,
+        "historical": 12
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-22/akira-tosaka-launches-a-devil-in-love-tells-lies-manga/.245107",
+      "title": "Akira Tōsaka Launches A Devil in Love Tells Lies Manga",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 13,
+        "fantasy": 39,
+        "cyberpunk": 5,
+        "action": 20,
+        "slice_of_life": 49,
+        "mystery": 19,
+        "historical": 7
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-22/my-bias-is-obsessed-with-me-webtoon-gets-tv-light-anime-next-april/.245143",
+      "title": "'My Bias Is Obsessed with Me' Webtoon Gets TV 'Light Anime' Next April",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 14,
+        "fantasy": 26,
+        "cyberpunk": 19,
+        "action": 24,
+        "slice_of_life": 45,
+        "mystery": 16,
+        "historical": 7
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-22/haruto-shiota-launches-new-kokyu-no-choki-historical-fantasy-manga/.245105",
+      "title": "Haruto Shiota Launches New Kōkyū no Chōki Historical Fantasy Manga",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 15,
+        "fantasy": 86,
+        "cyberpunk": 3,
+        "action": 38,
+        "slice_of_life": 17,
+        "mystery": 16,
+        "historical": 72
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-22/misuho-kobota-launches-new-isekai-fire-fantasy-manga/.245138",
+      "title": "Misuho Kobota Launches New Isekai FIRE Fantasy Manga",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 17,
+        "fantasy": 88,
+        "cyberpunk": 3,
+        "action": 46,
+        "slice_of_life": 15,
+        "mystery": 12,
+        "historical": 16
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-22/inio-asano-yoshikazu-yasuhiko-launch-new-manga-on-march-23/.245109",
+      "title": "Inio Asano, Yoshikazu Yasuhiko Launch New Manga on March 23",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 38,
+        "fantasy": 32,
+        "cyberpunk": 39,
+        "action": 45,
+        "slice_of_life": 34,
+        "mystery": 33,
+        "historical": 16
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-22/live-action-my-noisy-roommate-series-reveals-2-more-cast-members/.245108",
+      "title": "Live-Action My Noisy Roommate Series Reveals 2 More Cast Members",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 6,
         "fantasy": 4,
         "cyberpunk": 5,
-        "action": 6,
-        "slice_of_life": 17,
-        "mystery": 6,
-        "historical": 13
+        "action": 22,
+        "slice_of_life": 72,
+        "mystery": 12,
+        "historical": 5
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-22/mari-okazaki-launches-new-kowloon-walled-city-spinoff-manga/.245137",
+      "title": "Mari Okazaki Launches New Kowloon Walled City Spinoff Manga",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 29,
+        "fantasy": 10,
+        "cyberpunk": 40,
+        "action": 39,
+        "slice_of_life": 34,
+        "mystery": 31,
+        "historical": 27
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/news/2026-12-22/yaiba-samurai-legend-season-2-anime-to-stream-on-hulu-on-january-9-netflix-on-may-15/.245106",
+      "title": "Yaiba: Samurai Legend Season 2 Anime to Stream on Hulu on January 9, Netflix on May 15",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 11,
+        "fantasy": 38,
+        "cyberpunk": 5,
+        "action": 82,
+        "slice_of_life": 10,
+        "mystery": 12,
+        "historical": 71
+      }
+    },
+    {
+      "key": "https://www.animenewsnetwork.com/interview/2026-12-22/diving-back-into-made-in-abyss-with-director-masayuki-kojima-composer-kevin-penkin/.244326",
+      "title": "Diving Back into Made in Abyss with Director Masayuki Kojima, Composer Kevin Penkin",
+      "source": "Anime News Network",
+      "category": "kemono",
+      "scores": {
+        "sf": 30,
+        "fantasy": 53,
+        "cyberpunk": 14,
+        "action": 41,
+        "slice_of_life": 22,
+        "mystery": 33,
+        "historical": 9
       }
     },
     {
@@ -512,33 +527,18 @@
       }
     },
     {
-      "key": "https://www.animenewsnetwork.com/interview/2026-12-07/cherry-and-virgin-anime-director-is-inspired-by-classic-american-rom-coms/.244086",
-      "title": "Cherry & Virgin Anime Director Is Inspired by Classic American Rom-Coms",
+      "key": "https://www.animenewsnetwork.com/news/2026-12-22/live-action-zelda-film-reveals-1st-trailer-more-cast/.245130",
+      "title": "Live-Action Zelda Film Reveals 1st Trailer, More Cast\n      Simon Helberg as Beedle, Sam Neill as Beedle, Uli Latukefu as Ganondorf, Dichen Lachman as Impa",
       "source": "Anime News Network",
       "category": "kemono",
       "scores": {
-        "sf": 7,
-        "fantasy": 10,
-        "cyberpunk": 5,
-        "action": 11,
-        "slice_of_life": 57,
-        "mystery": 11,
-        "historical": 9
-      }
-    },
-    {
-      "key": "https://www.animenewsnetwork.com/news/2026-12-19/akira-amano-reborn-manga-gets-new-anime-project/.245032",
-      "title": "Akira Amano's Reborn!  Manga Gets New Anime Project\n      Anime celebrates 20th anniversary this year",
-      "source": "Anime News Network",
-      "category": "kemono",
-      "scores": {
-        "sf": 18,
-        "fantasy": 27,
-        "cyberpunk": 14,
-        "action": 54,
-        "slice_of_life": 29,
-        "mystery": 17,
-        "historical": 10
+        "sf": 20,
+        "fantasy": 80,
+        "cyberpunk": 2,
+        "action": 43,
+        "slice_of_life": 9,
+        "mystery": 12,
+        "historical": 17
       }
     },
     {
@@ -1366,6 +1366,6 @@
       }
     }
   ],
-  "api_calls": 69,
-  "cache_hits": 26
+  "api_calls": 27,
+  "cache_hits": 68
 }
