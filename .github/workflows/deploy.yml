@@ -1,8 +1,9 @@
 name: Auto Generate Content and Deploy to GitHub Pages
 
 on:
-  schedule:
-    - cron: '0 23 * * *' # JST morning 8:00
+  # schedule disabled 2026-12-24
+  # schedule:
+  #   - cron: '0 23 * * *' # JST morning 8:00
   workflow_dispatch: # manual trigger
 
 permissions:
